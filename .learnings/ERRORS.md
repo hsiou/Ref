@@ -436,3 +436,115 @@ CLI 与浏览器分离为独立进程执行；CNKI 被引数放弃直接抓取�
 - Reproducible: yes
 - Related Files: cnki-mcp/src/cnki_mcp/core/client.py
 - Tags: cnki-mcp, playwright, asyncio, anti-bot
+
+## [ERR-20261103-001] pubmed refcheck 依赖 docx-review 缺失
+
+**Logged**: 2026-11-03T09:35:00+08:00
+**Priority**: medium
+**Status**: resolved
+**Area**: tools
+
+### Summary
+`pubmed.exe refcheck <manuscript.docx>` 用于提取并核验 docx 参考文献，但本机未安装 docx-review，命令直接报错退出。
+
+### Error
+```
+Error: docx-review is required: docx-review not found: install it or add it to PATH
+```
+
+### Fix
+改用 hsiou 环境已有的 python-docx 自写 scripts/amem_extract_refs.py：定位 Heading "References" 段落，按编号正则解析 114 条（作者/标题/期刊/年份/DOI），一次通过。
+
+### Verification
+提取 114 条与正文编号连续一致；111 条含 DOI、114 条含年份；抽样核对首尾条目字段正确。
+
+### Metadata
+- Reproducible: yes
+- Related Files: scripts/amem_extract_refs.py, pubmed-cli/SKILL.md
+- Tags: pubmed, docx-review, python-docx, reference-extraction
+
+## [ERR-20261103-002] PubMed 引号长标题检索返回 0（短语索引未收录）
+
+**Logged**: 2026-11-03T09:52:00+08:00
+**Priority**: medium
+**Status**: resolved
+**Area**: tools
+
+### Summary
+参考文献 #21（Mol Vis 2023）与 #71 的完整标题在 PubMed 实际存在，但 `"完整标题"[Title]` 与引号短语片段检索均返回 count=0；原因是长标题短语未被 PubMed 短语索引收录，带引号+字段标签时不会自动拆词。
+
+### Error
+```
+search '"Corneal epithelial basement membrane ... wound healing"[Title]' -> count: 0
+（同一 PMID 37287640 用无引号词组检索立即命中）
+```
+
+### Fix
+匹配脚本增加第 5 层兜底：无引号标题词（前 8 词）[Title] AND 第一作者[Author] AND 年份[DP]；scripts/amem_repair_misses.py 重跑后 #21、#71 均命中。
+
+### Verification
+修复后 114/114 全部匹配，无引号兜底层命中 2 条（title_words_author_year）。
+
+### Metadata
+- Reproducible: yes
+- Related Files: scripts/amem_pubmed_match.py, scripts/amem_repair_misses.py
+- Tags: pubmed, eutils, phrase-index, search-strategy
+
+## [ERR-20261103-003] PubMed 瞬时网络失败仅重试 429 导致 6 条匹配中断
+
+**Logged**: 2026-11-03T09:55:00+08:00
+**Priority**: medium
+**Status**: resolved
+**Area**: tools
+
+### Summary
+首轮匹配中 #22、#29、#63、#73、#76、#87 报 `search request failed: executing request: Get "https://eutils...` —— 连接级瞬时失败；原重试逻辑仅在 stderr 含 "429" 时重试，其余直接抛错记为 error。
+
+### Error
+```
+pubmed search "..."[Title] AND ... --limit 3 failed: Error: search failed:
+search request failed: executing request: Get "https://eutils.ncbi.nlm.nih.gov/...": ...
+```
+
+### Fix
+pubmed() 重试条件放宽为所有 TimeoutExpired/CalledProcessError，最多 4 次、线性退避（2s/4s/6s）；repair 脚本重跑后 6 条全部恢复（5 条 DOI 层、1 条标题层）。
+
+### Verification
+最终 114/114 匹配，error 条目清零。
+
+### Metadata
+- Reproducible: yes
+- Related Files: scripts/amem_pubmed_match.py
+- Tags: pubmed, eutils, retry, transient-failure
+
+## [ERR-20261103-004] Zotero 全库翻页查重在跨境链路停滞导致入库进程挂死
+
+**Logged**: 2026-11-03T10:00:00+08:00
+**Priority**: high
+**Status**: resolved
+**Area**: tools
+
+### Summary
+首次运行 amem_add_to_zotero.py 复用 ref_workflow.find_existing_zotero_item：q=DOI 命中为 0 后对 721 条库全库翻页（8 页 × 280KB chunked JSON/次，DOI+PMID 两轮）。跨境链路下大响应 chunked 读中途停滞，字节缓慢滴灌使 urllib 30s socket 超时永不触发，进程挂死 20 分钟零写入。
+
+### Error
+```
+py-spy dump --pid 16244:
+  SSLSocket.read → HTTPResponse._read_chunked → zotero_request (ref_workflow.py:168)
+  → _find_existing_zotero_item (ref_workflow.py:235)   # 线程 idle, CPU 0.4s/20min
+```
+
+### Fix
+重写 amem_add_to_zotero.py：
+1. 查重改为 q=DOI / q=标题 小响应检索（实测 qmode=everything 可检索 DOI 字段，1.2s/次），彻底去掉全库翻页；
+2. 所有请求包线程级 40s 墙钟硬超时，停滞连接放弃线程重试（MAX_RETRY=3）；
+3. 挂接集合改用官方方式 PUT 更新条目 collections 属性（带 If-Unmodified-Since-Version）；
+4. 创建后回读验证集合归属（防 zotero-mcp #235 的 collections 偶发不生效）。
+
+### Verification
+第二次运行 530.5s 完成：新建 103 + 挂接 11 = 114、失败 0；集合 Total-Results=114，库 721→824；无一次硬超时触发。
+
+### Metadata
+- Reproducible: yes
+- Related Files: scripts/amem_add_to_zotero.py, reference-workflow/ref_workflow.py
+- Tags: zotero-api, chunked-stall, hard-timeout, py-spy, cross-border-network

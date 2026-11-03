@@ -274,3 +274,47 @@ auth.py 的 ensure_login 固定 headless=True，需要 chromium_headless_shell-1
 - Source: error
 - Related Files: cnki-mcp/src/cnki_mcp/core/auth.py
 - Tags: playwright, cnki-mcp, headless
+
+## [LRN-20261103-001] best_practice
+
+**Logged**: 2026-11-03T10:05:00+08:00
+**Priority**: high
+**Status**: pending
+**Area**: tools
+
+### Summary
+跨境 API（Zotero/NCBI）调用中，大响应 chunked 读可能停滞且 urllib 每操作超时不触发（字节滴灌 < 超时阈值），需线程级墙钟硬超时；查重类操作优先用 q= 小响应检索而非全库翻页。
+
+### Details
+ref_workflow 全库翻页（280KB/页 × 16 请求/条目）在跨境链路挂死 20 分钟，py-spy 抓栈确认卡在 _read_chunked；改为 q=DOI（1.2s、KB 级响应）后单条查重从 ~110s 降到 ~1.2s。Zotero qmode=everything 实测可检索 DOI 字段。
+
+### Suggested Action
+对易停滞链路的 HTTP 客户端统一包"线程 join(墙钟超时)+放弃重试"模式；Zotero 查重永远优先 q=DOI/q=标题，全库翻页仅作最后兜底且必须分页限流。
+
+### Metadata
+- Source: error
+- Related Files: scripts/amem_add_to_zotero.py
+- Tags: zotero-api, hard-timeout, chunked-stall, performance
+- See Also: ERR-20261103-004
+
+## [LRN-20261103-002] knowledge_gap
+
+**Logged**: 2026-11-03T10:06:00+08:00
+**Priority**: medium
+**Status**: pending
+**Area**: tools
+
+### Summary
+PubMed 带引号的长标题短语检索在短语索引未收录时返回 0，即使标题与 PubMed 记录逐字一致；无引号词组+字段标签才走 AND 拆词逻辑。
+
+### Details
+`"完整长标题"[Title]` count=0，但同一 PMID 用无引号词组或 作者+年份+期刊 组合立即命中。文献核验的标题层必须准备"引号精确→引号片段→无引号词组+作者+年份"三级兜底。
+
+### Suggested Action
+所有基于 PubMed 的文献匹配工具标题层默认带无引号兜底；对返回 0 的条目先用 作者[Author]+年份[DP]+期刊[Journal] 交叉验证再判 not_found。
+
+### Metadata
+- Source: error
+- Related Files: scripts/amem_pubmed_match.py
+- Tags: pubmed, phrase-index, search-strategy, reference-verification
+- See Also: ERR-20261103-002

@@ -29,6 +29,13 @@
 - Successfully migrated "真菌免疫" (3 records) to Zotero "同事/真菌免疫" collection as verification test.
 - Documented 10 technical errors in `docs/endnote_migration_errors.md`.
 - Logged 8 errors and 7 learnings in `.learnings/` directory using self-improvement skill.
+- 2026-11-03 AMEM 手稿文献入库（`Zcode_Next 3.md` 任务）:
+  - 用 python-docx 从 `Corneal_Models_Formal_Manuscript.docx` 提取 114 条参考文献（`scripts/amem_extract_refs.py`）。
+  - PubMed 分层匹配（DOI→标题→标题词+作者+年份，`scripts/amem_pubmed_match.py` + `scripts/amem_repair_misses.py`）：**114/114 全部匹配**。
+  - Zotero 新建顶层集合 `AMEM`（key `WEGTMB49`），写入 114 条：新建 103 + 挂接库中已有 11，失败 0（`scripts/amem_add_to_zotero.py`，530s）。
+  - 报告：`outputs/AMEM_20261103/AMEM_匹配文献清单.md`、`AMEM_未匹配文献报告.md`（0 条未匹配）。
+  - 归档：`900｜material/archive/command/Complete_20261103 1003_AMEM文献匹配与入库.md`。
+  - 新增教训：ref_workflow 全库翻页查重在跨境链路 chunked 停滞挂死（见 `.learnings/ERR-20261103-004`、`LRN-20261103-001`）；Zotero 查重一律用 q=DOI 小响应 + 线程级硬超时。
 
 ## Current Known Test Artifacts
 
@@ -47,6 +54,9 @@
 - `zotero-word-mcp` commands should set `PYTHONIOENCODING=utf-8` on Windows; otherwise printing field payloads can fail on GBK console encoding.
 - The dedicated DOCX renderer could not run because LibreOffice/`soffice` is not installed or not on PATH. Word's own PDF export was used for visible-output verification.
 - EndNote XML contains duplicate DOI records. Use PubMed/Zotero as the authority when deciding what to insert, and treat EndNote as a supplemental search source.
+- `ref_workflow.find_existing_zotero_item` 的全库翻页路径在跨境链路易挂死（chunked 停滞 + urllib 超时不触发），新脚本勿直接复用；参考 `scripts/amem_add_to_zotero.py` 的 q=DOI 查重 + 线程硬超时写法。`pubmed-cli/bin/pubmed.exe` 路径不存在（实际在 `pubmed-cli/pubmed.exe`），`ref_workflow.DEFAULT_PUBMED_BIN` 需用 `--pubmed-bin` 覆盖。
+- AMEM 集合中 11 条挂接的已有条目没有 `AMEM` 标签（仅 103 条新建条目带标签），如需按标签检索需补打。
+- AMEM 有 3 条元数据备注：#80/#109 年份在线优先与正式刊期差 1 年、#107 PubMed 记录标题疑似缺字母（tem vs stem），见匹配清单。
 
 ## Useful Local Files
 
@@ -62,6 +72,10 @@
 - Utility modules: `F:\GitHub\01_Projects\Ref\reference-workflow\utils\`
 - Error documentation: `F:\GitHub\01_Projects\Ref\reference-workflow\docs\endnote_migration_errors.md`
 - Learnings log: `F:\GitHub\01_Projects\Ref\.learnings\`
+- AMEM 任务输出（2026-11-03）: `F:\Github\01_Projects\Ref\outputs\AMEM_20261103\`
+- AMEM 任务脚本: `F:\Github\01_Projects\Ref\scripts\amem_*.py`（extract_refs / pubmed_match / repair_misses / add_to_zotero / build_reports）
+- AMEM 任务源文档: `F:\我的坚果云\2、工作文档\写作\AMEM_Submission_Package_20261102_Siyu_He\01_Upload_Files\Corneal_Models_Formal_Manuscript.docx`
+- AMEM 任务归档: `F:\我的坚果云\Writing\wiki\900｜material\archive\command\Complete_20261103 1003_AMEM文献匹配与入库.md`
 
 ## Latest Verified Commands
 

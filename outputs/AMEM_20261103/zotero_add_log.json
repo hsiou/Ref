@@ -1,0 +1,684 @@
+{
+  "collection": "AMEM",
+  "collection_key": "WEGTMB49",
+  "created": [
+    {
+      "number": 1,
+      "pmid": "20573916",
+      "key": "CM5IHA7P",
+      "title": "Limbal stem-cell therapy and long-term corneal regeneration."
+    },
+    {
+      "number": 2,
+      "pmid": "29653858",
+      "key": "SPHMDGW5",
+      "title": "Phase II Randomized, Double-Masked, Vehicle-Controlled Trial of Recombinant Huma"
+    },
+    {
+      "number": 3,
+      "pmid": "29539291",
+      "key": "JJHXQHZH",
+      "title": "Injection of Cultured Cells with a ROCK Inhibitor for Bullous Keratopathy."
+    },
+    {
+      "number": 4,
+      "pmid": "25030174",
+      "key": "QQQI7ACC",
+      "title": "ABCB5 is a limbal stem cell gene required for corneal development and repair."
+    },
+    {
+      "number": 5,
+      "pmid": "33984282",
+      "key": "FVRRRR7N",
+      "title": "Discrete limbal epithelial stem cell populations mediate corneal homeostasis and"
+    },
+    {
+      "number": 6,
+      "pmid": "17675580",
+      "key": "GZK99SWJ",
+      "title": "gamma delta T cells are necessary for platelet and neutrophil accumulation in li"
+    },
+    {
+      "number": 7,
+      "pmid": "23108006",
+      "key": "PX8TKMGP",
+      "title": "Regenerative potential of the zebrafish corneal endothelium."
+    },
+    {
+      "number": 8,
+      "pmid": "24607489",
+      "key": "QXHFBZI3",
+      "title": "Wounding the cornea to learn how it heals."
+    },
+    {
+      "number": 9,
+      "pmid": "34583088",
+      "key": "WWW95TA6",
+      "title": "Evaluating the clinical translational relevance of animal models for limbal stem"
+    },
+    {
+      "number": 10,
+      "pmid": "38280103",
+      "key": "DV7325E6",
+      "title": "Animal Models for Limbal Stem Cell Deficiency: A Critical Narrative Literature R"
+    },
+    {
+      "number": 11,
+      "pmid": "32663219",
+      "key": "7XDTCUAH",
+      "title": "The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research."
+    },
+    {
+      "number": 12,
+      "pmid": "24667063",
+      "key": "ZQ9WD22X",
+      "title": "SYRCLE's risk of bias tool for animal studies."
+    },
+    {
+      "number": 13,
+      "pmid": "38028511",
+      "key": "4X46W2TJ",
+      "title": "Research progress on animal models of corneal epithelial-stromal injury."
+    },
+    {
+      "number": 14,
+      "pmid": "39004166",
+      "key": "JFPFVNA9",
+      "title": "In vitro and ex vivo models of microbial keratitis: Present and future."
+    },
+    {
+      "number": 16,
+      "pmid": "20361020",
+      "key": "SA36ZGXX",
+      "title": "Can animal models of disease reliably inform human studies?"
+    },
+    {
+      "number": 17,
+      "pmid": "40042873",
+      "key": "4HP4SAFP",
+      "title": "Single-Cell Multiomics Analysis of Early Wound Response Programs in the Mouse Co"
+    },
+    {
+      "number": 18,
+      "pmid": "38971839",
+      "key": "SXCR7HHZ",
+      "title": "Decoding cellular plasticity and niche regulation of limbal stem cells during co"
+    },
+    {
+      "number": 19,
+      "pmid": "21330660",
+      "key": "U6NB87PX",
+      "title": "Impaired epithelial wound healing and EGFR signaling pathways in the corneas of "
+    },
+    {
+      "number": 20,
+      "pmid": "22067129",
+      "key": "N8Q337KB",
+      "title": "Removal of the basement membrane enhances corneal wound healing."
+    },
+    {
+      "number": 22,
+      "pmid": "28275314",
+      "key": "723Q38WJ",
+      "title": "EBM regeneration and changes in EBM component mRNA expression in stromal cells a"
+    },
+    {
+      "number": 24,
+      "pmid": "21750188",
+      "key": "C4B4VRBN",
+      "title": "MMP9 cleavage of the β4 integrin ectodomain leads to recurrent epithelial erosio"
+    },
+    {
+      "number": 26,
+      "pmid": "35649962",
+      "key": "GXT5IGWC",
+      "title": "Corneal stromal repair and regeneration."
+    },
+    {
+      "number": 27,
+      "pmid": "41540031",
+      "key": "Q7FZHRFM",
+      "title": "Activated Hedgehog signaling in keratocytes leads to stromal stiffness and impai"
+    },
+    {
+      "number": 28,
+      "pmid": "25504883",
+      "key": "8ZIB9VHW",
+      "title": "Human limbal biopsy-derived stromal stem cells prevent corneal scarring."
+    },
+    {
+      "number": 29,
+      "pmid": "8795451",
+      "key": "UWNKWXBV",
+      "title": "Epithelial injury induces keratocyte apoptosis: hypothesized role for the interl"
+    },
+    {
+      "number": 30,
+      "pmid": "34532408",
+      "key": "QI5PF5GI",
+      "title": "Animal models of corneal endothelial dysfunction to facilitate development of no"
+    },
+    {
+      "number": 31,
+      "pmid": "39854197",
+      "key": "KDIS5GFK",
+      "title": "Establishment of an Ex Vivo Human Corneal Endothelium Wound Model."
+    },
+    {
+      "number": 32,
+      "pmid": "40221533",
+      "key": "6JC7RRMN",
+      "title": "Tissue engineered corneal endothelium transplantation in an ex vivo human cornea"
+    },
+    {
+      "number": 33,
+      "pmid": "27189516",
+      "key": "QJ4SC2HK",
+      "title": "Rho kinase inhibitor enables cell-based therapy for corneal endothelial dysfunct"
+    },
+    {
+      "number": 34,
+      "pmid": "40670590",
+      "key": "JKFV6525",
+      "title": "Injury-specific pathways shape corneal nerve regeneration dynamics."
+    },
+    {
+      "number": 35,
+      "pmid": "26030104",
+      "key": "DVG5XPG2",
+      "title": "The PEDF Neuroprotective Domain Plus DHA Induces Corneal Nerve Regeneration Afte"
+    },
+    {
+      "number": 36,
+      "pmid": "35680973",
+      "key": "3SD2QE8S",
+      "title": "TRPV1+ sensory nerves modulate corneal inflammation after epithelial abrasion vi"
+    },
+    {
+      "number": 37,
+      "pmid": "38866206",
+      "key": "RJGRUAGP",
+      "title": "Activation of the SST-SSTR5 signaling pathway enhances corneal wound healing in "
+    },
+    {
+      "number": 38,
+      "pmid": "21071731",
+      "key": "Z9FJEHGE",
+      "title": "A novel mouse model for neurotrophic keratopathy: trigeminal nerve stereotactic "
+    },
+    {
+      "number": 39,
+      "pmid": "40407409",
+      "key": "P456CSNE",
+      "title": "Macrophages Transdifferentiate Into Myofibroblasts During Ocular Surface Inflamm"
+    },
+    {
+      "number": 40,
+      "pmid": "15708862",
+      "key": "KJDINEVZ",
+      "title": "A role for the mouse 12/15-lipoxygenase pathway in promoting epithelial wound he"
+    },
+    {
+      "number": 42,
+      "pmid": "39496510",
+      "key": "629I8U4K",
+      "title": "Neutrophil pyroptosis regulates corneal wound healing and post-injury neovascula"
+    },
+    {
+      "number": 43,
+      "pmid": "42610501",
+      "key": "XPSW7C6Z",
+      "title": "ROS-Responsive Eye Drop for Controlled Release of 20-Deoxyingenol Improves Diabe"
+    },
+    {
+      "number": 44,
+      "pmid": "28120849",
+      "key": "9ZVRBN6X",
+      "title": "CCR2- and CCR2+ corneal macrophages exhibit distinct characteristics and balance"
+    },
+    {
+      "number": 47,
+      "pmid": "28419818",
+      "key": "Z7EN44UZ",
+      "title": "Local Group 2 Innate Lymphoid Cells Promote Corneal Regeneration after Epithelia"
+    },
+    {
+      "number": 49,
+      "pmid": "37750746",
+      "key": "H92UXPDN",
+      "title": "Topical Losartan Decreases Myofibroblast Generation But Not Corneal Opacity Afte"
+    },
+    {
+      "number": 50,
+      "pmid": "15855641",
+      "key": "C6XBGGP7",
+      "title": "Expression of Smad7 in mouse eyes accelerates healing of corneal tissue after ex"
+    },
+    {
+      "number": 51,
+      "pmid": "20417632",
+      "key": "629IAAZS",
+      "title": "Corneal myofibroblast generation from bone marrow-derived cells."
+    },
+    {
+      "number": 52,
+      "pmid": "24582892",
+      "key": "29MIGDJ9",
+      "title": "TGFβ and PDGF-B signaling blockade inhibits myofibroblast development from both "
+    },
+    {
+      "number": 54,
+      "pmid": "15057311",
+      "key": "4JCZZMPF",
+      "title": "VEGF-A stimulates lymphangiogenesis and hemangiogenesis in inflammatory neovascu"
+    },
+    {
+      "number": 55,
+      "pmid": "20026662",
+      "key": "2SKPV8DS",
+      "title": "VEGF-A expression by HSV-1-infected cells drives corneal lymphangiogenesis."
+    },
+    {
+      "number": 56,
+      "pmid": "37095157",
+      "key": "F25KC8HC",
+      "title": "The biophysical property of the limbal niche maintains stemness through YAP."
+    },
+    {
+      "number": 58,
+      "pmid": "30829330",
+      "key": "7FBVFPZC",
+      "title": "Ex Vivo Corneal Organ Culture Model for Wound Healing Studies."
+    },
+    {
+      "number": 59,
+      "pmid": "32417262",
+      "key": "52BHQKNA",
+      "title": "A validated porcine corneal organ culture model to study the limbal response to "
+    },
+    {
+      "number": 60,
+      "pmid": "34441782",
+      "key": "HB7CAJDU",
+      "title": "Establishment of a Robust and Simple Corneal Organ Culture Model to Monitor Woun"
+    },
+    {
+      "number": 61,
+      "pmid": "37126648",
+      "key": "9N7I9IJV",
+      "title": "Collagen Gels Crosslinked by Photoactivation of Riboflavin for the Repair and Re"
+    },
+    {
+      "number": 62,
+      "pmid": "36948438",
+      "key": "96J7MPZK",
+      "title": "Standardization of corneal alkali burn methodology in rabbits."
+    },
+    {
+      "number": 63,
+      "pmid": "36362312",
+      "key": "4IUW2HUV",
+      "title": "Effect of Polydeoxyribonucleotide (PDRN) Treatment on Corneal Wound Healing in Z"
+    },
+    {
+      "number": 64,
+      "pmid": "24748032",
+      "key": "E62QU2MN",
+      "title": "An alkali-burn injury model of corneal neovascularization in the mouse."
+    },
+    {
+      "number": 65,
+      "pmid": "26607808",
+      "key": "TTXDNJ2E",
+      "title": "Stability of limbal stem cell deficiency after mechanical and thermal injuries i"
+    },
+    {
+      "number": 66,
+      "pmid": "28593055",
+      "key": "RGTM9CVP",
+      "title": "A Surgical Cryoprobe for Targeted Transcorneal Freezing and Endothelial Cell Rem"
+    },
+    {
+      "number": 67,
+      "pmid": "40886962",
+      "key": "EZDCBTAN",
+      "title": "Single-cell RNA sequencing of mouse cornea during wound healing after infrared l"
+    },
+    {
+      "number": 68,
+      "pmid": "20018627",
+      "key": "QW7MBBWR",
+      "title": "Cutting edge: lymphatic vessels, not blood vessels, primarily mediate immune rej"
+    },
+    {
+      "number": 69,
+      "pmid": "39670831",
+      "key": "IT823WMF",
+      "title": "Exploring interspecies differences in ex vivo models of Pseudomonas aeruginosa k"
+    },
+    {
+      "number": 70,
+      "pmid": "41981209",
+      "key": "QTDCP6HT",
+      "title": "Real-time characterisation of microbe-induced inflammation using a novel zebrafi"
+    },
+    {
+      "number": 71,
+      "pmid": "22665968",
+      "key": "QWBZEUR5",
+      "title": "Strain-dependent production of interleukin-17/interferon-γ and matrix remodeling"
+    },
+    {
+      "number": 72,
+      "pmid": "38961590",
+      "key": "4EN257US",
+      "title": "Establishment of human corneal epithelial organoids for ex vivo modelling dry ey"
+    },
+    {
+      "number": 73,
+      "pmid": "39878932",
+      "key": "36FQ4GRK",
+      "title": "Evaluating Therapeutic and Chemical Toxicity Using Organ-Cultured Porcine Cornea"
+    },
+    {
+      "number": 74,
+      "pmid": "41177882",
+      "key": "F787TJAW",
+      "title": "Decoding epithelial regeneration in the cornea: multi-omic analysis reveals cell"
+    },
+    {
+      "number": 75,
+      "pmid": "41208970",
+      "key": "NT22PJ8Z",
+      "title": "NF-κB/IL-6 axis drives impaired corneal wound healing in aqueous-deficient dry e"
+    },
+    {
+      "number": 76,
+      "pmid": "17698755",
+      "key": "DRU242QZ",
+      "title": "Use of topical insulin to normalize corneal epithelial healing in diabetes melli"
+    },
+    {
+      "number": 77,
+      "pmid": "23963168",
+      "key": "H9KUFEFB",
+      "title": "A mouse model of limbal stem cell deficiency induced by topical medication with "
+    },
+    {
+      "number": 78,
+      "pmid": "34711207",
+      "key": "9H9G47TF",
+      "title": "Mechanical behaviour of healthy versus alkali-lesioned corneas by a porcine orga"
+    },
+    {
+      "number": 79,
+      "pmid": "41440637",
+      "key": "2UVC3F77",
+      "title": "Porcine Corneal Models as Translational Platforms for Innovative Therapies: Curr"
+    },
+    {
+      "number": 80,
+      "pmid": "41422093",
+      "key": "A8DQEGRF",
+      "title": "Multimodal objective assessment of a porcine limbal stem cell deficiency model f"
+    },
+    {
+      "number": 81,
+      "pmid": "37108705",
+      "key": "AKD6U2CK",
+      "title": "Characterization of Porcine Ocular Surface Epithelial Microenvironment."
+    },
+    {
+      "number": 82,
+      "pmid": "39330987",
+      "key": "64ZRH353",
+      "title": "Single-Cell Transcriptomic Analysis Reveals Dynamic Cellular Processes in Cornea"
+    },
+    {
+      "number": 83,
+      "pmid": "37330515",
+      "key": "88SUCEES",
+      "title": "Snowflake-inspired and blink-driven flexible piezoelectric contact lenses for ef"
+    },
+    {
+      "number": 84,
+      "pmid": "31095932",
+      "key": "SFQNW8N6",
+      "title": "Inflammation, vascularization and goblet cell differences in LSCD: Validating an"
+    },
+    {
+      "number": 85,
+      "pmid": "32967971",
+      "key": "NBENK933",
+      "title": "Muse cell spheroids have therapeutic effect on corneal scarring wound in mice an"
+    },
+    {
+      "number": 86,
+      "pmid": "33865984",
+      "key": "NWMX6SQD",
+      "title": "A single cell atlas of human cornea that defines its development, limbal progeni"
+    },
+    {
+      "number": 87,
+      "pmid": "32708510",
+      "key": "UEEG42P3",
+      "title": "Validation of the Use of Automated and Manual Quantitative Analysis of Corneal N"
+    },
+    {
+      "number": 88,
+      "pmid": "34003940",
+      "key": "3BD3J3GB",
+      "title": "Longitudinal Assessment of Alkali Injury on Mouse Cornea Using Anterior Segment "
+    },
+    {
+      "number": 89,
+      "pmid": "32335247",
+      "key": "NVI75CFJ",
+      "title": "The utility of anterior segment optical coherence tomography angiography for the"
+    },
+    {
+      "number": 90,
+      "pmid": "40081336",
+      "key": "8UTBCKZF",
+      "title": "Spatial transcriptomics identifies novel Pseudomonas aeruginosa virulence factor"
+    },
+    {
+      "number": 91,
+      "pmid": "12824234",
+      "key": "DMH3KPD9",
+      "title": "Restoration of corneal epithelial barrier function and wound healing by substanc"
+    },
+    {
+      "number": 92,
+      "pmid": "28358954",
+      "key": "XU2EZHHG",
+      "title": "Modulation of Circadian Rhythms Affects Corneal Epithelium Renewal and Repair in"
+    },
+    {
+      "number": 94,
+      "pmid": "34390680",
+      "key": "VIRWVCCH",
+      "title": "Aquaporin 5 Facilitates Corneal Epithelial Wound Healing and Nerve Regeneration "
+    },
+    {
+      "number": 95,
+      "pmid": "24627144",
+      "key": "5G7N69P2",
+      "title": "Conditional knockout of CTGF affects corneal wound healing."
+    },
+    {
+      "number": 96,
+      "pmid": "32890484",
+      "key": "4TQNDUCF",
+      "title": "3D in vitro corneal models: A review of current technologies."
+    },
+    {
+      "number": 97,
+      "pmid": "37139464",
+      "key": "XPBK3WK9",
+      "title": "Current microfluidic platforms for reverse engineering of cornea."
+    },
+    {
+      "number": 98,
+      "pmid": "39962012",
+      "key": "DPJ3PDGN",
+      "title": "Current and Future Cornea Chip Models for Advancing Ophthalmic Research and Ther"
+    },
+    {
+      "number": 99,
+      "pmid": "35479406",
+      "key": "MHVSMKA3",
+      "title": "A human cornea-on-a-chip for the study of epithelial wound healing by extracellu"
+    },
+    {
+      "number": 100,
+      "pmid": "39739318",
+      "key": "ZNMJZG8P",
+      "title": "Biomaterials for Corneal Regeneration."
+    },
+    {
+      "number": 101,
+      "pmid": "39709150",
+      "key": "969PV6GV",
+      "title": "Healing the cornea: Exploring the therapeutic solutions offered by MSCs and MSC-"
+    },
+    {
+      "number": 102,
+      "pmid": "28128337",
+      "key": "BQPWNNNI",
+      "title": "Cornea organoids from human induced pluripotent stem cells."
+    },
+    {
+      "number": 103,
+      "pmid": "36712326",
+      "key": "W3QM8Z2W",
+      "title": "Single cell RNA-seq of human cornea organoids identifies cell fates of a develop"
+    },
+    {
+      "number": 104,
+      "pmid": "31384041",
+      "key": "TGQUBKDT",
+      "title": "Multiscale reverse engineering of the human ocular surface."
+    },
+    {
+      "number": 105,
+      "pmid": "41224754",
+      "key": "G52VVF5G",
+      "title": "Regulation of corneal stromal cell behavior by modulating curvature using a hydr"
+    },
+    {
+      "number": 106,
+      "pmid": "31720728",
+      "key": "I262MQXT",
+      "title": "An artificial intelligence-based deep learning algorithm for the diagnosis of di"
+    },
+    {
+      "number": 107,
+      "pmid": "40038272",
+      "key": "S6TZPD8H",
+      "title": "Cultivated autologous limbal epithelial cell (CALEC) transplantation for limbal "
+    },
+    {
+      "number": 108,
+      "pmid": "39522528",
+      "key": "XBR4W5G5",
+      "title": "Induced pluripotent stem-cell-derived corneal epithelium for transplant surgery:"
+    },
+    {
+      "number": 109,
+      "pmid": "39441953",
+      "key": "RWKHJXX8",
+      "title": "Topical Losartan Dosage Response and Corneal Toxicity at Higher Concentrations."
+    },
+    {
+      "number": 110,
+      "pmid": "42207099",
+      "key": "BGI3SK8S",
+      "title": "Topical losartan in the treatment of corneal injuries: a systematic review."
+    },
+    {
+      "number": 111,
+      "pmid": "17179168",
+      "key": "WPT2V2AG",
+      "title": "Inhibition of experimental corneal neovascularisation by bevacizumab (Avastin)."
+    },
+    {
+      "number": 112,
+      "pmid": "18439681",
+      "key": "S7DTZA92",
+      "title": "The effect of topical bevacizumab on corneal neovascularization."
+    },
+    {
+      "number": 113,
+      "pmid": "19365012",
+      "key": "IVS8XEER",
+      "title": "Topical bevacizumab in the treatment of corneal neovascularization: results of a"
+    },
+    {
+      "number": 114,
+      "pmid": "42313242",
+      "key": "BJWTCM6C",
+      "title": "Preclinical Models of Rare Corneal and Ocular Surface Diseases: a Comprehensive "
+    }
+  ],
+  "attached": [
+    {
+      "number": 15,
+      "pmid": "28486725",
+      "key": "UCJCFKUZ"
+    },
+    {
+      "number": 21,
+      "pmid": "37287640",
+      "key": "QB956RRK"
+    },
+    {
+      "number": 23,
+      "pmid": "28506643",
+      "key": "HEV98KKX"
+    },
+    {
+      "number": 25,
+      "pmid": "32179076",
+      "key": "SXBZKPHG"
+    },
+    {
+      "number": 41,
+      "pmid": "27818315",
+      "key": "3VAEEG44"
+    },
+    {
+      "number": 45,
+      "pmid": "29988115",
+      "key": "B3UP5HEC"
+    },
+    {
+      "number": 46,
+      "pmid": "37682569",
+      "key": "NFTJIGZF"
+    },
+    {
+      "number": 48,
+      "pmid": "39133495",
+      "key": "M7IBCR5T"
+    },
+    {
+      "number": 53,
+      "pmid": "33010289",
+      "key": "5BZJ2ZC5"
+    },
+    {
+      "number": 57,
+      "pmid": "30614902",
+      "key": "T3CASIFP"
+    },
+    {
+      "number": 93,
+      "pmid": "30470496",
+      "key": "9XUSVQ2D"
+    }
+  ],
+  "already": [],
+  "failed": [],
+  "elapsed_seconds": 530.5
+}
