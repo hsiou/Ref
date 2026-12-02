@@ -1,0 +1,437 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41392-024-02049-y\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39638788",
+        "source": "MED",
+        "pmid": "39638788",
+        "pmcid": "PMC11627463",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11627463"
+          ]
+        },
+        "doi": "10.1038/s41392-024-02049-y",
+        "title": "Neutrophil diversity and function in health and disease.",
+        "authorString": "Zhang F, Xia Y, Su J, Quan F, Zhou H, Li Q, Feng Q, Lin C, Wang D, Jiang Z.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zhang F",
+              "lastName": "Zhang",
+              "firstName": "Fengyuan",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Hand and Foot Surgery, Orthopedics Center, The First Hospital of Jilin University, Changchun, People's Republic of China."
+                  },
+                  {
+                    "affiliation": "Institute of Translational Medicine, The First Hospital of Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xia Y",
+              "lastName": "Xia",
+              "firstName": "Yidan",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Hand and Foot Surgery, Orthopedics Center, The First Hospital of Jilin University, Changchun, People's Republic of China."
+                  },
+                  {
+                    "affiliation": "Institute of Translational Medicine, The First Hospital of Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Su J",
+              "lastName": "Su",
+              "firstName": "Jiayang",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Hand and Foot Surgery, Orthopedics Center, The First Hospital of Jilin University, Changchun, People's Republic of China."
+                  },
+                  {
+                    "affiliation": "Institute of Translational Medicine, The First Hospital of Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Quan F",
+              "lastName": "Quan",
+              "firstName": "Fushi",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Animal Center, College of Animal Science, Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou H",
+              "lastName": "Zhou",
+              "firstName": "Hengzong",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Animal Center, College of Animal Science, Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Q",
+              "lastName": "Li",
+              "firstName": "Qirong",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Animal Center, College of Animal Science, Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Feng Q",
+              "lastName": "Feng",
+              "firstName": "Qiang",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Animal Center, College of Animal Science, Jilin University, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lin C",
+              "lastName": "Lin",
+              "firstName": "Chao",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Grain Science and Technology, Jilin Business and Technology College, Changchun, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang D",
+              "lastName": "Wang",
+              "firstName": "Dongxu",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory Animal Center, College of Animal Science, Jilin University, Changchun, China. wang_dong_xu@jlu.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jiang Z",
+              "lastName": "Jiang",
+              "firstName": "Ziping",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0005-4100-1813"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Hand and Foot Surgery, Orthopedics Center, The First Hospital of Jilin University, Changchun, People's Republic of China. waterjzp@jlu.edu.cn."
+                  },
+                  {
+                    "affiliation": "Institute of Translational Medicine, The First Hospital of Jilin University, Changchun, China. waterjzp@jlu.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0009-0005-4100-1813"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "9",
+          "journalIssueId": 3862031,
+          "dateOfPublication": "2024 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Signal Transduct Target Ther",
+            "title": "Signal transduction and targeted therapy",
+            "essn": "2059-3635",
+            "issn": "2095-9907",
+            "isoabbreviation": "Signal Transduct Target Ther",
+            "nlmid": "101676423"
+          },
+          "printPublicationDate": "2024-12-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "343",
+        "abstractText": "Neutrophils, the most abundant type of granulocyte, are widely recognized as one of the pivotal contributors to the acute inflammatory response. Initially, neutrophils were considered the mobile infantry of the innate immune system, tasked with the immediate response to invading pathogens. However, recent studies have demonstrated that neutrophils are versatile cells, capable of regulating various biological processes and impacting both human health and disease. Cytokines and other active mediators regulate the functional activity of neutrophils by activating multiple receptors on these cells, thereby initiating downstream signal transduction pathways. Dysfunctions in neutrophils and disruptions in neutrophil homeostasis have been implicated in the pathogenesis of numerous diseases, including cancer and inflammatory disorders, often due to aberrant intracellular signaling. This review provides a comprehensive synthesis of neutrophil biological functions, integrating recent advancements in this field. Moreover, it examines the biological roles of receptors on neutrophils and downstream signaling pathways involved in the regulation of neutrophil activity. The pathophysiology of neutrophils in numerous human diseases and emerging therapeutic approaches targeting them are also elaborated. This review also addresses the current limitations within the field of neutrophil research, highlighting critical gaps in knowledge that warrant further investigation. In summary, this review seeks to establish a comprehensive and multidimensional model of neutrophil regulation, providing new perspectives for potential clinical applications and further research.",
+        "affiliation": "Department of Hand and Foot Surgery, Orthopedics Center, The First Hospital of Jilin University, Changchun, People's Republic of China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Natural Science Foundation of Jilin Province (Natural Science Foundation of Jilin Province of China)",
+              "grantId": "Grant No.20210101310JC",
+              "orderIn": 0
+            },
+            {
+              "agency": "Natural Science Foundation of Jilin Province",
+              "grantId": "Grant No.20210101310JC",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cytokines",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunity, Innate",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Cytokines",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41392-024-02049-y"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11627463"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11627463?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 152,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2024-12-05",
+        "dateOfCreation": "2024-12-05",
+        "dateOfRevision": "2025-07-29",
+        "electronicPublicationDate": "2024-12-06",
+        "firstPublicationDate": "2024-12-06",
+        "firstIndexDate": "2024-12-06",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

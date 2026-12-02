@@ -1,0 +1,364 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/ijms21041183\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32053993",
+        "source": "MED",
+        "pmid": "32053993",
+        "pmcid": "PMC7072819",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7072819"
+          ]
+        },
+        "doi": "10.3390/ijms21041183",
+        "title": "The Impact of Hypoxia on Neutrophil Degranulation and Consequences for the Host.",
+        "authorString": "Lodge KM, Cowburn AS, Li W, Condliffe AM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Lodge KM",
+              "lastName": "Lodge",
+              "firstName": "Katharine M",
+              "initials": "KM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3203-9941"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Medicine, National Heart and Lung Institute, Imperial College London, London SW3 6LY, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cowburn AS",
+              "lastName": "Cowburn",
+              "firstName": "Andrew S",
+              "initials": "AS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9145-4275"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Medicine, National Heart and Lung Institute, Imperial College London, London SW3 6LY, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li W",
+              "lastName": "Li",
+              "firstName": "Wei",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1924-3120"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, University of Cambridge, Cambridge CB2 0SP, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Condliffe AM",
+              "lastName": "Condliffe",
+              "firstName": "Alison M",
+              "initials": "AM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Infection, Immunity and Cardiovascular Diseases, University of Sheffield, Sheffield S10 2RX, UK."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9145-4275"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1924-3120"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3203-9941"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "21",
+          "journalIssueId": 2913287,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Int J Mol Sci",
+            "title": "International journal of molecular sciences",
+            "essn": "1422-0067",
+            "issn": "1422-0067",
+            "isoabbreviation": "Int J Mol Sci",
+            "nlmid": "101092791"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E1183",
+        "abstractText": "Neutrophils are key effector cells of innate immunity, rapidly recruited to defend the host against invading pathogens. Neutrophils may kill pathogens intracellularly, following phagocytosis, or extracellularly, by degranulation and the release of neutrophil extracellular traps; all of these microbicidal strategies require the deployment of cytotoxic proteins and proteases, packaged during neutrophil development within cytoplasmic granules. Neutrophils operate in infected and inflamed tissues, which can be profoundly hypoxic. Neutrophilic infiltration of hypoxic tissues characterises a myriad of acute and chronic infectious and inflammatory diseases, and as well as potentially protecting the host from pathogens, neutrophil granule products have been implicated in causing collateral tissue damage in these scenarios. This review discusses the evidence for the enhanced secretion of destructive neutrophil granule contents observed in hypoxic environments and the potential mechanisms for this heightened granule exocytosis, highlighting implications for the host. Understanding the dichotomy of the beneficial and detrimental consequences of neutrophil degranulation in hypoxic environments is crucial to inform potential neutrophil-directed therapeutics in order to limit persistent, excessive, or inappropriate inflammation.",
+        "affiliation": "Faculty of Medicine, National Heart and Lung Institute, Imperial College London, London SW3 6LY, UK.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "PG/17/1/32532",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "PG/17/58/33134",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/M012328/2",
+              "orderIn": 0
+            },
+            {
+              "agency": "BMA Foundation for Medical Research",
+              "grantId": "Josephine Lansdell 2017",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/No2995X/1",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Secretory Vesicles",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Hypoxia"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Degranulation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophil Activation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunity, Innate"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Extracellular Traps",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hypoxia",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Infections",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Neutrophils",
+            "Hypoxia",
+            "Degranulation"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/ijms21041183"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7072819"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7072819?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 89,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-11-20",
+        "dateOfCreation": "2020-02-15",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2020-02-11",
+        "firstPublicationDate": "2020-02-11",
+        "firstIndexDate": "2020-02-15",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

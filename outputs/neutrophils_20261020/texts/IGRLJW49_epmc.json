@@ -1,0 +1,379 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1084/jem.20181886\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30792185",
+        "source": "MED",
+        "pmid": "30792185",
+        "pmcid": "PMC6400530",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6400530"
+          ]
+        },
+        "doi": "10.1084/jem.20181886",
+        "title": "Reactive species and pathogen antioxidant networks during phagocytosis.",
+        "authorString": "Piacenza L, Trujillo M, Radi R.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Piacenza L",
+              "lastName": "Piacenza",
+              "firstName": "Lucía",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departamento de Bioquímica, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
+                  },
+                  {
+                    "affiliation": "Center for Free Radical and Biomedical Research, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Trujillo M",
+              "lastName": "Trujillo",
+              "firstName": "Madia",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2087-017X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departamento de Bioquímica, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
+                  },
+                  {
+                    "affiliation": "Center for Free Radical and Biomedical Research, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Radi R",
+              "lastName": "Radi",
+              "firstName": "Rafael",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1114-1875"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departamento de Bioquímica, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay rradi@fmed.edu.uy."
+                  },
+                  {
+                    "affiliation": "Center for Free Radical and Biomedical Research, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1114-1875"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2087-017X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "216",
+          "journalIssueId": 2789453,
+          "dateOfPublication": "2019 Mar",
+          "monthOfPublication": 3,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "J Exp Med",
+            "title": "The Journal of experimental medicine",
+            "essn": "1540-9538",
+            "issn": "0022-1007",
+            "nlmid": "2985109R",
+            "isoabbreviation": "J Exp Med"
+          },
+          "printPublicationDate": "2019-03-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "501-516",
+        "abstractText": "The generation of phagosomal cytotoxic reactive species (i.e., free radicals and oxidants) by activated macrophages and neutrophils is a crucial process for the control of intracellular pathogens. The chemical nature of these species, the reactions they are involved in, and the subsequent effects are multifaceted and depend on several host- and pathogen-derived factors that influence their production rates and catabolism inside the phagosome. Pathogens rely on an intricate and synergistic antioxidant armamentarium that ensures their own survival by detoxifying reactive species. In this review, we discuss the generation, kinetics, and toxicity of reactive species generated in phagocytes, with a focus on the response of macrophages to internalized pathogens and concentrating on <i>Mycobacterium tuberculosis</i> and <i>Trypanosoma cruzi</i> as examples of bacterial and parasitic infection, respectively. The ability of pathogens to deal with host-derived reactive species largely depends on the competence of their antioxidant networks at the onset of invasion, which in turn can tilt the balance toward pathogen survival, proliferation, and virulence over redox-dependent control of infection.",
+        "affiliation": "Departamento de Bioquímica, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "review-article",
+            "Review",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "1R01AI095173",
+              "orderIn": 0
+            },
+            {
+              "agency": "Fundación Manuel Pérez via Ley de Fundaciones",
+              "orderIn": 0
+            },
+            {
+              "agency": "Comisión Sectorial de Investigación Científica",
+              "grantId": "CSIC Grupos 2014",
+              "orderIn": 0
+            },
+            {
+              "agency": "Comisión Sectorial de Investigación Científica",
+              "grantId": "CSIC I+D 2016",
+              "orderIn": 0
+            },
+            {
+              "agency": "Programa de Desarrollo de Ciencias Básicas",
+              "orderIn": 0
+            },
+            {
+              "agency": "Espacio Interdisciplinario",
+              "grantId": "Centros 2015",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI095173",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Macrophages",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Trypanosoma cruzi",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PY",
+                    "qualifierName": "pathogenicity"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mycobacterium tuberculosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PY",
+                    "qualifierName": "pathogenicity"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reactive Oxygen Species",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Enzymes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Antioxidants",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Virulence"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phagocytosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Host-Pathogen Interactions"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Enzymes",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Antioxidants",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Reactive Oxygen Species",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1084/jem.20181886"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6400530"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6400530?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 64,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "license": "cc by-nc-sa",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-03-23",
+        "dateOfCreation": "2019-02-23",
+        "dateOfRevision": "2024-09-22",
+        "electronicPublicationDate": "2019-02-21",
+        "firstPublicationDate": "2019-02-21",
+        "firstIndexDate": "2019-02-23",
+        "fullTextReceivedDate": "2025-02-05",
+        "embargoDate": "2019-09-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

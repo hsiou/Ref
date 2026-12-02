@@ -1,0 +1,556 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41419-020-02914-y\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32848141",
+        "source": "MED",
+        "pmid": "32848141",
+        "pmcid": "PMC7450061",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7450061"
+          ]
+        },
+        "doi": "10.1038/s41419-020-02914-y",
+        "title": "Adipose-derived mesenchymal stromal cells promote corneal wound healing by accelerating the clearance of neutrophils in cornea.",
+        "authorString": "Shang Q, Chu Y, Li Y, Han Y, Yu D, Liu R, Zheng Z, Song L, Fang J, Li X, Cao L, Gong Z, Zhang L, Chen Y, Wang Y, Shao C, Shi Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Shang Q",
+              "lastName": "Shang",
+              "firstName": "Qianwen",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chu Y",
+              "lastName": "Chu",
+              "firstName": "Yunpeng",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Y",
+              "lastName": "Li",
+              "firstName": "Yanan",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Han Y",
+              "lastName": "Han",
+              "firstName": "Yuyi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-6927-7874"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Ophthalmology, The Affiliated Hospital of Jiangnan University, 200 Huihe Road, Wuxi, 214062, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yu D",
+              "lastName": "Yu",
+              "firstName": "Daojiang",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Second Affiliated Hospital of Soochow University, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu R",
+              "lastName": "Liu",
+              "firstName": "Rui",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5002-7311"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zheng Z",
+              "lastName": "Zheng",
+              "firstName": "Zhiyuan",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2507-3751"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Song L",
+              "lastName": "Song",
+              "firstName": "Lin",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fang J",
+              "lastName": "Fang",
+              "firstName": "Jiankai",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li X",
+              "lastName": "Li",
+              "firstName": "Xiaolei",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cao L",
+              "lastName": "Cao",
+              "firstName": "Lijuan",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gong Z",
+              "lastName": "Gong",
+              "firstName": "Zheng",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang L",
+              "lastName": "Zhang",
+              "firstName": "Liying",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chen Y",
+              "lastName": "Chen",
+              "firstName": "Yongjing",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Y",
+              "lastName": "Wang",
+              "firstName": "Ying",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Stem Cell Biology, Shanghai Jiao Tong University School of Medicine and Shanghai Institutes for Biological Science, Chinese Academy of Sciences, Shanghai, 200025, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shao C",
+              "lastName": "Shao",
+              "firstName": "Changshun",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2618-9342"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China. shaoc@suda.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shi Y",
+              "lastName": "Shi",
+              "firstName": "Yufang",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8964-319X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China. yfshi@suda.edu.cn."
+                  },
+                  {
+                    "affiliation": "Key Laboratory of Stem Cell Biology, Shanghai Jiao Tong University School of Medicine and Shanghai Institutes for Biological Science, Chinese Academy of Sciences, Shanghai, 200025, China. yfshi@suda.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8964-319X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2224-9451"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2571-9367"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2697-6496"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5002-7311"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2507-3751"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2618-9342"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-6927-7874"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "11",
+          "journalIssueId": 2995878,
+          "dateOfPublication": "2020 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Cell Death Dis",
+            "title": "Cell death & disease",
+            "essn": "2041-4889",
+            "issn": "2041-4889",
+            "isoabbreviation": "Cell Death Dis",
+            "nlmid": "101524092"
+          },
+          "printPublicationDate": "2020-08-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "707",
+        "abstractText": "The dome-shaped cornea is a transparent, non-vascularized, and epithelialized highly organized tissue. Physical and chemical injuries may trigger corneal wound healing (CWH) response and result in neovascularization that impairs the visual function. CWH involves not only migration, proliferation, and differentiation of the cells in different layers of cornea, but also the mobilization of immune cells. We demonstrated here that human adipose-derived mesenchymal stromal cells (ADSCs) could effectively inhibit neovascularization during ethanol-induced injury in mouse cornea. Importantly, we found that while neutrophils are essential for CWH, excessive and prolonged neutrophil retention during the granulation stage contributes to neovascularization. ADSCs were found to promote the clearance of neutrophils in the cornea during the granulation stage, likely via increasing the reverse transendothelial cell migration of CXCR4<sup>high</sup> neutrophils from cornea to the lung. Our results demonstrate that ADSCs are effective in treating CWH-induced neovascularization and modulation of neutrophil clearance could be novel strategies for better vision recovery after injury.",
+        "affiliation": "The First Affiliated Hospital of Soochow University, State Key Laboratory of Radiation Medicine and Protection, Institutes for Translational Medicine, Soochow University Medical College, Suzhou, Jiangsu, 215123, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cornea",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mesenchymal Stem Cells",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Skin",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Inbred BALB C"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mesenchymal Stem Cell Transplantation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Wound Healing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Differentiation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "China"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Corneal Injuries",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41419-020-02914-y"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7450061"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7450061?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "39837821",
+              "reference": "Cell Death Dis. 2025 Jan 21;16(1):32. doi: 10.1038/s41419-024-07295-0",
+              "type": "Erratum in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 40,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2021-04-20",
+        "dateOfCreation": "2020-08-28",
+        "dateOfRevision": "2025-01-30",
+        "electronicPublicationDate": "2020-08-26",
+        "firstPublicationDate": "2020-08-26",
+        "firstIndexDate": "2020-08-28",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3389/fcell.2018.00109\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30234114",
+        "source": "MED",
+        "pmid": "30234114",
+        "pmcid": "PMC6131573",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6131573"
+          ]
+        },
+        "doi": "10.3389/fcell.2018.00109",
+        "title": "Autophagy in Neutrophils: From Granulopoiesis to Neutrophil Extracellular Traps.",
+        "authorString": "Skendros P, Mitroulis I, Ritis K.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Skendros P",
+              "lastName": "Skendros",
+              "firstName": "Panagiotis",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0456-7015"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Hematology, Department of Medicine, Democritus University of Thrace, Alexandroupolis, Greece."
+                  },
+                  {
+                    "affiliation": "First Department of Internal Medicine, University Hospital of Alexandroupolis, Democritus University of Thrace, Alexandroupolis, Greece."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mitroulis I",
+              "lastName": "Mitroulis",
+              "firstName": "Ioannis",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Hematology, Department of Medicine, Democritus University of Thrace, Alexandroupolis, Greece."
+                  },
+                  {
+                    "affiliation": "First Department of Internal Medicine, University Hospital of Alexandroupolis, Democritus University of Thrace, Alexandroupolis, Greece."
+                  },
+                  {
+                    "affiliation": "Institute for Clinical Chemistry and Laboratory Medicine, Technische Universität Dresden, Dresden, Germany."
+                  },
+                  {
+                    "affiliation": "National Center for Tumor Diseases, Dresden, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ritis K",
+              "lastName": "Ritis",
+              "firstName": "Konstantinos",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Hematology, Department of Medicine, Democritus University of Thrace, Alexandroupolis, Greece."
+                  },
+                  {
+                    "affiliation": "First Department of Internal Medicine, University Hospital of Alexandroupolis, Democritus University of Thrace, Alexandroupolis, Greece."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0456-7015"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "6",
+          "journalIssueId": 2649712,
+          "dateOfPublication": "2018 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Front Cell Dev Biol",
+            "title": "Frontiers in cell and developmental biology",
+            "essn": "2296-634X",
+            "issn": "2296-634X",
+            "isoabbreviation": "Front Cell Dev Biol",
+            "nlmid": "101630250"
+          },
+          "printPublicationDate": "2018-01-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "109",
+        "abstractText": "Autophagy is an evolutionarily conserved intracellular degradation system aiming to maintain cell homeostasis in response to cellular stress. At physiological states, basal or constitutive level of autophagy activity is usually low; however, it is markedly up-regulated in response to oxidative stress, nutrient starvation, and various immunological stimuli including pathogens. Many studies over the last years have indicated the implication of autophagy in a plethora of cell populations and functions. In this review, we focus on the role of autophagy in the biology of neutrophils. Early studies provided a link between autophagy and neutrophil cell death, a process essential for resolution of inflammation. Since then, several lines of evidence both in the human system and in murine models propose a critical role for autophagy in neutrophil-driven inflammation and defense against pathogens. Autophagy is essential for major neutrophil functions, including degranulation, reactive oxygen species production, and release of neutrophil extracellular traps. Going back to neutrophil generation in the bone marrow, autophagy plays a critical role in myelopoiesis, driving the differentiation of progenitor cells of the myeloid lineage toward neutrophils. Taken together, in this review we discuss the functional role of autophagy in neutrophils throughout their life, from their production in the bone marrow to inflammatory responses and NETotic cell death.",
+        "affiliation": "Laboratory of Molecular Hematology, Department of Medicine, Democritus University of Thrace, Alexandroupolis, Greece.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Phagocytosis",
+            "Inflammation",
+            "Degranulation",
+            "neutrophil",
+            "Autophagy",
+            "Granulopoiesis",
+            "Neutrophil Extracellular Traps"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3389/fcell.2018.00109"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6131573"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6131573?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 104,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2018-09-21",
+        "dateOfRevision": "2020-10-01",
+        "electronicPublicationDate": "2018-09-04",
+        "firstPublicationDate": "2018-09-04",
+        "firstIndexDate": "2018-09-20",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

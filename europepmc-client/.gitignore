@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+downloads/
+*.part
+upstream-*
+sample-cloud-list.xml
+pmc-cloud-README.txt

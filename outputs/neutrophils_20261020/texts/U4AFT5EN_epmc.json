@@ -1,0 +1,393 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1172/JCI57990\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "22156198",
+        "source": "MED",
+        "pmid": "22156198",
+        "pmcid": "PMC3248287",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC3248287"
+          ]
+        },
+        "doi": "10.1172/jci57990",
+        "title": "A subset of neutrophils in human systemic inflammation inhibits T cell responses through Mac-1.",
+        "authorString": "Pillay J, Kamp VM, van Hoffen E, Visser T, Tak T, Lammers JW, Ulfman LH, Leenen LP, Pickkers P, Koenderman L.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Pillay J",
+              "lastName": "Pillay",
+              "firstName": "Janesh",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8037-6638"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Respiratory Medicine, University Medical Center Utrecht, Utrecht, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kamp VM",
+              "lastName": "Kamp",
+              "firstName": "Vera M",
+              "initials": "VM"
+            },
+            {
+              "fullName": "van Hoffen E",
+              "lastName": "van Hoffen",
+              "firstName": "Els",
+              "initials": "E"
+            },
+            {
+              "fullName": "Visser T",
+              "lastName": "Visser",
+              "firstName": "Tjaakje",
+              "initials": "T"
+            },
+            {
+              "fullName": "Tak T",
+              "lastName": "Tak",
+              "firstName": "Tamar",
+              "initials": "T"
+            },
+            {
+              "fullName": "Lammers JW",
+              "lastName": "Lammers",
+              "firstName": "Jan-Willem",
+              "initials": "JW"
+            },
+            {
+              "fullName": "Ulfman LH",
+              "lastName": "Ulfman",
+              "firstName": "Laurien H",
+              "initials": "LH"
+            },
+            {
+              "fullName": "Leenen LP",
+              "lastName": "Leenen",
+              "firstName": "Luke P",
+              "initials": "LP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8385-1801"
+              }
+            },
+            {
+              "fullName": "Pickkers P",
+              "lastName": "Pickkers",
+              "firstName": "Peter",
+              "initials": "P"
+            },
+            {
+              "fullName": "Koenderman L",
+              "lastName": "Koenderman",
+              "firstName": "Leo",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5636-6453"
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8037-6638"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8385-1801"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5636-6453"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "recommended_reviews"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "122",
+          "journalIssueId": 1892922,
+          "dateOfPublication": "2012 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2012,
+          "journal": {
+            "medlineAbbreviation": "J Clin Invest",
+            "title": "The Journal of clinical investigation",
+            "essn": "1558-8238",
+            "issn": "0021-9738",
+            "nlmid": "7802877",
+            "isoabbreviation": "J Clin Invest"
+          },
+          "printPublicationDate": "2012-01-01"
+        },
+        "pubYear": "2012",
+        "pageInfo": "327-336",
+        "abstractText": "Suppression of immune responses is necessary to limit damage to host tissue during inflammation, but it can be detrimental in specific immune responses, such as sepsis and antitumor immunity. Recently, immature myeloid cells have been implicated in the suppression of immune responses in mouse models of cancer, infectious disease, bone marrow transplantation, and autoimmune disease. Here, we report the identification of a subset of mature human neutrophils (CD11cbright/CD62Ldim/CD11bbright/CD16bright) as what we believe to be a unique circulating population of myeloid cells, capable of suppressing human T cell proliferation. These cells were observed in humans in vivo during acute systemic inflammation induced by endotoxin challenge or by severe injury. Local release of hydrogen peroxide from the neutrophils into the immunological synapse between the neutrophils and T cells mediated the suppression of T cell proliferation and required neutrophil expression of the integrin Mac-1 (αMβ2). Our data demonstrate that suppression of T cell function can be accomplished by a subset of human neutrophils that can be systemically induced in response to acute inflammation. Identification of the pivotal role of neutrophil Mac-1 and ROS in this process provides a potential target for modulating immune responses in humans.",
+        "affiliation": "Department of Respiratory Medicine, University Medical Center Utrecht, Utrecht, The Netherlands.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "CL",
+                    "qualifierName": "classification"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "T-Lymphocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reactive Oxygen Species",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lipopolysaccharides",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "AD",
+                    "qualifierName": "administration & dosage"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Macrophage-1 Antigen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Coculture Techniques"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Injections, Intravenous"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lymphocyte Activation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immune Tolerance"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunological Synapses",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Lipopolysaccharides",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Macrophage-1 Antigen",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Reactive Oxygen Species",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://www.jci.org/articles/view/57990/files/pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/JCI57990"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3248287"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3248287?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/jci57990"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 712,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct"
+          ]
+        },
+        "dateOfCompletion": "2012-03-06",
+        "dateOfCreation": "2011-12-14",
+        "dateOfRevision": "2022-03-21",
+        "electronicPublicationDate": "2011-12-12",
+        "firstPublicationDate": "2011-12-12",
+        "firstIndexDate": "2011-12-15",
+        "fullTextReceivedDate": "2025-02-02",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

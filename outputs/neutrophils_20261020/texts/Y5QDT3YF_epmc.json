@@ -1,0 +1,450 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/ijms21041275\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32070069",
+        "source": "MED",
+        "pmid": "32070069",
+        "pmcid": "PMC7072868",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7072868"
+          ]
+        },
+        "doi": "10.3390/ijms21041275",
+        "title": "Interleukin-17A and Keratinocytes in Psoriasis.",
+        "authorString": "Furue M, Furue K, Tsuji G, Nakahara T.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Furue M",
+              "lastName": "Furue",
+              "firstName": "Masutaka",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Dermatology, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  },
+                  {
+                    "affiliation": "Research and Clinical Center for Yusho and Dioxin, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  },
+                  {
+                    "affiliation": "Division of Skin Surface Sensing, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Furue K",
+              "lastName": "Furue",
+              "firstName": "Kazuhisa",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Dermatology, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tsuji G",
+              "lastName": "Tsuji",
+              "firstName": "Gaku",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Dermatology, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  },
+                  {
+                    "affiliation": "Research and Clinical Center for Yusho and Dioxin, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nakahara T",
+              "lastName": "Nakahara",
+              "firstName": "Takeshi",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2811-8273"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Dermatology, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  },
+                  {
+                    "affiliation": "Division of Skin Surface Sensing, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2967-1073"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0475-8903"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2811-8273"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "21",
+          "journalIssueId": 2913287,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Int J Mol Sci",
+            "title": "International journal of molecular sciences",
+            "essn": "1422-0067",
+            "issn": "1422-0067",
+            "isoabbreviation": "Int J Mol Sci",
+            "nlmid": "101092791"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E1275",
+        "abstractText": "The excellent clinical efficacy of anti-interleukin 17A (IL-17A) biologics on psoriasis indicates a crucial pathogenic role of IL-17A in this autoinflammatory skin disease. IL-17A accelerates the proliferation of epidermal keratinocytes. Keratinocytes produce a myriad of antimicrobial peptides and chemokines, such as CXCL1, CXCL2, CXCL8, and CCL20. Antimicrobial peptides enhance skin inflammation. IL-17A is capable of upregulating the production of these chemokines and antimicrobial peptides in keratinocytes. CXCL1, CXCL2, and CXCL8 recruit neutrophils and CCL20 chemoattracts IL-17A-producing CCR6<sup>+</sup> immune cells, which further contributes to forming an IL-17A-rich milieu. This feed-forward pathogenic process results in characteristic histopathological features, such as epidermal hyperproliferation, intraepidermal neutrophilic microabscess, and dermal CCR6<sup>+</sup> cell infiltration. In this review, we focus on IL-17A and keratinocyte interaction regarding psoriasis pathogenesis.",
+        "affiliation": "Department of Dermatology, Graduate School of Medical Sciences, Kyushu University, Maidashi 3-1-1, Higashiku, Fukuoka 812-8582, Japan.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "grant from The Ministry of Health, Labour, and Welfare in Japan",
+              "grantId": "H30-Shokuhin-Shitei-005",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Epidermis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Keratinocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Psoriasis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Interleukin-8",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Interleukin-17",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Proliferation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chemokine CXCL1",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chemokine CCL20",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chemokine CXCL2",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Keratinocytes",
+            "Psoriasis",
+            "CCL20",
+            "Antimicrobial peptides",
+            "Th17",
+            "Koebner Phenomenon",
+            "Interleukin-17a",
+            "Cxcl8",
+            "Cxcl1",
+            "Ilc3"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "CCL20 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CXCL1 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Interleukin-8",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Interleukin-17",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CXCL2 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CXCL8 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "IL17A protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Chemokine CXCL1",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Chemokine CXCL2",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Chemokine CCL20",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.mdpi.com/1422-0067/21/4/1275/pdf?version=1582598956"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/ijms21041275"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7072868"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7072868?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 234,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2020-11-19",
+        "dateOfCreation": "2020-02-20",
+        "dateOfRevision": "2020-11-19",
+        "electronicPublicationDate": "2020-02-13",
+        "firstPublicationDate": "2020-02-13",
+        "firstIndexDate": "2020-02-20",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

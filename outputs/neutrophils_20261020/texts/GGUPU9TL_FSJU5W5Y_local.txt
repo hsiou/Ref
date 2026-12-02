@@ -1,0 +1,969 @@
+Articles
+https://doi.org/10.1038/s41590-019-0343-z
+1Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany. 2Institute of Medical Informatics, University of Muenster, Muenster, Germany. 3Institute of Neuropathology, Faculty of Medicine, University of Freiburg, Freiburg, Germany. 4Faculty of Biology, University of Freiburg, Freiburg, Germany. 5Max-Delbrück-Center for Molecular Medicine, Berlin, Germany. 6Department of Medicine A, University Hospital Muenster, Muenster, Germany. 7Institute of Immunology, University of Muenster, Muenster, Germany. 8Signalling Research Centres BIOSS and CIBSS, University of Freiburg, Freiburg, Germany. 9Center for NeuroModulation, Faculty of Medicine, University of Freiburg, Freiburg, Germany. 10Research Group Microbial Immunology, Leibniz Institute for Natural Product Research and Infection Biology-Hans Knoell Institute, Jena, Germany. 11Institute for Microbiology, Friedrich-SchillerUniversity, Jena, Germany. 12Present address: Roche Pharmaceuticals Research and Early Development Informatics, Roche Innovation Center Basel, Basel, Switzerland. *e-mail: frank.rosenbauer@ukmuenster.de
+N
+eutrophils are short-lived innate immune cells that form the first line of defense against microbial infections1. To protect the host from invading pathogens, neutrophils apply a variety of defense strategies that include releasing effector molecules via degranulation, forming reactive oxygen species (ROS), performing phagocytosis and generating neutrophil extracellular traps2. Neutrophils are also critical to the regulation of the innate and adaptive immune system, owing to their role in the release of immunoactivating or -suppressing cytokines3,4. In addition to these protective functions, however, neutrophils are also thought to be involved in immune-mediated diseases including rheumatoid arthritis, ulcerative colitis and Crohn’s disease5–7. Furthermore, the disease pathogenesis in a murine model of rheumatoid arthritis was prevented by administering neutrophil-depleting antibodies, suggesting that neutrophils may represent a valid therapeutic target for certain inflammatory disorders8. In spite of the important role of neutrophils in the immune response and immune-associated diseases, it is not known whether or not neutrophils control the extent of their functional activity by intrinsic epigenetic mechanisms9. However, such information could be helpful when considering neutrophils as a therapeutic target. Herein, we generated mice lacking the myeloid E twenty-six (ETS)domain transcription factor PU.1 specifically in neutrophils, leading to the discovery that PU.1 has a novel function as an epigenomic safeguard to ensure an appropriate neutrophil immune response.
+Results
+Granulocyte-specific PU.1 loss allows neutrophil homeostasis. To assess the role of PU.1 in late granulopoiesis, we crossed mice
+carrying floxed Spi1 alleles (Spi1f/f)10 with transgenic mice expressing Cre recombinase together with green fluorescent protein (GFP) specifically in the neutrophil lineage by the human MRP8 promoter11 (MRP8-Cre-IRES/GFP) (Supplementary Fig. 1a). We confirmed neutrophil-specific GFP expression in MRP8-Cre-IRES/GFP-Spi1f/f (hereafter termed PU.1ΔNeu) mice (Supplementary Fig. 1b). Crossing of PU.1ΔNeu animals with mice carrying a Cre-inducible yellow fluorescent protein (YFP) reporter12 showed that in addition to abundant MRP8-Cre activity in neutrophils, MRP8-Cre was also active in a small fraction (2.7%) of monocytes (Supplementary Fig. 1c). However, in contrast to the complete lack of PU.1 expression in neutrophils of PU.1ΔNeu mice, there was no detectable PU.1 reduction in their monocytes (Supplementary Fig. 1d–e). PU.1ΔNeu mice were macroscopically normal, had unchanged survival, and their B cell, T cell and monocyte numbers were comparable to those in wild-type PU.1 (PU.1WT) littermates (Supplementary Fig. 1g,h; data not shown); however, their white blood cell counts were moderately reduced (Supplementary Fig. 1i). Despite PU.1 loss, neutrophil numbers were not significantly altered in PU.1ΔNeu mice, and they expressed normal amounts of CD11b and Ly-6G, both markers of matured neutrophils (Fig. 1a,b). Although an increased amount of PU.1ΔNeu neutrophils showed retarded downregulation of c-Kit expression in the bone marrow, a significant proportion of them had turned off this progenitor marker and differentiated into morphologically mature cells with the characteristic multilobulated nucleus (Fig. 1c,d). These matured c-Kit− neutrophils contributed to neutrophil homeostasis in the periphery (Fig. 1e). Collectively, these data demonstrate that granulocyte-specific PU.1 deficiency is compatible with the production of homeostatic neutrophils.
+Safeguard function of PU.1 shapes the inflammatory epigenome of neutrophils
+Josephine Fischer 1, CarolinWalter2, AlexanderTönges1, HannaAleth1, MartaJoanaCostaJordão 3,4, Mathias Leddin5,12, VerenaGröning1, TabeaErdmann6, GeorgLenz6, JohannesRoth7, ThomasVogl7, Marco Prinz3,8,9, Martin Dugas2, Ilse D. Jacobsen 10,11 and Frank Rosenbauer 1*
+Neutrophils are essential first-line defense cells against invading pathogens, yet when inappropriately activated, their strong immune response can cause collateral tissue damage and contributes to immunological diseases. However, whether neutrophils can intrinsically titrate their immune response remains unknown. Here we conditionally deleted the Spi1 gene, which encodes the myeloid transcription factor PU.1, from neutrophils of mice undergoing fungal infection and then performed comprehensive epigenomic profiling. We found that as well as providing the transcriptional prerequisite for eradicating pathogens, the predominant function of PU.1 was to restrain the neutrophil defense by broadly inhibiting the accessibility of enhancers via the recruitment of histone deacetylase 1. Such epigenetic modifications impeded the immunostimulatory AP-1 transcription factor JUNB from entering chromatin and activating its targets. Thus, neutrophils rely on a PU.1-installed inhibitor program to safeguard their epigenome from undergoing uncontrolled activation, protecting the host against an exorbitant innate immune response.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+PU.1 controls multiple immune genes in neutrophils. The notion that PU.1ΔNeu mice produced mature neutrophils was further underlined by whole-transcriptome profiling of neutrophils from PU.1WT and PU.1ΔNeu mice. We found nearly 1,000 differentially expressed transcripts, 443 of which were decreased and 555 increased in PU.1-deleted neutrophils (Fig. 1f). Functional annotations of the
+differentially expressed transcripts revealed that differentiationassociated gene sets were not significantly changed in PU.1ΔNeu neutrophils (Fig. 1g and Supplementary Fig. 1j). By contrast, the top-ranked Gene Ontology (GO) sets downregulated in PU.1ΔNeu neutrophils represented immunological terms, which included genes with well-established inflammatory functions (Fig. 1g and
+200K
+d
+a
+e
+f
+PU.1∆Neu
+0.5
+1.5
+1.0
+0
+2.0
+Neutrophils (×107)
+Bone marrow
+PU.1WT
+PU.1∆Neu
+PU.1WT
+PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT
+PU.1∆Neu
+PU.1WT
+PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT
+0.5
+1.5
+1.0
+0
+2.0
+Neutrophils (×106)
+Spleen
+0.5
+1.5
+1.0
+0
+Peripheral blood
+36.3 ± 1.5 40.6 ± 2.3
+50.4 ± 3.2
+bc
+6.6 ± 0.5
+41.7 ± 9.0
+20.8 ± 6.0
+98.7 ± 0.3
+0.6 ± 0.1
+98.2 ± 0.4
+1.0 ± 0.3
+123 –log10(q)
+0
+Inflammatory response
+NF-κB import into nucleus
+TLR signaling pathway
+Granulocyte differentiation
+Myeloid cell differentiation
+1
+2
+3
+292
+1,822
+Rank position
+g
+443 555
+PU.1∆Neu
+PU.1WT
+Neutrophils (103 μl−1)
+0
+Ly-6G–APC
+CD11b–V450
+c-Kit–PE/Cy7
+Gr-1–APC
+0
+104
+103
+105
+0
+104
+103
+105
+FSC-A
+0 100K
+0
+c-Kit–PE/Cy7
+101 102 103 104 105 0 101 102 103 104 105
+105
+104
+103
+102
+101
+Fig. 1 | Neutrophil homeostasis in PU.1∆Neu mice. a, Absolute numbers (by flow cytometry) of neutrophils in the indicated organs of PU.1WT (left and middle, n = 5; right, n = 8) and PU.1ΔNeu (left, n = 4; middle, n = 6; right, n = 8) mice. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. b,c, Flow cytometry analysis of BM cells from PU.1WT and PU.1ΔNeu mice (n = 4 each, except for PU.1WT in c for which n = 2). Numbers in outlined areas indicate mean ± s.d. percentage of neutrophils. d, Morphological analysis of cytospins stained with Giemsa of neutrophils (CD11b+Ly-6G+) isolated from the BM of PU.1WT and PU.1ΔNeu mice. Scale bars, 10 μm. Shown is one of two independent experiments with similar results. e, Flow cytometry analysis of peripheral blood neutrophils (CD11b+Gr-1+-gated) from PU.1WT and PU.1ΔNeu mice (n = 4 each). Numbers in outlined areas indicate mean ± s.d. percentage of c-Kit-expressing cells. f, Transcriptomics analysis of differentially expressed genes in neutrophils (Gr-1+) flow sorted from the BM of PU.1WT (n = 2) versus PU.1ΔNeu (n = 3) mice. The data were obtained by microarray analysis. g, GO analysis of the genes (n = 443) differentially expressed between PU.1WT and PU.1ΔNeu neutrophils obtained from the microarray data indicated in f. Rank positions are given on the right.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+Supplementary Fig. 1k,l). Thus, PU.1 deficiency in neutrophils had only a marginal impact on the expression of differentiation genes but broadly affected genes controlling infection and inflammation.
+Neutrophils require PU.1 to clear fungal infections in vivo. To study PU.1 functions in neutrophils in vivo, we employed a systemic Candida albicans infection model, as neutrophils are the most important fungicidal effector cells during early stages of systemic candidiasis in both humans and mice13,14. We intravenously infected PU.1WT and PU.1ΔNeu mice with a lethal dose of C. albicans and monitored survival (Supplementary Fig. 2a). PU.1ΔNeu mice died significantly earlier than the controls (Fig. 2a). Using a lower infectious dose that prolonged survival, we conducted in-depth analyses one and three days after infection, focusing on the kidneys as the major target organs in mouse systemic candidiasis15 (Supplementary Fig. 2b). PU.1ΔNeu mice revealed enlarged kidneys compared with kidneys of PU.1WT mice (Fig. 2b). In line with this, we observed increased numbers of abscesses associated with C. albicans hyphae formation (Fig. 2c) and a higher fungal burden in the kidneys of PU.1ΔNeu mice (Fig. 2d). We observed the same tendency for the fungal load in brains (Supplementary Fig. 2c,d). We assessed individual neutrophil functions in the infected mice. The first step in the neutrophil response to Candida infections is cell activation16, which coincides with downregulation of L-selectin (CD62L) cell surface expression17. Unexpectedly, C. albicansinfected PU.1ΔNeu mice revealed an increased frequency of CD62Llo neutrophils (Fig. 2e and Supplementary Fig. 2e), suggesting greater neutrophil activation. Since the frequency of CD62Llo neutrophils was similarly low in uninfected wild-type and uninfected PU.1ΔNeu mice (Supplementary Fig. 2f), we conclude that the increased neutrophil activity in infected PU.1ΔNeu mice was pathogen triggered. This conclusion was supported by higher CD11b expression (also associated with leukocyte activation18,19) on the neutrophils of infected but not uninfected PU.1ΔNeu mice (Supplementary Fig. 2g; data not shown). Next, we analyzed the ability of PU.1-deficient neutrophils to migrate into inflamed tissues. However, the numbers of neutrophils in kidneys of infected mutant mice were even higher than in wild-type animals (Fig. 2f). This finding coincided with a higher kidney-to-blood neutrophil ratio in PU.1ΔNeu mice, suggesting that more PU.1-deficient neutrophils migrated to infected tissue (Supplementary Fig. 2h). Finally, we measured neutrophil ROS production in response to stimulation with heat-inactivated C. albicans. In line with previous results20, flow-sorted PU.1ΔNeu neutrophils produced significantly less ROS than their PU.1WT counterparts (Fig. 2g), suggesting that the primary reason PU.1ΔNeu mice are more susceptible to C. albicans is because of their impaired ability to kill the pathogen. Reduced ROS in PU.1ΔNeu neutrophils coincided with impaired expression of several NADPH oxidase subunits as well as the pattern recognition receptors dectin-1 and dectin-2, which are important for recognizing fungi21, suggesting that impaired ROS production in PU.1ΔNeu neutrophils occurred because of both reduced NADPH activity and impaired pathogen sensing (Supplementary Fig. 2h,i). Overall, our data indicate that PU.1 has opposing functions in normal neutrophils: it promotes microbial sensing and killing but inhibits activation and mobilization.
+PU.1-deficient neutrophils are intrinsically hyperactive. To investigate whether the immune functions inhibited by PU.1 are cell-autonomous features of PU.1ΔNeu neutrophils, we generated mixed bone marrow (BM) chimeras and infected them with C. albicans (Supplementary Fig. 3a). Chimeras that had received 1:1 mixtures of either PU.1WT or PU.1ΔNeu cells (both along with wild-type support cells), revealed similar infection severities as indicated by similar weight loss, kidney weight and C. albicans
+burden (Supplementary Fig. 3b–d). Nevertheless, the frequency of CD62Llo cells among PU.1ΔNeu neutrophils was higher than among PU.1WT neutrophils even under these comparable infectious conditions, suggesting that PU.1 loss resulted in cell-autonomous hyperactivation (Fig. 3a and Supplementary Fig. 3e). This hypothesis was supported further by the higher kidney-to-blood ratio in the PU.1ΔNeu BM-reconstituted mixed chimeras, indicating an increased mobilization of PU.1ΔNeu neutrophils into infected tissue (Fig. 3b). Next, we explored whether the hyperactive phenotype of PU.1ΔNeu neutrophils is of pathological relevance, because in the previous experiments we could not distinguish whether increased tissue destruction was caused by greater fungal growth or by enhanced neutrophil effector activity. To this end, we performed pathological analyses of kidneys from the C. albicans-infected BM chimeras in which fungal burdens were similar. Tissue necrosis is indicated by karyolysis and can be correlated with the frequency of accompanying demarcating Mac-3+ myeloid cells22,23. Indeed, Mac-3+ cell frequency was increased in necrotic kidney areas of the PU.1ΔNeu BM-reconstituted mixed chimeras, suggesting that PU.1-deficient neutrophils caused more tissue destruction (Fig. 3c). In line with this, PU.1ΔNeu neutrophils showed increased expression of the degranulation marker CD63 on their surface (Fig. 3d and Supplementary Fig. 3f), suggestive of greater degranulation capacity24. Indeed, the kidneys of PU.1ΔNeu BM-reconstituted mixed chimeras contained higher amounts of neutrophil elastase (NE), known for its tissue destructive capacity25 (Fig. 3e). In addition to this greater tissue damaging activity, PU.1ΔNeu neutrophils exhibited higher expression of the monocyte-recruiting and -promoting chemokines Spp1, Csf1 and Ccl3 as compared with wild-type neutrophils (Fig. 3g)26–28. This finding was in line with higher kidney-to-peripheral blood ratios of inflammatory monocytes in the PU.1ΔNeu BM-reconstituted mixed chimeras, suggesting that PU.1-deficient neutrophils caused increased immune cell recruitment into infected tissue (Fig. 3f). Moreover, co-culture experiments revealed that in vitro-derived PU.1-deficient neutrophils stimulated BM-derived macrophages to higher proinflammatory gene expression than their wild-type counterparts, suggesting that PU.1-deficient neutrophils possess enhanced immunomodulatory potential (Supplementary Fig. 3g). Finally, we wanted to know whether the hyperactivity of PU.1ΔNeu neutrophils was a direct feature of PU.1 loss or the indirect result of an increase in other effector functions to compensate for the impaired ROS-production capacity of the PU.1ΔNeu neutrophils. We performed infection experiments using ΔCYBB mice lacking the Cybb gene encoding cytochrome b-245 β-chain, which forms the catalytic subunit gp91phox of the NADPH oxidase, to control for ROS-dependent functions29,30. Moreover, we employed a mutant C. albicans strain that overexpresses the transcription factor NRG1 (official gene name C7_04230W_A)31, such that it possesses an impaired capacity to form tissue-invasive hyphae, to minimize host-tissue destruction by the fungus32. Compared with PU.1WT mice, the infection severity and fungal burden were increased in PU.1ΔNeu mice, but they were even more increased in ΔCYBB mice (Supplementary Fig. 3h–j). Nevertheless, we detected enhanced recruitment of inflammatory monocytes and macrophages into kidneys exclusively in infected PU.1ΔNeu mice (Fig. 3h and Supplementary Fig. 3k). This enhanced recruitment was accompanied by increased colony-stimulating factor 1 (CSF1) secretion into the kidneys of PU.1ΔNeu mice (Fig. 3i). Furthermore, CD62Llo neutrophil frequency was increased in PU.1ΔNeu but not ΔCYBB mice (Supplementary Fig. 3l), altogether suggesting that the increased activity of PU.1-deficient neutrophils was independent of impaired ROS production. Collectively, the described experiments suggest that PU.1 ablation directly causes a neutrophil-intrinsic, pathologically relevant hyperactive state.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+100
+a
+c
+b
+d
+e
+f
+g
+80
+60
+40
+20
+0
+02468 Time after infection (d)
+Time after infection (d)
+Time after infection (d)
+2
+4
+6
+0
+13
+Kidney
+15
+10
+5
+0
+Peripheral-blood neutrophils
+Survival (%) CD62Llo (%)
+Fungal burden
+(×106 c.f.u. g−1)
+13
+0
+100
+200
+300
+400
+500
+Kidney weight (mg)
+0
+100
+200
+Ly-6G+ cells per mm2
+50
+150
+***
+***
+***
+**
+*
+***
+*
+50
+100
+Proportion of PU.1WT (%)
+0
+***
+ROS production
+PU.1WT
+PU.1WT
+PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+Fig. 2 | PU.1ΔNeu mice are deficient in clearing C. albicans infections. a, Survival curves of PU.1WT (n = 13) and PU.1ΔNeu (n = 16) mice infected with a lethal dose (5 × 105 colony-forming units, c.f.u.) of C. albicans. ***P ≤ 0.0001 (log-rank Mantel–Cox test). b, Kidney weights of PU.1WT (n = 6) and PU.1ΔNeu (n = 6) mice 3 d after infection with a sublethal dose (2 × 105 c.f.u.) of C. albicans. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. Data are from two independent experiments. ***P ≤ 0.0001 (unpaired t-test, two-tailed). c, Histological analysis of kidney sections stained with Grocott from mice inoculated with a sublethal infectious dose (2 × 105 c.f.u.) of C. albicans 3 d after infection. Scale bars, 50 μm. The pictures are representative of six different mice per genotype. d, Fungal burden of kidneys of PU.1WT (left, n = 5; right, n = 6) and PU.1ΔNeu (left and right, n = 6) mice 1 d and 3 d after C. albicans infection (2 × 105 c.f.u.). Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. Data are from two independent experiments. Left to right: **P ≤ 0.0034, ***P ≤ 0.0001 (unpaired t-test, two-tailed). e, Percentages of CD62Llo neutrophils in the peripheral blood of C. albicans-challenged (2 × 105 c.f.u.) PU.1WT (n = 3) and PU.1ΔNeu (n = 3) mice 1 d and 3 d after infection. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. Left to right: ***P ≤ 0.0001, *P = 0.0432 (unpaired t-test, two-tailed). f, Histological analysis of kidney sections stained with Ly-6G from mice inoculated with a sublethal infectious dose (2 × 105 c.f.u.) of C. albicans 3 d after infection (left). The graph on the right indicates the number of Ly-6G+ cells per counted section (minimum five sections per mouse). Each symbol represents an individual mouse (n = 3 per genotype); small horizontal lines indicate the mean ± s.e.m. Scale bar, 50 μm. *P = 0.0254 (unpaired t-test, two-tailed). g ROS production of neutrophils (CD11b+Ly6G+) isolated from BM of PU.1WT (n = 8) and PU.1ΔNeu (n = 9) mice after stimulation with heat-inactivated C. albicans cells. Data were obtained from eight independent experiments. Results are represented as percentage of wild-type neutrophil production. Small horizontal lines indicate the mean ± s.e.m. ***P ≤ 0.0001 (unpaired t-test, two-tailed).
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+PU.1 activates or inhibits distinct immune-related gene sets. We next explored the molecular mechanism by which PU.1 controls neutrophil functions, putting a particular focus on the mechanism behind the hyperactive PU.1-deficient phenotype. To standardize experimental conditions (for example, to expose the cells to equal C. albicans concentrations), we generated transiently immortalized lines from primary myeloid progenitor cells of both genotypes, PU.1WT and PU.1ΔNeu, using retroviral transduction to express an HoxB8–ERT fusion protein33 (Supplementary Fig. 4a–e). After withdrawal of estrogen, we differentiated both the HoxER-PU.1WT and HoxER-PU.1ΔNeu progenitors into non-proliferating mature neutrophils (Supplementary Fig. 4f,g), kept them with or without heat-inactivated C. albicans and then performed messenger RNA sequencing. In the unstimulated situation, we detected 3,108 genes differentially expressed between HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils (Fig. 4a). Most showed higher expression in HoxERPU.1ΔNeu cells, suggesting that PU.1 mainly inhibits gene expression in neutrophils (Fig. 4b). Using gene set enrichment analysis (GSEA), we revealed that gene expression differences in differentiated HoxER neutrophils correlated closely with those seen in neutrophils freshly sorted from PU.1WT and PU.1ΔNeu mice (Supplementary Fig. 4h,i). Moreover, HoxER-PU.1ΔNeu cells had impaired ROS activity, thus further confirming suitability of the employed cell-line model (Supplementary Fig. 4j). We next compared the transcriptomes of unstimulated with C. albicans-stimulated neutrophils. Whereas 1,360 genes were differentially expressed between unstimulated and stimulated HoxER-PU.1WT neutrophils, only 373 genes were different between unstimulated and stimulated HoxER-PU.1ΔNeu cells (Fig. 4c). Hence, PU.1 controlled a major part of the C. albicans-induced transcriptome of neutrophils, whereby it was mainly required to inhibit stimulated genes. We then performed unsupervised clustering of the differentially expressed genes, leading to four major clusters with characteristic differences in their expression patterns (Fig. 4d). Clusters I and II
+comprised genes for which expression was higher in HoxER-PU.1WT neutrophils, suggesting that PU.1 activated these genes (Fig. 4e, top plots). However, although cluster I genes were suppressed on C. albicans stimulation, expression of cluster II genes was not affected by stimulation. In contrast to those clusters, genes of clusters III and IV were more highly expressed in HoxER-PU.1ΔNeu neutrophils and thus were inhibited by PU.1 (Fig. 4e, bottom plots). Cluster III genes were of particular interest because C. albicans stimulation led to an increase in their expression in both genotypes; however, unstimulated HoxER-PU.1ΔNeu neutrophils expressed these genes at a level that was reached in HoxER-PU.1WT cells only after stimulation. Thus, cluster III comprised C. albicans-responsive genes that were inhibited by PU.1 before their stimulation. Cluster IV genes responded only marginally to C. albicans stimulation. All different clusters were generally composed of strongly expressed genes, underlining the importance of PU.1 as a transcriptional regulator of neutrophils (Supplementary Fig. 4k). Functional annotation by GSEA showed that cluster I contained genes of high functional diversity, such that no specific signatures were found to be significantly enriched. However, manual inspection revealed a number of immune-related genes in cluster I (Supplementary Table 1). Clusters II and III both contained mainly immune-related gene signatures (Fig. 4f, top and middle and Supplementary Tables 2 and 3). Although the top enriched signatures of cluster IV represented metabolic functions (Fig. 4f, bottom), this cluster also comprised several immune-related genes (Supplementary Table 4). Thus, both PU.1-activated and PU.1inhibited gene sets contained a collection of genes with well-established immune functions (Fig. 4g). Taken together, PU.1 controls the simultaneous activation or inhibition of different sets of strongly expressed genes in neutrophils, many of which have important immune effector and modulator activities.
+PU.1 loss or immune stimulation similarly impact chromatin. To understand how PU.1 controls the above-mentioned genes, we performed genome-wide chromatin immunoprecipitation followed
+Fig. 3 | Functional hyperactivity of PU.1∆Neu neutrophils. a, Percentage of CD62Llo expressing neutrophils in the BM of C. albicans-challenged (2 × 105 c.f.u.) BM chimeras (n = 4 per genotype and time point) reconstituted with 1:1 mixtures of 7.5 × 105 each of BM cells obtained from SJL mice and PU.1WT or PU.1ΔNeu cells 1 d and 3 d after infection. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. Left to right: **P = 0.0017, ***P = 0.0007 (unpaired t-test, two-tailed). b, Ratio of neutrophil numbers in kidneys and the peripheral blood (number of kidney neutrophils divided by the number of blood neutrophils) in C. albicans-challenged (2 × 105 c.f.u.) BM chimeras (n = 5 each genotype) reconstituted with 1:1-mixtures of 7.5 × 105 each of BM cells obtained from SJL mice and PU.1WT or PU.1ΔNeu cells 3 d after infection. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. *P = 0.0347 (unpaired t-test, two-tailed). c, Histological analysis of kidney sections stained with hematoxylin and eosin (far right) or with an antibody against Mac-3 (middle) from C. albicans-challenged (2 × 105 c.f.u.) mixed BM chimeras (n = 5) 3 d after infection. The graph on the right indicates percentages of Mac-3+ cells within a karyolytic area as a quantitative measure for necrosis. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. Scale bars, 10 μm. Arrows indicate karyolysis (that is, loss and fading of nuclei) as an indication of necrosis accompanied by the presence of demarcating (Mac-3+) myeloid cells. *P = 0.0211 (unpaired t-test, two-tailed). d, Mean fluorescence intensity (MFI) of the degranulation marker CD63 on the surface of neutrophils (CD11b+Ly-6G+) from the peripheral blood of unstimulated PU.1WT (n = 5) and PU.1ΔNeu (n = 4) mice as determined by flow cytometry. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. *P = 0.0274 (unpaired t-test, two-tailed). e, Representative immunofluorescence of kidney section stained with NE and Ly-6G from C. albicans-challenged (2 × 105 c.f.u.) mixed BM chimeras (n = 5) 3 d after infection (left). Nuclei were stained with DAPI. The graph on the right indicates the MFI of NE divided by the number of Ly-6G+ cells in the same section. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. ***P = 0.0008 (unpaired t-test, two-tailed). Scale bars represent 50 μm; 10 μM in the inset. f, Ratio of numbers of inflammatory monocytes (Ly-6ChighCD115+CD11b+) in kidneys and the peripheral blood in C. albicans-challenged (2 × 105 c.f.u.) mixed BM chimeras (n = 4 per genotype) 3 d after infection. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. *P = 0.0368 (unpaired t-test, two-tailed). g, Quantitative PCR (qPCR) analysis of monocyte- and macrophage-recruiting genes Spp1, Csf1 and Ccl3 in flow-sorted neutrophils (CD11b+Ly-6G+) from the BM of PU.1WT (left and right, n = 4; middle, n = 3) and PU.1∆Neu (left, n = 5; middle and right, n = 4) mice. Results are shown as fold difference relative to PU.1WT neutrophils (mean ± s.e.m). Left to right: *P = 0.0218, **P = 0.0054, *P = 0.0377 (unpaired t-test, two-tailed). h, Absolute number (by flow cytometry) of total inflammatory monocytes (Ly-6ChighCD115+CD115+) in the kidneys of PU.1WT (n = 6), PU.1ΔNeu (n = 4) and ΔCYBB (n = 2) challenged with the NRG1 overexpression mutant of C. albicans (1 × 106 c.f.u.) 2–3 d after infection. Each symbol represents an individual mouse; small horizontal lines indicate the mean ± s.e.m. **P = 0.0096 (unpaired t-test, two-tailed). i, Immunoblot analysis to determine CSF1 protein levels in kidney supernatants of C. albicans-NRG1-mutant-infected (1 × 106 c.f.u.) PU.1ΔNeu (n = 4) and ΔCYBB mice (n = 2). Detection of VCP ensured comparable loading. The graph on the right indicates the normalized signal of CSF1 protein levels in the kidney supernatants. Each symbol represents an individual mouse; small horizontal lines indicate the mean.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+by deep sequencing (ChIP-seq) to identify genomic sites bound by PU.1 in unstimulated versus C. albicans-stimulated HoxER-PU.1WT neutrophils. We detected 44,035 and 33,660 PU.1-bound sites in the unstimulated and stimulated neutrophils, respectively. To decipher the highest confidence differences, we calculated sample-specific PU.1 peaks, revealing that on stimulation, PU.1 binding to chromatin was lost at 651 sites but was induced at only 15 sites (Fig. 5a).
+We next explored the impact of PU.1 on the chromatin structure of neutrophils. To this end, we performed assays for transposaseaccessible chromatin with high-throughput sequencing (ATAC-seq) to map accessible chromatin, in unstimulated and C. albicans-stimulated HoxER-PU.1WT neutrophils, and calculated sample-specific accessible chromatin sites34. Interestingly, stimulation led to 1,000 de novo accessible chromatin sites whereas only 1 accessible site was
+8
+4
+2
+0
+6
+13
+c
+BM neutrophils
+ab
+f
+CD62Llo (%)
+g
+Time after infection (d)
+e
+0.8
+0
+Ratio of neutrophil count
+Kidney/peripheral blood
+0.6
+0.4
+0.2
+Chimera: SJL+PU.1∆Neu
+Chimera: SJL+PU.1WT
+Chimera: SJL+PU.1∆Neu Chimera: SJL+PU.1WT
+Kidney/peripheral blood
+Fold difference
+relative to PU.1WT
+0
+10
+Ccl3
+5
+Spp1
+0
+50
+100
+150
+2
+4
+0
+Csf1
+6 15
+Hematoxylin and eosin Mac-3
+h
+Inflammatory
+monocytes (×104)
+2
+4
+0
+6
+∆CYBB
+∆CYBB
+Ratio of inflammatory
+monocyte count
+2.0
+0.0
+1.5
+1.0
+0.5
+d
+CD63 MFI (×102)
+Peripheral blood
+2
+4
+6
+8
+0
+10
+PU.1∆Neu
+PU.1WT
+PU.1∆Neu
+PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+PU.1WT PU.1∆Neu
+∆CYBB
+PU.1∆Neu
+PU.1WT
+0
+30
+20
+10
+Proportion of Mac-3+
+cells per mm2 (%)
+i
+Ly6G NE DAPI
+MFI NE/Ly6G+ cells
+0
+0.1
+0.2
+0.3
+CSF1
+VCP
+*
+***
+*
+*
+*
+* **
+* **
+**
+***
+0
+1,000
+500
+1,500
+Normalized
+CSF1 signal
+Chimera: SJL+PU.1∆Neu
+Chimera: SJL+PU.1WT
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+b
+d
+Minimum Maximum Relative expression
+a
+930
+2,178
+WT
+– + –+
+HoxER-PU.1WT HoxER-PU.1∆Neu
+Ca
+Cluster III (122)
+Cluster IV (2,057)
+961
+399
+160
+213
+– Ca
++ Ca
+IV
+II
+III
+I
+Cluster
+–5
+0
+5
+10
+–5 0 5 10
+HoxER-PU.1WT (log2 RPKM)
+HoxER-PU.1∆Neu
+(log2 RPKM)
+WT > ∆Neu
+WT < ∆Neu
+WT = ∆Neu
+∆Neu
+c WT ∆Neu
+Response to stress
+Regulation of response to stimulus
+Positive regulation of immune system process
+Metabolic process
+Cellular metabolic process
+Organic substance metabolic process
+f
+10 20 30
+Immune system process
+Immune response
+Defense response
+−log10(P )
+−log10(P )
+Cluster II
+Cluster IV
+Cluster III
+2468
+20 40 60 −log10(P )
+80
+Average expression
+e Cluster I (239)
+Cluster II (686)
+–1
+0
+1
+2
+Average expression
+–1
+0
+1
+2
+Average expression
+–1
+0
+1
+2
+Average expression
+C. albicans-stimulated
+HoxER-PU.1WT
+Unstimulated
+HoxER-PU.1WT
+C. albicans-stimulated
+HoxER-PU.1∆Neu
+Unstimulated
+HoxER-PU.1∆Neu
+Cybb
+Ccl3
+Cd63
+RPKM
+RPKM RPKM
+g
+Cluster II
+Cluster IV
+Cluster III
+0
+100
+200
+300
+0
+500
+1,000
+1,500
+0
+200
+400
+600
+800
+1,000
+0
+100
+200
+300
+400
+0
+200
+400
+600
+800
+1,000
+0
+200
+400
+600
+800
+Clec7a
+Csf1
+C3
+0
+500
+1,000
+1,500
+2,000
+2,500
+0
+500
+1,000
+1,500
+2,000
+Spp1 Thbs1
+Slpi S100a4
+0
+500
+1,000
+1,500
+2,000
+2,500
+0
+100
+200
+300
+400
+500
+C. albicans-stimulated HoxER-PU.1WT
+Unstimulated HoxER-PU.1WT
+C. albicans-stimulated HoxER-PU.1∆Neu
+Unstimulated HoxER-PU.1∆Neu
+–1
+0
+1
+2
+Fig. 4 | PU.1 simultaneously activates or inhibits gene expression in neutrophils. a, mRNA-sequencing analysis of unstimulated HoxER-PU.1WT (n = 3) and
+HoxER-PU.1ΔNeu (n = 3) neutrophils. b,c, Number of differentially expressed genes in unstimulated HoxER-PU.1WT versus HoxER-PU.1ΔNeu neutrophils (n = 3 each) (b) and of HoxER-PU.1WT (WT; n = 3; left diagram) and HoxER-PU.1ΔNeu (∆Neu; n = 2 right diagram) neutrophils that were stimulated with heat-inactivated C. albicans for 2 h (c). d, Unsupervised clustering of the differentially expressed genes (see Methods). Sample sizes are given in b and c. e, Average expression values of genes of the four identified clusters as standardized z-scores, represented by standard R box plots showing the interquartile range of a sample, with its median marked in the center. Whiskers extend from the quantile box to the minimum of 1.5× interquartile range and the actual maximum and minimum of the sample. Outliers from these intervals are marked with circles. Gene samples sizes (n) are indicated in brackets. f, Gene ontology enrichment analysis of genes allocated to the indicated clusters. The top three biological processes are ranked according to the P value. Input gene numbers (n) are the same as in e. Statistics are based on a Fisher’s exact test without multiple testing. g RNA expression values of selected immune genes allocated to cluster II (Cybb and Clec7a), cluster III (Ccl3, Csf1, Spp1 and Thbs1) and cluster IV (Cd63, C3, Slpi and S100a4). Expression was determined by mRNA sequencing and is shown as mean ±s.e.m. in reads per kilobase per million (RPKM). Bars indicate the mean ± s.e.m. Sample sizes are given in b and c.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+lost (Fig. 5b). This pattern was highly reproducible, indicating that immune activation predominately causes non-random opening of the neutrophils chromatin (Supplementary Fig. 5a). Subsequently, we performed ATAC-seq of unstimulated HoxERPU.1ΔNeu neutrophils and compared their pattern of accessible chromatin sites to that of the unstimulated HoxER-PU.1WT cells. This analysis showed that PU.1-deficient neutrophils had a notably higher number of accessible sites than their wild-type counterparts, suggesting that PU.1 ablation led to a more open chromatin landscape (Fig. 5c). To gain information on the nature of these chromatin sites we explored the differential accessibility of transcription-factorbinding motifs and observed that C. albicans stimulation or PU.1 deficiency both led to a striking enrichment of AP-1 transcriptionfactor-associated motifs within the open chromatin (Fig. 5d,e and Supplementary Tables 5 and 6). By contrast, chromatin harboring a PU.1-binding motif became less accessible in both C. albicansstimulated and PU.1-deficient neutrophils, mirroring the attenuated PU.1 chromatin binding in C. albicans-stimulated neutrophils. Notably, we found a highly significant relationship between the motif accessibility changes of C. albicans-stimulated HoxER-PU.1WT and unstimulated HoxER-PU.1ΔNeu neutrophils, predominately of the AP-1 motifs, indicating that both conditions (immune activation or PU.1 deficiency) resulted in similar alterations of the chromatin landscape (Fig. 5f). Among AP-1 transcription factor transcripts, Junb was most strongly expressed in neutrophils and was upregulated on C. albicans stimulation (Supplementary Fig. 5b; data not shown). Indeed, the JUNB-binding motif was among the most significantly enriched motifs in the accessible chromatin of both stimulated HoxER-PU.1WT and unstimulated HoxER-PU.1ΔNeu neutrophils (Fig. 5d,e), suggesting that this transcription factor was of particular importance. Collectively, open-chromatin profiling by ATAC-seq suggests that PU.1 deletion and immune stimulation cause similar effects on the chromatin structure of neutrophils, both resulting in enhanced opening of AP-1 motifs.
+PU.1 has opposing effects on enhancer elements. We next aimed to identify the critical regulatory regions by which PU.1 differentially regulates genes in neutrophils. We determined promoter positions as regions +2.5 to −2.5 kb around the transcriptional start sites (TSS) of genes, and located enhancers by ChIP-seq profiling of the enhancer-related monomethylation of histone 3 lysine 4 (H3K4me1) mark35. We also performed ChIP-seq of acetylated histone 3 lysine 27 (H3K27ac) to identify promoters and enhancers actively involved in transcriptional regulation36. Active enhancers were then assigned to the next differentially expressed gene that was located within the same topologically associated chromosomal domain (TAD) to increase confidence in the enhancer–gene
+interactions (Supplementary Fig. 5c). Overlay of the H3K4me1 and H3K27ac peaks with the PU.1 ChIP-seq peaks revealed that 2,148 (69.2%) of the differentially expressed genes had PU.1 bound to their promoter, enhancer or both, suggesting that the majority were direct PU.1 targets (Supplementary Fig. 5d,e). We evaluated a subset of the PU.1-bound enhancers by reporter assays, confirming their functional activity (Supplementary Fig. 5f). We next compared the H3K27ac signal intensities as well as the ATAC-seq profiles at the PU.1-bound regulatory DNA elements of the different gene clusters described above. This showed that the activity of both promoters and enhancers generally followed the expression patterns of the clusters: the regulatory elements of the PU.1-activated clusters I and II were more activated in wild-type neutrophils, while regulatory elements of the PU.1-inhibited clusters III and IV were more activated in the PU.1-deleted cells (Fig. 5g, top and top middle). However, the differences in H3K27ac signal intensities among these clusters were notably greater at the enhancers than at the promoters, proposing enhancers as the predominant control regions by which PU.1 exerts its opposed functions on gene expression. This view was supported by the ATAC-seq profiles, which showed no striking differences at cluster promoters, as at these points the ATAC-seq profiles did not parallel the gene expression patterns (Fig. 5g, bottom middle). By contrast, the ATAC-seq profiles at enhancers closely followed the expression differences (Fig. 5g, bottom). A representative gene locus from each cluster is shown in Supplementary Fig. 5g,h. From these data, we conclude that PU.1 activates or inhibits the expression of genes by differentially controlling the activity and chromatin structure of enhancers.
+PU.1 inhibits JUNB access to enhancers. We explored the transcription-factor-binding motifs accompanying PU.1 occupancy at enhancers of the gene clusters described above, revealing that enhancers of PU.1-activated genes were enriched for CEBP motifs (Supplementary Fig. 6a, top and Supplementary Table 7). A role for CEBP transcription factors that associate PU.1-activated enhancers was further suggested by ATAC-seq data, which revealed that the CEBP motif in cluster I/II gene enhancers was more accessible than the same motif in enhancers of cluster III/IV genes (Supplementary Fig. 6b). The local valley (‘footprint’) around the CEBP motif indicated CEBP binding in vivo, in which transcription factor binding locally protects this short stretch of DNA from transposase cutting events34. In contrast to the enriched CEBP motif in enhancers of PU.1activated genes, enhancers of the PU.1-inhibited cluster III/IV genes revealed enrichment of AP-1 motifs (Supplementary Fig. 6a, bottom and Supplementary Table 8). Moreover, ATAC-seq data showed that the JUNB motif especially was associated with more accessible
+Fig. 5 | Chromatin structure alterations following C. albicans stimulation and PU.1 deletion. a ChIP-seq analysis of differential PU.1 binding in unstimulated (U) and 1 h C. albicans-stimulated (Ca) HoxER-PU.1WT neutrophils applying a stringent P value of 10−10. Data were from duplicates of independent cell samples, each with Pearson correlation > 0.9, and statistics were calculated by model-based analysis of ChIP-seq (MACS) on the basis of a Poisson distribution. b, ATAC-seq analysis of differential chromatin accessibility in unstimulated and 2 h C. albicans-stimulated HoxER-PU.1WT neutrophils. Statistics were calculated by MACS on the basis of a Poisson distribution. c, Numbers of ATAC-seq peaks of HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils (P value of 10−10). All ATAC-seq data in this figure were from duplicates (Pearson correlation > 0.9) of independent cell samples, and statistics were calculated by MACS on the basis of a Poisson distribution. d,e, Changes in transcription factor motif accessibilities between unstimulated (WT U) and 2 h C. albicansstimulated (WT Ca) HoxER-PU.1WT neutrophils (d) or between unstimulated HoxER-PU.1WT and unstimulated HoxER-PU.1ΔNeu (ΔNeu U) neutrophils (e). Transcription factor motifs (n = 579) from the vertebrate core collection (JASPAR 2018 database) were ranked (x axis) based on their relative gain or loss of accessibility on stimulation (WT Ca; d) or PU.1 deletion (ΔNeu U; e). A positive relative variability score (y axis) indicates a gain of motif accessibility in comparison to WT U. f, Correlation of relative accessibility scores between the two comparison groups from d and e. Only motifs with significantly different accessibility (FDR-adjusted P < 0.001, n = 193 differently accessible motifs) between WT U and HoxER-PU.1ΔNeu neutrophils are shown. The P value for the correlation of data points between the two comparison groups is calculated based on Pearson’s product moment correlation coefficient. AP-1 motifs are highlighted. g, H3K27ac profiles of PU.1-bound promoters (top) or enhancers (top middle) and ATAC profiles of PU.1-bound promoters (bottom middle) or enhancers (bottom) of genes allocated to clusters I–IV in HoxER-PU.1ΔNeu neutrophils compared with HoxER-PU.1WT neutrophils. All ChIP-seq data were from duplicates of independent cell samples with Pearson correlation > 0.89, and statistics were calculated by MACS on the basis of a Poisson distribution.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+chromatin at enhancers of cluster III/IV genes (but not enhancers of cluster I/II genes) in HoxER-PU.1ΔNeu than HoxER-PU.1WT neutrophils (Fig. 6a). The local footprint around the motif indicated JUNB binding in vivo, which was supported by a JUNB-ChIP-seq experiment. An overlay of the JUNB- and PU.1-ChIP-seq peaks indicated that both factors co-occupied 3,257 sites in the chromatin of HoxER-PU.1WT neutrophils (Fig. 6b). This co-occupancy occurred
+mainly at promoters, introns and intergenic regions, the latter two of which contain enhancer elements (Supplementary Fig. 6c). Of note, JUNB bound more strongly to enhancers (but not to promoters) of cluster III/IV genes in HoxER-PU.1ΔNeu neutrophils than in the HoxER-PU.1WT neutrophil counterparts, suggesting that the presence of PU.1 inhibited JUNB binding to these sites (Fig. 6c). Moreover, knocking down JUNB in HoxER-PU.1ΔNeu cells using
+Motif accessibility change WT U versus ΔNeu U
+Motif accessibility changes WT U versus WT Ca
+0
+Relative variability score
+10
+–10
+20
+40 JUNB motif
+PU.1 motif Ranked TF motifs
+AP-1 motifs Other motifs
+651 15
+U Ca
+ab
+d
+1,005
+1
+U Ca
+Ranked TF motifs
+0
+Relative variability score
+60
+–40
+–60
+JUNB motif
+PU.1 motif
+AP-1 motifs Other motifs
+e
+Relative variability score
+(WT U versus WT Ca)
+Relative variability score (WT U versus ∆Neu U)
+Correlation between differentially accessible motifs
+0
+10
+–10
+20
+–20
+f
+–60 0 20 40
+AP-1 motifs Other motifs
+c
+K27ac enhancers
+K27ac promoters
+Cluster I
+0
+0.2
+Average reads
+–2 TSS 2
+0
+Average reads
+0
+0.2
+–2 2
+0.2
+0
+0.2
+–2 TSS 2 –2 TSS 2
+0
+0.2
+–2 2
+–2 0 2 –2 0 2 –2 0 2
+HoxER-PU.1∆Neu
+HoxER-PU.1WT
+ATAC promoters
+ATAC enhancers
+0
+0.04
+0
+0.3
+0
+0.2
+0
+0.4
+0
+0.4
+0.1
+0
+0.08
+0
+Average reads
+–2 TSS 2 –2 TSS 2 –2 TSS 2 –2 TSS 2
+Average reads
+–2 0 2 –2 0 2 –2 0 2 –2 0 2
+00 0
+0.2
+0.04
+0
+g
+Called peaks (×104)
+0
+1
+2
+3
+4
+PU.1WT PU.1∆Neu
+40
+20
+–20
+30
+–40 –20 60
+–30
+30
+40
+P = 2.2 × 10−6
+WT Ca WT U
+WT U
+∆Neu U
+0.2 0.2
+0
+(kb) (kb) (kb) TSS
+(kb) (kb) (kb) (kb)
+(kb) (kb) (kb) (kb)
+(kb) (kb) (kb) (kb)
+(kb)
+Cluster II Cluster III Cluster IV
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+retrovirally delivered short hairpin RNAs (shRNAs) resulted in decreased transcription of cluster III genes, indicating that JUNB promoted their expression (Fig. 6d and Supplementary Fig. 6d). Taken together, our data suggest that in normal neutrophils PU.1 inhibits expression of immune gene by impeding JUNB chromatin access to enhancers.
+PU.1 recruits HDAC1 to inhibit AP-1 motif accessibility. We next explored how PU.1 inhibits JUNB access to chromatin. Since chromatin accessibility at PU.1-controlled enhancers was correlated with H3K27 acetylation, we asked whether PU.1 recruits
+histone deacetylases (HDACs) to enhancers of inhibited genes. Out of eleven different HDACs, HDAC1 to 7 were expressed in HoxER-PU.1WT neutrophils (Supplementary Fig. 7a). Therefore, we treated both HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils with a panel of different inhibitors to determine which of these HDACs could be functionally involved in regulating PU.1-inhibited genes. In addition to the pan-HDAC inhibitor Trichostatin A (TSA), only inhibitors of class-I HDACs (that is, HDAC1–3 and 8) entinostat and mocetinostat led to de-inhibition of cluster III genes (Table 1 and Supplementary Fig. 7b,c). In contrast, inhibitors covering the other HDAC classes (TMP195 and TMP269) showed no effect.
+Cluster III+IV enhancers
+c
+0.010
+0.025
+Average reads
+–2 TSS 2 –2 0 2
+Cluster III+IV promoters
+0.008
+0.018
+PU.1 JUNB Me1 K27ac
+ab
+0.010
+0.025
+–100 JUNB motif 100 (bp)
+0.020
+0.015
+0.005
+Normalized cutting events
+–100 JUNB motif 100 (bp)
+0.010
+0.025
+0.020
+0.015
+0.005
+d
+0
+20
+100
+80
+40
+Expression (% of control)
+60
+Spp1 Thbs1
+shJUNB 1
+Ccl3
+shJUNB 2 shJUNB 3
+00
+kb kb
+Fig. 6 | PU.1 limits JUNB access to enhancers. a, Average and normalized (events per million) cutting events on the basis of the ATAC-seq data over cluster I/II (left) or III/IV (right) enhancers containing a JUNB motif in HoxER-PU.1WT (black) and HoxER-PU.1ΔNeu (blue) neutrophils. b, JUNB, H3K4me1 (Me1) and H3K27ac (K27ac) occupancy at PU.1-bound chromatin regions in HoxER-PU.1WT neutrophils. c, Profiles of JUNB occupancy at PU.1-bound cluster III and IV promoters (left) or enhancers (right) in HoxER-PU.1WT (black) and HoxER-PU.1ΔNeu (blue) neutrophils. d, qPCR analysis of the indicated cluster III genes in C. albicans-stimulated HoxER-PU.1ΔNeu neutrophils that were infected with retroviruses carrying a scramble control shRNA or one of three independent shRNAs against Junb (shJUNB 1–3). Expression is shown as percentage of the control values (dashed line).
+Table 1 | qPCR analysis of expression of cluster III genes in HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils treated for 6 h with DMSo, 100 nM TSA, 5 μM entinostat, 5 μM mocetinostat or 1 μM TMP195.
+HDACi TSA Entinostat Mocetinostat TMP195
+Target All HDACs HDAC1 and 3 HDAC1, 2 and 3 HDAC4, 5, 7 and 9
+Cluster III gene PU.1WT PU.1ΔNeu PU.1WT PU.1ΔNeu PU.1WT PU.1ΔNeu PU.1WT PU.1ΔNeu
+Ccl3 +++ − + − +++ − − − Cd69 +++ + + − + − − − Csf1 +++ − ++ − +++ + + − Thbs1 +++ − + − ++++ − − − Trib1 +++ − + − ++ − − − Cxcl3 +++ − + − + − − − Ddit4 +++ − + − + − − − Sepn1 +++ − + − + − + − Inhba +++ − + − ++ − − − Tnfrsf26 +++ − ++ − ++++ − − −
+Expression values were calculated as fold difference over the values of DMSO-treated neutrophils. −, reduced or unchanged expression compared with the DMSO control; +, induced expression to 20–50% of the induction values on treatment with TSA; + +, + ++ or ++++, induced expression to 50–75%, 75–100% or more than 100% of the TSA values, respectively. n = 3 in all instances. Sepn1 is also known as Selenon.
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+Importantly, de-inhibition occurred in a PU.1-dependent manner and was specific because entinostat did not affect expression of the cluster II control genes (Supplementary Fig. 7d). We investigated the effect of HDAC inhibition on chromatin accessibility by ATAC-seq of TSA-, entinostat- or solvent-treated HoxER-PU.1WT neutrophils. Notably, both HDAC inhibitors led to
+AP-1 motif enrichment (including the JUNB motif) in open chromatin, which significantly resembled the pattern of enriched AP-1 motifs in untreated HoxER-PU.1ΔNeu neutrophils (Fig. 7a,b and Supplementary Tables 9 and 10). Thus, class-I HDAC inhibition resulted in increased chromatin accessibility of AP-1 binding sites, which was similar to the effect caused by PU.1 deletion.
+Relative variability score
+(DMSO versus TSA)
+Enhancer
+NC
+HoxER-PU.1WT
+Enrichment over
+IgG
+0
+5
+10
+15
+20 HoxER-PU.1∆Neu
+Motif accessibility change DMSO versus TSA
+Ranked TF motifs
+0
+Relative variability
+score
+–20
+JUNB motif
+AP-1 motifs Other motifs
+20
+10
+–10
+Relative variability score (WT U versus ∆Neu U)
+Correlation between differentially accessible motifs
+0
+10
+–10
+20
+–20 –60 –40 –20 0 20 40 60 –60 –40 –20 0 20 40 60
+Relative variability score
+(DMSO versus entinostat)
+AP-1 motifs Other motifs
+0
+10
+–10
+5
+–15
+–5
+15
+IB: PU.1
+WCP
+IP
+IgG HDAC1 HDAC2 HDAC3
+TSA DMSO
+Motif accessibility change DMSO versus entinostat
+Ranked TF motifs
+0
+Relative variability score
+–20
+JUNB motif AP-1 motifs Other motifs
+10
+–10
+5
+–15
+–5
+Entinostat DMSO
+P = 1.9 × 10–9 P = 6.3 × 10–7
+Cxcl3 Csf1
+Enhancer
+NC Enhancer Trib1 Spp1
+Enhancer Enhancer
+Gpr68
+*
+**
+*
+**
+a
+b
+c
+d
+Fig. 7 | PU.1 recruits HDAC1 to inhibit accessibility of immune-gene enhancers. a, ATAC-seq data showing changes in transcription factor motif
+accessibilities between 2 h DMSO-treated (DMSO) and 1 h 100 nm TSA-treated (TSA, left) or 2 h 5 μM entinostat-treated (entinostat, right) HoxERPU.1WT neutrophils. Transcription factor motifs from the vertebrate core collection (n = 579, JASPAR 2018 database) were ranked (x axis) on the basis of their relative gain or loss of accessibility on TSA (left) or entinostat (right) treatment. A positive relative variability score (y axis) indicates a gain of motif accessibility in comparison to DMSO-treated cells. All AP-1 motifs are highlighted, and the JUNB motif is indicated. b, Correlation of relative accessibility scores between the two comparison groups from a against motifs that showed significantly different accessibility (FDR-adjusted P < 0.001, n = 193 differently accessible motifs) between WT U and HoxER-PU.1ΔNeu neutrophils from Fig. 5e. The P value for the correlation of data points between the two comparison groups was calculated based on Pearson’s product moment correlation coefficient. AP-1 motifs are highlighted. c, Immunoblot analysis (IB) of the immunoprecipitation (IP) of HDAC1, HDAC2 and HDAC3 from nuclear extracts of HoxER-PU.1WT neutrophils. HoxER-PU.1WT neutrophil IgGprecipitated protein and whole-cell protein extract (WCP) are shown as controls. Data are representative of four independent experiments for HDAC1, three for HDAC2 and two for HDAC3. d, qPCR analysis of HDAC1 ChIP at cluster III gene (indicated below) enhancers of chromatin extracted from HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils (n = 3 each). A region 6 kb upstream of the enhancer allocated to Cxcl3 and a region 0.5 kb upstream of the enhancer allocated to Csf1 were used as negative controls (NC). Results are shown as mean ± s.e.m. and were calculated as a percentage of input divided by the IgG value. Each symbol represents a biological replicate from two independent experiments. Left to right: *P = 0.0420, *P = 0.0248, *P = 0.0214, *P = 0.0286, **P = 0.0013 (unpaired t-test, two-tailed).
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+Co-immunoprecipitation with the class-I HDACs1–3 showed that PU.1 bound exclusively to HDAC1 in neutrophils (Fig. 7c and Supplementary Fig. 7e). Moreover, HDAC1 occupied enhancers of cluster III/IV genes in the chromatin of neutrophils, occurring in a PU.1-dependent manner (Fig. 7d and Supplementary Fig. 7f). Finally, inducible shRNA expression in a myeloid cell line (THP1) provided functional evidence that HDAC1 can repress the expression of PU.1-inhibited genes (Supplementary Fig. 7g,h). Altogether, our data suggest that PU.1 inhibits genes by recruiting HDAC1 to enhancers, thereby limiting the chromatin accessibility of AP-1 binding sites in neutrophils.
+Discussion
+Activated neutrophils contribute to tissue healing and secrete immunomodulatory chemokines and cytokines, but they also carry a large arsenal of oxidative, hydrolytic and pore-forming weapons that operate with poor target precision and thus can cause profound collateral damage to host tissues2,4,37–39. Therefore, it is essential to avoid an overactivation of neutrophils, and the failure to achieve this could fundamentally contribute to the pathogenesis of immunological diseases40. Previous studies have investigated the role of PU.1 in mouse myeloid cells by deleting PU.1 in hematopoietic progenitor and stem cells10,41. However, this led to exclusive production of early differentiation-blocked, abnormal neutrophilic cells, which proliferated massively and eventually transformed into granulocytic leukemia10,41. Fetal liver cell cultures from conventional Spi1–/– mice suggested that PU.1 acts as universal positive regulator of neutrophil functions20. In line with our findings, such immature Spi1–/– neutrophils showed decreased expression of Cybb, Ncf1 and Ncf2, and were also unable to produce ROS20. However, in contrast to these immature cells, our PU.1ΔNeu animals generated homeostatic neutrophils with matured morphology, surface markers and global gene expression. Moreover, the PU.1ΔNeu neutrophils cycled and proliferated normally and did not cause leukemia (data not shown). Remarkably, in vivo analysis of the PU.1ΔNeu mice using an invasive candidiasis infection model led to a different view on how PU.1 functions in neutrophils than was anticipated from the previous cell culture study. Surprisingly, we found that neutrophils of PU.1ΔNeu mice were intrinsically hyperactive and showed enhanced tissue-destructive potential. This hyperactivity coincided with increased degranulation and enhanced migration into infected tissues. Moreover, PU.1-deficient neutrophils expressed higher amounts of monocyterecruiting chemokines and led to an increased monocyte/macrophage influx into infected tissues as compared with wild-type mice. Thus, PU.1 fulfils an important inhibitory function of the innate immune response by attenuating neutrophil activity. Generating comprehensive transcriptomic and epigenomic data, we observed that PU.1 inhibited more genes in neutrophils than it activated, a finding that is in line with the role of PU.1 in attenuating neutrophil activity. Whether PU.1 promotes or inhibits gene expression is presumably determined by its ability to form complexes with different protein partners42. Such interactions can include, for example, the TATA-binding protein, the histone acetyltransferases CREB-binding protein (CBP) and p300, and different lineage-specific transcription factors, all of which associate PU.1 to promote gene transcription43–47. Indeed, our data also suggest that in neutrophils, PU.1 can positively control gene expression by binding to enhancer regions together with CEBP transcription factors. In contrast to this well-studied transcriptional activator role, much less is known about how PU.1 inhibits genes. PU.1 lacks, according to current knowledge, autonomous transcriptional repressor functions, and our unpublished data also indicated that PU.1 alone was unable to repress enhancers of cluster III genes42 (J.F. and F.R., unpublished observations). However, previous in vitro overexpression studies showed that PU.1 can form complexes with HDAC1,
+MeCP2 and mSin3A, suggesting that PU.1 inhibits genes epigenetically48,49. Using nuclear extracts with endogenously expressed proteins only, we identified HDAC1 as the sole HDAC protein with which PU.1 interacted in neutrophils. Moreover, our data suggest that PU.1 recruits HDAC1 to inhibit immune-related genes, resulting in reduced accessibility of AP-1-binding motifs in enhancers. Junb was the most highly expressed AP-1 transcription factor transcript that we detected in neutrophils, and its expression was increased on C. albicans stimulation. It was shown before that JUNB is immune responsive and represents a key mediator of the inflammatory activation50. Hence, the interplay between PU.1, HDAC1 and JUNB could be a key mechanism by which neutrophils control their own activity. Collectively, our data show how a single transcription factor, PU.1, shapes the epigenome of neutrophils in opposing directions by positively and negatively regulating distinct immune-associated gene sets, thereby safeguarding the host against an exorbitant innate immune response.
+online content
+Any methods, additional references, Nature Research reporting summaries, source data, statements of data availability and associated accession codes are available at https://doi.org/10.1038/ s41590-019-0343-z.
+Received: 21 February 2018; Accepted: 8 February 2019; Published: xx xx xxxx
+References
+1. Basu, S., Hodgson, G., Katz, M. & Dunn, A. R. Evaluation of role of G-CSF in the production, survival, and release of neutrophils from bone marrow into circulation. Blood 100, 854–861 (2002). 2. Nathan, C. Neutrophils and immunity: challenges and opportunities. Nature Rev. Immunol. 6, 173–182 (2006).
+3. Mantovani, A., Cassatella, M. A., Costantini, C. & Jaillon, S. Neutrophils in the activation and regulation of innate and adaptive immunity. Nature Rev. Immunol. 11, 519–531 (2011). 4. Tecchio, C. & Cassatella, M. A. Neutrophil-derived chemokines on the road to immunity. Semin. Immunol. 28, 119–128 (2016). 5. Wright, H. L., Moots, R. J. & Edwards, S. W. The multifactorial role of neutrophils in rheumatoid arthritis. Nature Rev. Rheumatol. 10, 593–601 (2014). 6. Egesten, A. et al. The proinflammatory CXC-chemokines GRO-α/CXCL1 and MIG/CXCL9 are concomitantly expressed in ulcerative colitis and decrease during treatment with topical corticosteroids. Int. J. Colorectal Dis. 22, 1421–1427 (2007). 7. Pelletier, M. et al. Evidence for a cross-talk between human neutrophils and Th17 cells. Blood 115, 335–343 (2010). 8. Wipke, B. T. & Allen, P. M. Essential role of neutrophils in the initiation and progression of a murine model of rheumatoid arthritis. J. Immunol. 167, 1601–1608 (2001). 9. Ostuni, R., Natoli, G., Cassatella, M. A. & Tamassia, N. Epigenetic regulation of neutrophil development and function. Semin. Immunol. 28, 83–93 (2016). 10. Iwasaki, H. et al. Distinctive and indispensable roles of PU.1 in maintenance of hematopoietic stem cells and their differentiation. Blood 106, 1590–1600 (2005). 11. Passegué, E., Wagner, E. F. & Weissman, I. L. JunB deficiency leads to a myeloproliferative disorder arising from hematopoietic stem cells. Cell 119, 431–443 (2004). 12. Srinivas, S. et al. Cre reporter strains produced by targeted insertion of EYFP and ECFP into the ROSA26 locus. BMC Dev. Biol. 1, 4 (2001). 13. Tuite, A., Mullick, A. & Gros, P. Genetic analysis of innate immunity in resistance to Candida albicans. Genes Immun. 5, 576–587 (2004). 14. Ferwerda, B. et al. Human dectin-1 deficiency and mucocutaneous fungal infections. N. Engl. J. Med. 361, 1760–1767 (2009). 15. Brieland, J. et al. Comparison of pathogenesis and host immune responses to Candida glabrata and Candida albicans in systemically infected immunocompetent mice. Infect. Immun. 69, 5046–5055 (2001). 16. Netea, M. G. et al. Immune defence against Candida fungal infections. Nature Rev. Immunol. 15, 630–642 (2015).
+17. Tak, T., Hilvering, B., Tesselaar, K. & Koenderman, L. Similar activation state of neutrophils in sputum of asthma patients irrespective of sputum eosinophilia. Clin. Exp. Immunol. 182, 204–212 (2015).
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+18. Detmers, P. A. et al. Neutrophil-activating protein 1/interleukin 8 stimulates the binding activity of the leukocyte adhesion receptor CD11b/CD18 on human neutrophils. J. Exp. Med. 171, 1155–1162 (1990). 19. Fortunati, E., Kazemier, K. M., Grutters, J. C., Koenderman, L. & van Bosch, J. M. Human neutrophils switch to an activated phenotype after homing to the lung irrespective of inflammatory disease. Clin. Exp. Immunol. 155, 559–566 (2009). 20. Anderson, K. L., Smith, K. A., Pio, F., Torbett, B. E. & Maki, R. A. Neutrophils deficient in PU.1 do not terminally differentiate or become functionally competent. Blood 92, 1576–1585 (1998). 21. Saijo, S. & Iwakura, Y. Dectin-1 and dectin-2 in innate immunity against fungi. Int. Immunol. 23, 467–472 (2011). 22. Elmore, S. A. et al. Recommendations from the INHAND Apoptosis/Necrosis Working Group. Toxicol. Pathol. 44, 173–188 (2016). 23. Bréchot, N. et al. Modulation of macrophage activation state protects tissue from necrosis during critical limb ischemia in thrombospondin-1-deficient mice. PLoS One 3, e3950 (2008). 24. Cham, B. P., Gerrard, J. M. & Bainton, D. F. Granulophysin is located in the membrane of azurophilic granules in human neutrophils and mobilizes to the plasma membrane following cell stimulation. Am. J. Pathol. 144, 1369–1380 (1994). 25. Sahoo, M., Del Barrio, L., Miller, M. A. & Re, F. Neutrophil elastase causes tissue damage that decreases host tolerance to lung infection with Burkholderia species. PLoS Pathog. 10, e1004327 (2014).
+26. Persy, V. P., Verhulst, A., Ysebaert, D. K., Greef, K. E. De & Broe, M. E. De Reduced postischemic macrophage infiltration and interstitial fibrosis in osteopontin knockout mice. Kidney Int. 63, 543–553 (2003). 27. Pixley, F. J. & Stanley, E. R. CSF-1 regulation of the wandering macrophage: complexity in action. Trends Cell Biol. 14, 628–638 (2004). 28. Salazar-Mather, T. P., Orange, J. S. & Biron, C. A. Early murine cytomegalovirus (MCMV) infection induces liver natural killer (NK) cell inflammation and protection through macrophage inflammatory protein 1ɑ (MIP-1ɑ)-dependent pathways. J. Exp. Med. 187, 1–14 (1998). 29. Pollock, J. D. et al. Mouse model of X-linked chronic granulomatous disease, an inherited defect in phagocyte superoxide production. Nat. Genet. 9, 202–209 (1995). 30. Vignais, P. V. The superoxide-generating NADPH oxidase: structural aspects and activation mechanism. Cell. Mol. Life Sci. 59, 1428–1459 (2002). 31. Skrzypek, M. S. et al. The Genome Database (CGD): incorporation of Assembly 22, systematic identifiers and visualization of high throughput sequencing data. Nucleic Acids Res. 45, D592–D596 (2017). 32. Saville, S. P., Lazzell, A. L., Monteagudo, C. & Lopez-Ribot, J. L. Engineered control of cell morphology in vivo reveals distinct roles for yeast and filamentous forms of Candida albicans during infection. Eukaryot. Cell 2, 1053–1060 (2003). 33. Wang, G. G. et al. Quantitative production of macrophages or neutrophils ex vivo using conditional Hoxb8. Nat. Methods 3, 287–293 (2006). 34. Buenrostro, J. D., Giresi, P. G., Zaba, L. C., Chang, H. Y. & Greenleaf, W. J. Transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin, DNA-binding proteins and nucleosome position. Nat. Methods 10, 1213–1218 (2013). 35. Heintzman, N. D. et al. Distinct and predictive chromatin signatures of transcriptional promoters and enhancers in the human genome. Nat. Genet. 39, 311–318 (2007). 36. Creyghton, M. P. et al. Histone H3K27ac separates active from poised enhancers and predicts developmental state. Proc. Natl Acad. Sci. USA 107, 21931–21936 (2010). 37. Theilgaard-Mönch, K., Knudsen, S., Follin, P. & Borregaard, N. The transcriptional activation program of human neutrophils in skin lesions supports their important role in wound healing. J. Immunol. 172, 7684–7693 (2004). 38. Fradin, C. et al. The early transcriptional response of human granulocytes to infection with Candida albicans is not essential for killing but reflects cellular communications. Infect. Immun. 75, 1493–1501 (2007).
+39. Kruger, P. et al. Neutrophils: between host defence, immune modulation, and tissue injury. PLoS Pathog. 11, e1004651 (2015). 40. McDonald, B. & Kubes, P. Neutrophils and intravascular immunity in the liver during infection and sterile inflammation. Toxicol. Pathol. 40, 157–165 (2012). 41. Dakic, A. et al. PU.1 regulates the commitment of adult hematopoietic progenitors and restricts granulopoiesis. J. Exp. Med. 201, 1487–1502 (2005). 42. van Riel, B. & Rosenbauer, F. Epigenetic control of hematopoiesis: the PU.1 chromatin connection. Biol. Chem. 395, 1265–1274 (2014). 43. Hagemeier, C., Bannister, A. J., Cook, A. & Kouzarides, T. The activation domain of transcription factor PU.1 binds the retinoblastoma (RB) protein and the transcription factor TFIID in vitro: RB shows sequence similarity to TFIID and TFIIB. Proc. Natl Acad. Sci. USA 90, 1580–1584 (1993). 44. Yamamoto, H., Kihara-Negishi, F., Yamada, T., Hashimoto, Y. & Oikawa, T. Physical and functional interactions between the transcription factor PU.1 and the coactivator CBP. Oncogene 18, 1495–1501 (1999). 45. Bai, Y., Srinivasan, L., Perkins, L. & Atchison, M. L. Protein acetylation regulates both PU.1 transactivation and Igκ 3′ enhancer activity. J. Immunol. 175, 5160–5169 (2005). 46. Heinz, S. et al. Simple combinations of lineage-determining transcription factors prime cis-regulatory elements required for macrophage and B cell identities. Mol. Cell 38, 576–589 (2010). 47. Garber, M. et al. A high-throughput chromatin immunoprecipitation approach reveals principles of dynamic gene regulation in mammals. Mol. Cell 47, 810–822 (2012). 48. Kihara-Negishi, F. et al. In vivo complex formation of PU.1 with HDAC1 associated with PU.1-mediated transcriptional repression. Oncogene 20, 6039 (2001). 49. Suzuki, M., Yamada, T., Kihara-Negishi, F., Sakurai, T. & Oikawa, T. Direct association between PU.1 and MeCP2 that recruits mSin3A–HDAC complex for PU.1-mediated transcriptional repression. Oncogene 22, 8688 (2003). 70. Schep, A. N., Wu, B., Buenrostro, J. D. & Greenleaf, W. J. chromVAR: inferring transcription-factor-associated accessibility from single-cell epigenomic data. Nat. Methods 14, 975–978 (2017).
+Acknowledgements
+We thank J. Rettkowski and J. Kamping for assistance with experiments, T. König for FACS sorting, J. Brands for help with figure preparations and C. Brennecka for linguistic support. This work was supported by grants from the Deutsche Forschungsgemeinschaft (DFG; RO2295/6-1) and the University of Muenster Medical Faculty (Ros2/007/15) to F.R. M.P. is supported by the DFG (SFB992, SFB1160, SFB/TRR167, Reinhart-Koselleck-Grant).
+Author contributions
+J.F., A.T., H.A., M.L., V.G., T.E. and I.D.J. conducted experiments and analyzed data, C.W., A.T. and M.D. performed computational analyses, T.V. and J.R. helped with the cell immortalization, G.L. provided important tools, and M.J.C.J. and M.P. conducted pathological analyses. J.F., I.D.J. and F.R. designed the study and wrote the manuscript. F.R. supervised the entire project and provided financial support.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information is available for this paper at https://doi.org/10.1038/ s41590-019-0343-z. Reprints and permissions information is available at www.nature.com/reprints. Correspondence and requests for materials should be addressed to F.R.
+Publisher’s note: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. © The Author(s), under exclusive licence to Springer Nature America, Inc. 2019
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+Methods
+Mice. Conditional PU.1-deficient mice were generated by cross-breeding mice carrying floxed Spi1 alleles (Spi1f/f) with transgenic mice expressing Cre recombinase along with the GFP driven by the human MRP8 (synonym S100A8) promoter (MRP8-Cre-IRES/GFP)10,11. PU.1WT and PU.1ΔNeu mice are on C57BL/6 background (CD45.2+). MRP8-Cre-IRES/GFP mice were also crossbred with Creinducible YFP reporter mice12. General mouse husbandry was carried out under specific pathogen-free conditions in the Zentrale Tierexperimentelle Einrichtung. ΔCYBB mice (stock number 002365) were from the Jackson Laboratory29. All relevant ethical guidelines were followed and all animal experiments were approved by the local authorities (Thüringer Landesamt für Verbraucherschutz) according to the German Federal Animal Protection Act (Regulation number 03-002/12, 03-003/14 and HKI-18-001).
+Generation of mixed BM chimeras. Mixed BM chimeras were generated by intravenous injection of 7.5 × 105 each of BM cells obtained from SJL.BL6 mice
+(CD45.1+) and PU.1WT or PU.1ΔNeu (both CD45.2+) mice into lethally irradiated (9 Gy) SJL × BL6 (CD45.1+CD45.2+) or SJL.BL6 mice (CD45.1+).
+Experiments with C. albicans. C. albicans infection was performed as previously described51. In brief, 8- to 12-week-old mice were inoculated intravenously with 2 × 105 (sublethal dose) or 5 × 105 (lethal dose) yeast cells of C. albicans SC5314
+or 1 × 106 C. albicans SC5314 NRG1 mutant32. One or three days after infection, hematopoietic cells in the BM, kidney and peripheral blood were assessed. Heat inactivation of C. albicans SC5314 was performed in PBS for 15 min at 80 °C and material was stored at −80 °C.
+Histology. Kidneys were fixed with buffered formalin. For the Grocott staining, the paraffin-embedded tissues were sectioned and oxidized with 4% chromic acid at 20 °C for 1 h and further rinsed with water. The slides were treated with 1% sodium metabisulfite for 1 min and placed in a pre-heated working silver solution in a water bath at 80 °C for 20–30 min until sections turned yellowishbrown. After rinsing with water, the sections were placed in 0.1% gold chloride solution for 2–5 min. Afterwards, they were treated with 2% sodium thiosulfate for 2 min and rinsed with water for 5 min. Counterstaining was done with light green for 30 s and after dehydration steps they were mounted in mounting medium. Kidney sections were also used for staining with hematoxylin and eosin (Histolab). For Mac-3 (M3/84, 1:200, BD Pharmingen) and Ly6G (RB6–8C5, Abcam) immunohistochemistry, the antigen retrieval of paraffin-embedded slides was performed in citrate buffer pH 6 for 45 min. The primary antibodies were incubated overnight (4 °C) followed by incubation with biotin-labeled secondary antibodies (Southern Biotech) for 45 min at 20 °C. Streptavidin was added for 45 min at 20 °C and 3′-diaminobenzidine brown chromogen (Dako) was used to resolve the aforementioned antibodies. Quantifications were performed from a minimum of five different sections per mouse.
+Immunofluorescence. Kidneys were fixed in 4% PFA overnight, dehydrated in 30% sucrose and embedded in Tissue-Tek O.C.T.TM compound (Sakura Finetek Europ). Cryosections (12 mm thick) were blocked and permeabilized with PBS containing 5% normal donkey serum and 0.5% Triton-X 100 for 1 h at 20 °C. Primary antibodies were incubated overnight at 4 °C at a dilution of 1:100 for Ly6G (ab25377, Abcam) and 1:500 for NE (ab68672, Abcam). Conjugated secondary Alexa Fluor antibodies (ThermoFisher) were incubated for 2 h at 20 °C and nuclei were revealed with DAPI. Images were taken using conventional fluorescence microscopes (Keyence). Quantification of the mean fluorescence intensity was achieved with ImageJ software.
+Cell suspension preparation from organs. BM cells were obtained from mice by flushing femurs and tibiae with PBS (PAA) supplemented with 1% fetal calf serum (FCS) (Biochrom). Single-cell suspensions from BM, spleen and kidney were generated by mashing the organ through a cell strainer of 40 μm diameter. Peripheral blood was isolated periorbitally from living animals or by heart puncture from dead animals with an EDTA-treated cannula. Cell suspensions were incubated for 5 min with ice-cold ACK buffer (0.15 M NH4Cl, 10 M KHCO3, 0.1 mM EDTA, pH 7.3) and were washed in PBS.
+Cell culture. THP-1 cells were cultured in RPMI 1640 (Life Technologies) supplemented with 10% FCS (FSC Superior, Biochrom), 100 μg ml−1 penicillin/ streptomycin (Roth), 1% l-glutamine (PAA) and 50 μM 2-mercaptoethanol
+(Gibco) at 37 °C and 5% CO2. Cells were split every 2 d to a cell density of 2 × 105
+–8 × 105 cells per ml. Plat-E cells were used for retrovirus production and were
+cultured in DMEM (Life Technologies), supplemented with 10% FCS, 100 μg ml−1
+penicillin/streptomycin, 2 mM l-glutamine, 10 μg ml−1 puromycin (Thermo
+Scientific) and 10 μg ml−1 blasticidin (Thermo Scientific). Transfection of Plat-E cells was performed with Lipofectamine 2000 (Invitrogen).
+Generation of HoxER progenitor lines. Progenitor cells were enriched from
+murine BM single-cell suspensions via density-gradient (Lymphocyte Separation Medium, Lonza) centrifugation (400g, 15 min, 20 °C). Progenitors were
+pre-stimulated in RPMI (PAA) supplemented with 10% FCS, 100 μg ml−1 penicillin/
+streptomycin, 2 mM l-glutamine and 10 ng ml−1 murine IL-3 (PeproTech), 20 ng ml−1 murine IL-6 (PeproTech) and 25 ng ml−1 murine SCF (PeproTech). Cells were immortalized by spin infection (4,000 r.p.m., 1 h, 20 °C) with a retrovirus expressing Hoxb8 fused to the estrogen receptor (HoxER) and by maintaining the cells in Opti-MEM (Life Technologies) supplemented with 10% FCS, 100 μg ml−1
+penicillin/streptomycin, 10 ng ml−1 SCF, 30 μM 2-mercaptoethanol and 2 μM
+β-estradiol (Sigma)33. The progenitor lines derived from PU.1ΔNeu mice (HoxER
+PU.1ΔNeu) had floxed Spi1 alleles. On induced differentiation by withdrawal of estradiol and addition of murine G-CSF (PeproTech) for 3–4 d, the cells turned on expression of Cre leading to generation of ΔSpi1 alleles. PU.1 was expressed at
+equal levels in undifferentiated HoxER-PU.1WT and HoxER-PU.1ΔNeu progenitors, and was increased in the wild-type cells but was ablated in the mutant cells on differentiation. Differentiation of the cell lines was monitored by flow cytometry and morphological analyses. The lines from both genotypes expressed c-Kit and little CD11b before differentiation. After differentiation, they had fully downregulated c-Kit, had upregulated CD11b and Ly6G, and revealed complete morphological maturation into neutrophils. HDAC inhibition was performed by incubation with 100 nM Trichostatin A (TSA, Roth), 5 μM entinostat (MS-275, Santa Cruz), 5 μM mocetinostat (Santa Cruz), 1 μM TMP195 (Selleckchem) or 1 μM TMP269 (Selleckchem) for 6 h.
+Cytospins and May-Gruenwald Giemsa staining. Cell morphology was assessed by spinning (800 r.p.m., 10 min) 1 × 104 neutrophils in a cytospin-centrifuge (Cellspin I, Tharmac) onto an object slide. Object slides were air-dried and cells were fixed in methanol for 10 min. Staining was performed for 10 min with MayGruenwald stain solution (Fluka) and after brief washing with water, slides were stained with Giemsa stain solution (Fluka) for 40 min. Slides were washed again with water and were air-dried. To cover the slides with cover slips, the RotiHistokitt II was used. The slides were documented with an Infinity Analyze camera (Lumenera Corporation).
+Flow cytometry. Labeling of single-cell suspensions was performed on ice in PBS supplemented with 1% FCS. Cells were first incubated for 10 min in PBS supplemented with 1% FCS and purified CD16/32 antibody to block Fc binding. Labeling was conducted for 10 min on ice in the dark. All fluorochrome-conjugated antibodies used are listed in Supplementary Table 11. Discrimination of dead cells was performed by addition of 7-aminoactinomycin D (7-AAD; BioLegend) viability stain solution 10 min before measurement. Fluorescence intensity was measured with a Canto II, Verse or Aria III (BD) FACS cytometer equipped with FACSDiva software. Data analysis was performed with FlowJo software.
+ROS production assay. The production of ROS was measured by a luminol-based assay. Freshly flow-sorted or in vitro-derived neutrophils (5 × 105) were seeded into one well of a 96-well white Nunc-plate in 100 μl RPMI without phenol red
+(Life Technologies) supplemented with 10 ng ml−1 murine G-CSF (PeproTech) and were incubated for 1 h at 37 °C and 5% CO2. Neutrophils were stimulated with a 1:1 multiplicity of infection of heat-inactivated C. albicans for 90 min at 37 °C and 5% CO2. Unstimulated neutrophils were used as the negative control. After stimulation, 50 μl of luminol solution (0.1 M luminol (Sigma), 160 U horseradish peroxidase (Sigma) in RPMO without phenol red) was added to each well. Luminescence was measured immediately in a TriStar LB 941 Multimode Microplate Reader (Berthold Technologies) every 2.5 min for 1 h. ROS production was calculated as the integral over time in relative photon counts.
+Immunoblot analysis. Total protein extracts were prepared by precipitating proteins in 10% trichloroacetic acid (TCA, Roth) for 30 min on ice. Proteins were pelleted by centrifugation (16,000g, 5 min, 4 °C), were resuspended in 1× SDS sample buffer and boiled for 5 min. Total protein extracts (12 to 25 μl) were resolved by SDS-PAGE and transferred to a PVDF membrane (Immobilon FL PVDF, Merck Millipore). The membrane was incubated in primary antibody solution overnight at 4 °C and in secondary antibody solution for 1 h at 20 °C. All antibodies used are listed in Supplementary Table 12. Proteins were detected with an Odyssey CLx Imager (LI-COR) using the Image Studio Software (LI-COR), and expression of valosin-containing protein (VCP) was used to confirm equal loading.
+Co-immunoprecipitation. Nuclear cell extracts (NEX) were prepared by resuspending 1–4 × 107 neutrophils in 3 × pellet volume NEX A buffer (10 mM HEPES pH 7.9, 10 mM KCl, 0.1 mM EDTA pH 8) supplemented with 1:500 proteinase inhibitor cocktail (PIC, Sigma), 1 mM dithiothreitol (DTT, Fermentas), and 0.5 mM phenylmethylsulfonyl fluoride (PMSF, Sigma). After 5 min incubation on ice, cells were centrifuged (2.5 min, 500 g, 4 °C) and resuspended in 3 × pellet volume NEX A buffer followed by 10 min incubation on ice. Cells were lysed by adding 4-nonylphenyl-polyethylene glycol (NP-40, Sigma) to a final concentration of 0.1% for 5 min on ice. Nuclei were pelleted by centrifugation (5 min, 2,200g, 4 °C) and lysed in 1 × pellet volume NEX B buffer (20 mM HEPES pH 7.9, 0.4 mM NaCl, 1 mM EDTA pH 8, 10% glycerol) supplemented with 1:500 PIC, 1 mM DTT, and 0.5 mM PMSF for 30 min at 4 °C under rotation. Cell debris was removed by centrifugation (10 min, 16,000g, 4 °C), and nuclear protein concentration was
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles
+NATUre ImmUNology
+determined using BCA Protein Assay Kit (Pierce). NEX were snap frozen in liquid nitrogen and stored at −80 °C. Nuclear proteins (150 μg) were precleared (30 min, rotation, 4 °C) with 20 μl Dynabeads Protein A or G (Thermo Fisher Scientific) to reduce unspecific protein binding. Beads were captured with a magnetic rack, the supernatant was transferred into a new reaction tube and incubated with 2 μg of the respective HDAC antibody overnight at 4 °C under rotation. To precipitate HDACs and bound proteins, 30 μl beads were added and the mixture was incubated for 1 h at 4 °C under rotation. Beads were captured with a magnetic rack and washed three times with PBS supplemented with 0.02% Tween 20 (Sigma), 0.5 mM PMSF, and 1 mM DTT. Proteins were eluted from beads by adding 40 μl 0.2 M glycine (Roth) pH 2.7 (20 min, rotation, 4 °C). Precipitated proteins were supplemented with 1× Lämmli buffer, boiled for 5 min, and subjected to immunoblot analysis.
+qPCR analysis. The RNeasy Micro or Mini Kit (Qiagen) was used to extract total RNA. Residual DNA was digested using the DNase I Kit (Qiagen). The RevertAid First Strand cDNA Synthesis Kit (Fermentas) was used to transcribe RNA into complementary DNA. Primers and cDNA were mixed with Power SYBR Green PCR Master Mix (Applied Biosystems) for SYBR Green assays. Primers, custom TaqMan probes and cDNA were mixed with 2× TaqMan Universal PCR Master Mix (Applied Biosystems) for Taqman assays. Assays were performed in a StepOnePlus Real Time PCR System (Applied Biosystems) using the 7300 System SDS Software. β-actin (Actb) was used as housekeeping gene. All primers and probes used are listed in Supplementary Table 13.
+PCR analysis. Genomic DNA (gDNA) was extracted with the High Pure PCR Template Preparation Kit (Roche). Primers and gDNA were mixed with 2× Go Taq G2 Hot Start Green Master Mix (Promega), and the Mastercycler pro (Eppendorf) was used for PCR.
+Luciferase assay. Enhancer regions identified by ChIP-seq were cloned into the introduced Sal1 restriction site of the pCpGL-basic firefly luciferase vector containing the Ef1a promoter, using the In-Fusion HD Cloning Kit (Clontech). Per transfection, 3 × 106 THP-1 cells were electroporated with 1,470 ng of luciferase vector and 30 ng of pRL0 vector (Promega). After 48 h, cells were collected, washed with PBS, and luciferase activities were measured using the Dual-Luciferase Reporter Assay System (Promega). Firefly luciferase values were normalized to renilla intensities and were calculated as fold change over the empty vector.
+Transcriptomics analysis. The Affymetrix GeneChIP (Mus musculus) MG 430 PM was used to perform gene expression analysis of flow-sorted PU.1WT and PU.1ΔNeu neutrophils. Sample processing and microarray hybridization was carried out at the Center of Excellence for Fluorescent Bioanalytics (KFB, University of Regensburg). Data were imported to R v.3.5.1 and was normalized (robust multi-array average, RMA) with the R package affy52. Differential gene expression was calculated with the R package limma with a minimal fold change of 2 and a maximal P value of 0.0553. Functional annotation of the differentially expressed genes was calculated using the open source tool of the GO consortium54.
+mRNA-sequencing analysis. HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils were left unstimulated or were stimulated for 2 h with C. albicans heat-inactivated cell material. RNA was extracted with the RNeasy Mini Kit (Qiagen) including DNA digestion by the DNase I Kit (Qiagen). RNA concentration and quality were determined by running the Agilent RNA 6000 Nano Kit (Agilent Technologies). Libraries were prepared from high-quality RNA by using the NEBNext Ultra Directional RNA Library Prep Kit for Illumina (New England Biolabs) with the NEBNext Poly(A) mRNA Magnetic Isolation Module according to manufacturer’s instructions. Libraries were purified with Agencourt AMPure XP Beads (Beckman Coulter), and quality-controlled on an Agilent HS chip. Six samples per flow cell were sequenced on a HiScanSQ (Illumina) with 50 cycles. Sequenced reads were aligned to the mouse reference genome mm10 using STAR55. For normalization, the classic reads per kilobase per million (RPKM) method was used. Differential gene expression was calculated using CuffDiff and genes were called differentially expressed when they had a minimal fold change of two, a minimal RPKM value of one and a maximal P value of 0.0556. The default value of max bundle frags was elevated to 10 Mio. Cluster analysis was performed using the unsupervised clustering after McQuitty57, which is an agglomeration method of the R hierarchical clustering function hclust and corresponds to the weighted pair group method with arithmetic mean method (WPGMA). Functional annotation of differentially expressed genes was as described above54. The top 500 differentially expressed genes of each genotype were used to generate a gene set. GSEA was performed using the open source tool of the Broad Institute58.
+Chromatin immunoprecipitation. ChIP of PU.1, H3K4me1 and H3K27ac were performed by following the protocol published by Kolodziej, and JUNB and HDAC1 ChIP were performed by following the protocol published by Blecher-Gonen with some minor modifications59,60. ChIP–PCRs were performed with 5 × 106 neutrophils, and for ChIP-seq 1 × 107–2 × 107 neutrophils were used per immunoprecipitation condition. ChIP antibodies are listed in Supplementary Table 12.
+ChIP-seq analysis. PU.1 ChIP-seq libraries were prepared using the TruSeq ChIP Sample Preparation Kit (Set A). H3K4me1, H3K27ac and JUNB ChIP-seq libraries were prepared using the NEBNext Ultra II DNA Library Prep Kit for Illumina. Libraries were single-end sequenced on an Illumina HiScanSQ or an Illumina Nextseq 500. Sequenced reads were aligned to the mouse reference genome mm10 using bowtie2, and only uniquely mapped reads were used for downstream analysis61. The ChIP-seq replicates with correlation values ≥ 0.9 as determined by DiffBind
+were merged and further analyzed as one sample62. MACS was used as a peakcalling algorithm with a stringent P value (10−10)63. Peaks were only called ‘specific’ if they showed significant enrichment against the corresponding IgG sample with P = 10−10. Sample-specific peaks were determined by applying MACS with P < 10−10, setting one condition as control and then performing the analysis vice versa (termed ‘MACS AB’). Motif analysis and gene annotations of different peak sets were performed with HOMER46. Genomic localization of the TSS was annotated using biomaRt with the Ensembl database as a reference64. Heat maps depicting co-occupancy of ChIP-seq peaks were generated using seqMINER65. Binding profiles were created using R and were smoothed with the LOESS algorithm66.
+Enhancer allocation. To assign active enhancers to genes differentially expressed between HoxER-PU.1WT and HoxER-PU.1ΔNeu neutrophils, the following strategy was applied: enhancers were determined as promoter-distal H3K4me1 peaks (that is outside of a ±2.5 kb window around the TSS). Next, enhancers with differential H3K27ac signal intensity between both genotypes (determined by ‘MACS AB’ with P ≤ 10−10) were identified. These differentially acetylated enhancers were then assigned to the next differentially expressed gene. As the last step, enhancer–gene allocations were only considered when they were located within the same TAD to increase confidence in the enhancer–gene interactions. To this end, we used TADs called from cortex cells67.
+ATAC-seq analysis. ATAC-seq was performed as previously described34. In brief, 5 × 104 cells were washed once in cold PBS and were lysed for 10 min in 50 μl lysis buffer (10 mM Tris pH 7.4, 10 mM NaCl, 3 mM MgCl2, 0.1% NP-40) with spinning at 500g for 10 min and 4 °C. Transposition was performed for 30 min at 37 °C (2.5 μl Tn, 25 μl Tn buffer, 22.5 μl water, Illumina Nextera DNA Library Prep Kit, FC-121–1030). The reaction was purified with a MinElute kit (Qiagen), followed by PCR amplification with KAPA HiFi HotStart Ready Mix (activated for 1 min at 98 °C before use, KAPA Biosystems) for 12 cycles. Libraries were quality controlled on a Bioanalyzer 2100, and sequenced on an Illumina Nextseq500. Reads were trimmed for adapter sequences by skewer (-m pe, -x CTGTCTCTTATA, -y CTGTCTCTTATA, -q 20), and were aligned to mm10 with bowtie2 (-X 2000)68. Reads were filtered for primary, properly paired alignments with a MAPQ ≥ 30 (view -f 3 -F 2308 -q 30) followed by duplicate removal with
+SAMtools69. All ATAC-seq replicates had Pearson correlations > 0.9. ATAC-seq
+peaks were determined by using MACS with a stringent P = 10−10. Transposon cutting site profiles were generated in R and were smoothed with the LOESS algorithm. Motif accessibility changes were inferred with the R/Bioconductor package chromVAR, using the vertebrate core motif collection from JASPAR 2018 retrieved with TFBStools70. For this, unstimulated HoxER-PU.1WT (WT U) ATACseq peaks were used as reference regions, extended by 100 bp from the summit in each direction, leaving all other options at default. From the read count per region (averaged over replicates per condition, n = 2 independent samples for all conditions except TSA treatment for which n = 1 was available), a bias-corrected deviation score for each motif was calculated with the computeDeviations function. These scores were then used to calculate a P -value for the variability of motif accessibility between conditions based on the χ2 distribution with the null hypothesis that no difference in motif accessibility was present. Raw P values were adjusted for multiple testing by the Benjamini–Hochberg method. All P-value calculations were performed with the computeVariability function. Results for all conditions can be found in Supplementary tables 5–10. For correlation plots between chromVAR relative accessibility scores, only differentially accessible motifs with a FDR-adjusted P < 0.001 are shown. Regression lines were fitted using the glm function in R. Linear correlations were tested for significance in R with the cor.test function based on the Pearson correlation. Transcription factor footprint plots were generated on the basis of reads-per-million normalized bigwig files. Bigwigs were generated by counting transposon cutting sites (that is, the 5′ ends of sequencing reads, offset +4 bp if aligned to the top strand and −5 bp if aligned to the bottom strand).
+shRNA-mediated knockdown. Knockdown of Junb was mediated by spin infection (2,500g, 2 h, 22 °C) of HoxER-PU.1ΔNeu progenitors with retroviruses carrying a scramble control or one of four independent shRNAs targeting Junb (ORIgene, TF516091). After 3 d of puromycin (10 μg ml−1, Thermo Scientific) selection, progenitors were differentiated for 4 d and stimulated for 2 h with heat-inactivated C. albicans extracts. The HDAC1 knockdown (shHDAC1) and scramble control cells were generated by modifying THP-1 cells to express the murine ectopic receptor (MER), which allowed an efficient retroviral transduction to create stable cell lines, and the bacterial tetracycline repressor (TETR) controlled expression of the respective shRNAs as previously described71. The expression of
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+Articles NATUre ImmUNology
+shRNA was induced by the addition of doxycycline (20 ng ml−1, Sigma), and fresh doxycycline was added once per day.
+Statistical analysis. Statistical analysis was conducted using Prism software (GraphPad). The two-tailed Student’s t-test was used for statistical analysis of twogroup comparisons. P < 0.05 was considered significant. Significances in survival rates were calculated using the log-rank (Mantel–Cox) test. No statistical methods were used to predetermine sample sizes, but sample sizes are similar to those generally employed in the field.
+Reporting Summary. Further information on research design is available in the Nature Research Reporting Summary linked to this article.
+Data availability
+The data that support the findings of this study are available from the corresponding author on request. All sequencing data have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE110865. Publicity available Hi-C data referenced in this study were extracted from GEO with the accession number GSE35156.
+References
+50. Fontana, M. F. et al. JUNB is a key transcriptional modulator of macrophage activation. J. Immunol. 194, 177–186 (2014). 51. Jacobsen, I. D., Lüttich, A., Kurzai, O., Hube, B. & Brock, M. In vivo imaging of disseminated murine Candida albicans infection reveals unexpected host sites of fungal persistence during antifungal therapy. J. Antimicrob. Chemother. 69, 2785–2796 (2014). 52. Gautier, L., Cope, L., Bolstad, B. N. & Irrizarry, R. A. affy - Analysis of Affymetrix GeneChip Data at the Probe Level (Oxford Univ. Press, 2004). 53. Ritchie, M. E. et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 43, e47 (2015). 54. Ashburner, M. et al. Gene ontology: tool for the unification of biology. Nature Genet. 25, 25–29 (2000).
+55. Dobin, A. et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics 29, 15–21 (2013). 56. Trapnell, C. et al. Differential analysis of gene regulation at transcript resolution with RNA-seq. Nat. Biotechnol. 31, 46–53 (2013). 57. McQuitty, L.L. Similarity analysis by reciprocal pairs for discrete and continuous data. Educ. Psychol. Meas. 26, 825–831 (1966). 58. Subramanian, A. et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc. Natl Acad. Sci. USA 102, 15545–15550 (2005). 59. Kolodziej, K. E. et al. Optimal use of tandem biotin and V5 tags in ChIP assays. BMC Mol. Biol. 10, 6 (2009). 60. Blecher-Gonen, R. et al. High-throughput chromatin immunoprecipitation for genome-wide mapping of in vivo protein-DNA interactions and epigenomic states. Nat. Protoc. 8, 539–554 (2013). 61. Langmead, B. & Salzberg, S. L. Fast gapped-read alignment with Bowtie 2. Nat. Methods 9, 357–359 (2012). 62. Ross-Innes, C. S. et al. Differential oestrogen receptor binding is associated with clinical outcome in breast cancer. Nature 481, 389–393 (2012). 63. Zhang, Y. et al. Model-based analysis of ChIP-Seq (MACS). Genome Biol. 9, R137 (2008). 64. Durinck, S. et al. BioMart and Bioconductor: a powerful link between biological databases and microarray data analysis. Bioinformatics 21, 3439–3440 (2005). 65. Ye, T. et al. seqMINER: an integrated ChIP-seq data interpretation platform. Nucleic Acids Res. 39, e35 (2011).
+66. Taslim, C. et al. Comparative study on ChIP-seq data: normalization and binding pattern characterization. Bioinformatics 25, 2334–2340 (2009). 67. Dixon, J. R. et al. Topological domains in mammalian genomes identified by analysis of chromatin interactions. Nature 485, 376–380 (2012). 68. Jiang, H., Lei, R., Ding, S.-W. & Zhu, S. Skewer: a fast and accurate adapter trimmer for next-generation sequencing paired-end reads. BMC Bioinformatics 15, 182 (2014).
+69. Li, H. et al. The sequence alignment/map format and SAMtools. Bioinformatics 25, 2078–2079 (2009). 71. Wenzel, S.-S. et al. MCL1 is deregulated in subgroups of diffuse large B-cell lymphoma. Leukemia 27, 1381–1390 (2013).
+NATURE IMMUNoLoGy | www.nature.com/natureimmunology
+
+
+1
+nature research | reporting summary October 2018
+Corresponding author(s): Frank Rosenbauer
+Last updated by author(s): Feb 7, 2019
+Reporting Summary
+Nature Research wishes to improve the reproducibility of the work that we publish. This form provides structure for consistency and transparency in reporting. For further information on Nature Research policies, see Authors & Referees and the Editorial Policy Checklist.
+Statistics
+For all statistical analyses, confirm that the following items are present in the figure legend, table legend, main text, or Methods section.
+n/a Confirmed
+The exact sample size (n) for each experimental group/condition, given as a discrete number and unit of measurement
+A statement on whether measurements were taken from distinct samples or whether the same sample was measured repeatedly
+The statistical test(s) used AND whether they are one- or two-sided
+Only common tests should be described solely by name; describe more complex techniques in the Methods section.
+A description of all covariates tested
+A description of any assumptions or corrections, such as tests of normality and adjustment for multiple comparisons
+A full description of the statistical parameters including central tendency (e.g. means) or other basic estimates (e.g. regression coefficient) AND variation (e.g. standard deviation) or associated estimates of uncertainty (e.g. confidence intervals)
+For null hypothesis testing, the test statistic (e.g. F, t, r) with confidence intervals, effect sizes, degrees of freedom and P value noted Give P values as exact values whenever suitable.
+For Bayesian analysis, information on the choice of priors and Markov chain Monte Carlo settings
+For hierarchical and complex designs, identification of the appropriate level for tests and full reporting of outcomes
+Estimates of effect sizes (e.g. Cohen's d, Pearson's r), indicating how they were calculated
+Our web collection on statistics for biologists contains articles on many of the points above.
+Software and code
+Policy information about availability of computer code
+Data collection Cytometry: BD FACSDiva version 6.1.3, BD FACSuite version 1.0.6 Immunoblot : Image Studio Software version 5.2 (LI-COR) qPCR analysis: 7300 System SDS Software version 2.3
+Data analysis Cytometry: FlowJo version 10 (Treestar) Immunoblot analysis: Image Studio Software version 5.2 (LI-COR) qPCR analysis: 7300 System SDS Software version 2.3 Transcriptomics analysis: R Bioconductor version 3.51 mRNA-seq analysis: STAR version 2.3.1, CuffDiff version 2.2.0, R Bioconductor version 3.51 ChIP-seq: bowtie2 version 2.0.2, DiffBind version 2.4.8, MACS version 1.4, HOMER version 4.8.3, seqMINER version 1.3.3e, R Bioconductor version 3.51, biomaRt version 2.36.1 ATAC-seq: skewer version 0.2.2, bowtie2 version 2.3.2, SAMtools version 1.4, MACS version 1.4, R Bioconductor version 3.5.1 (chromVAR version 1.5.0) Statistics: GraphPad Prism version 5 Immunoflourescence: ImageJ version 1.8.0_112
+For manuscripts utilizing custom algorithms or software that are central to the research but not yet described in published literature, software must be made available to editors/reviewers. We strongly encourage code deposition in a community repository (e.g. GitHub). See the Nature Research guidelines for submitting code & software for further information.
+
+
+2
+nature research | reporting summary October 2018
+Data
+Policy information about availability of data All manuscripts must include a data availability statement. This statement should provide the following information, where applicable: - Accession codes, unique identifiers, or web links for publicly available datasets - A list of figures that have associated raw data - A description of any restrictions on data availability
+The data that support the findings of this study are available from the corresponding author upon request. All sequencing data have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE110865. Publicity available Hi-C data referenced in this study were extracted from GEO with the accession number: GSE35156.
+Field-specific reporting
+Please select the one below that is the best fit for your research. If you are not sure, read the appropriate sections before making your selection.
+Life sciences Behavioural & social sciences Ecological, evolutionary & environmental sciences
+For a reference copy of the document with all sections, see nature.com/documents/nr-reporting-summary-flat.pdf
+Life sciences study design
+All studies must disclose on these points even when the disclosure is negative.
+Sample size No statistical methods were used to predetermine sample sizes, but sample sizes are similar to those generally employed in the field. All sample sizes are indicated in the figures legends or in the Methods of our paper respectively. In the animal experiments, numbers of mice are similar to those generally used in similar studies, and were sufficient to support our conclusions with statistical significance. ChIP-seq, ATACseq and mRNA-seq samples sizes match those commonly used in the field of NGS.
+Data exclusions No data were excluded from analysis.
+Replication All results reported were successfully replicated. We have conducted the experiments described in our paper at least twice, in most cases even more than twice. Exact numbers of biologically independent repetitions are given in our paper.
+Randomization To obtain unbiased data, experimental mice were not randomized or blinded but processed by scientists together with technicians and cell quantifications were performed by two scientists independently and separately. Microarray and NGS sample preparation, processing and analysis were performed by different scientists.
+Blinding Investigators were not blinded to the studies to insure appropriate handling and data acquisition. However, at least two scientists performed the reported experiments and analyzed the described data independently. Moreover, because data analysis was mainly performed by computer-based methods, blinding was not necessary to our study.
+Reporting for specific materials, systems and methods
+We require information from authors about some types of materials, experimental systems and methods used in many studies. Here, indicate whether each material, system or method listed is relevant to your study. If you are not sure if a list item applies to your research, read the appropriate section before selecting a response.
+Materials & experimental systems
+n/a Involved in the study
+Antibodies
+Eukaryotic cell lines
+Palaeontology
+Animals and other organisms
+Human research participants
+Clinical data
+Methods
+n/a Involved in the study
+ChIP-seq
+Flow cytometry
+MRI-based neuroimaging
+Antibodies
+Antibodies used All antibodies used for cytometry are from commercial sources and were purchased from Biolegend, eBioscience, BD Pharmingen.
+B220/CD45R, clone RA3-6B2 (cat #560473, cat #103235, cat #103212, cat #552772, dilution 1:100 CD3ε, clone 500A2 or 145-2C11 (cat #553066, cat #100327, cat #560804), dilution 1:100
+
+
+3
+nature research | reporting summary October 2018
+CD4, clone GK1.5 or RM4-5 (cat #116006, cat #560470, cat #100433), dilution 1:100 CD8α, clone 53-6.7 (cat #100733, cat #47-0081, cat #560471), dilution 1:100 CD11b/Mac1, clone M1/70 (cat #561098, cat #560456, cat #101212, cat #553311, dilution 1:100 CD11c, clone N418 (cat #117327), dilution 1:100 CD16/CD32 (FcgII/III Receptor), clone 2.4G2 (cat #553145, cat #553141), dilution 1:200 CD19, clone 1D3 (cat #552854, cat #560376, cat #115533), dilution 1:100 CD34, clone HM34 (cat #128612), dilution 1:100 CD45, clone 30-F11 (cat #103112), dilution 1:100 CD45.1, clone A40 (cat #48-0453-82), dilution 1:100 CD45.2, clone 104 (cat #109830, cat #553771), dilution 1:100 CD62L, clone MEL-14 (cat #104408), dilution 1:100 CD63, clone NVG-2 (cat #143904), dilution 1:100 CD115/M-CSFR, clone AFS98 (cat #135506, cat #17-1152-80), dilution 1:100 CD117/c-kit, clone 2B8 (cat #27-1171, cat #105814), dilution 1:100 Gr-1/ Ly6C/G, clone RB6-8C5 (cat #560454, cat #552985, cat #108427, cat #108424, cat #17-5931), dilution 1:100 Ly-6C, clone HK1.4 (cat #128026), dilution 1:100 Ly-6G, clone 1A8 (cat #127613, cat #560603, cat #127624), dilution 1:100 Sca-1/ Ly6A/E, clone D7 (cat #560653, cat #108107), dilution 1:100
+All antibodies used for immunoblot, IP or ChIP applications were purchased from commercial sources, LI-COR, abcam, Cell Signalling and Santa Cruz respectively.
+anti-mouse IgG-IRDye® 680RD, LI-COR (cat # 925-68070), Western blotting dilution 1:5000 anti-mouse IgG-IRDye®800CW, LI-COR (cat # 925-32210), Western blotting dilution 1:5000 anti-rabbit IgG-IRDye® 680RD, LI-COR (cat # 925-68071), Western blotting dilution 1:5000 anti-rabbit IgG- IRDye®800CW, LI-COR (cat # 925-32211), Western blotting dilution 1:5000 CSF1, Santa Cruz (sc-365779), Western blotting dilution 1:1000 HDAC1, abcam (ab7028) or Santa Cruz (sc-81598), Western blotting dilution 1:1000 HDAC2, abcam (ab7029), Western blotting dilution 1:1000 HDAC3, LifeSpan BioSciences (LS-C287353) or Thermo Fisher (MA5-15442), Western blotting dilution 1:1000 H3K27ac, abcam (ab4729) H3K4me1, abcam (ab8895) JUNB, Cell Signaling (3753S), Western blotting dilution 1:1000 normal rabbit IgG, abcam (ab171870), Western blotting dilution 1:1000 PU.1, Santa Cruz (sc-352x, sc-390618 or sc-390405x), Western blotting dilution 1:1000 VCP, abcam (ab11433), Western blotting dilution 1:1000 and 1:2000
+All antibodies used for immunohistology or immunofluorescence were purchased from commercial sources, BD Pharmingen, abcam, Southern Biotech and Thermo Fisher respectively.
+MAC-3, BD Pharmingen, clone M3/84, dilution 1:200 Ly6G, abcam, clone RB6-8C5 (ab25377), dilution 1:100 NE, abcam (ab68672), dilution 1:500 biotin-labeled secondary antibodies (Southern Biotech) secondary Alexa Fluor antibodies (Thermo Fisher)
+Validation No customized antibodies were used. Validation data about the antibodies purchased from commercial vendors are available on the manufactures' website and/or datasheets sent to us. We used primary mouse cells or cell lines that are known to be positive for a specific antigen or target protein for validation of antibodies that were used for flow cytometry and immunoblotting. Antibodies against PU.1 and HDAC1 were validated based on knockout or knockdown experiments.
+Eukaryotic cell lines
+Policy information about cell lines
+Cell line source(s) Plat-E and THP-1 cells were obtained from ATCC. Immortalized murine progenitor lines (HoxER-PU.1WT and HoxERPU.1dNeu) were generated as described in Method section. The C. albicans strain SC5314 is a wild type strain originally isolated from a patient with generalized Candida infection by Margarita Silva-Hutner at the Department of Dermatology, Columbia College of Physicians and Surgeons (New York, USA). It is available from ATCC® (MYA-2876TM) and was kindly provided by Bernhard Hube, Hans Knoell Institute Jena. The C. albicans NRG1 mutant was kindly provided by Steven Saville, University of Texas at San Antonio.
+Authentication Authentication of HoxER cell lines was perfomed by PCR. Authentication of THP-1 was performed by FACS and morphology after differentiation. C. albicans strain SC5314 was monitored regularly for growth characteristics, including absence of auxotrophies and cell morphology, including filamentation, on various media. The mutation in C. albicans NRG1 mutant strain was confirmed by PCR upon receipt of the strain and the phenotype was regularly tested by determining cell morphology under filament-inducing conditions.
+Mycoplasma contamination All tested cell lines were negative for mycoplasma contaminations.
+Commonly misidentified lines (See ICLAC register)
+No commonly misidentified cell lines were used.
+
+
+4
+nature research | reporting summary October 2018
+Animals and other organisms
+Policy information about studies involving animals; ARRIVE guidelines recommended for reporting animal research
+Laboratory animals As laboratory animals we used mice (Mus musculus). Conditional PU.1 knockout mice were generated by crossbreeding mice carrying floxed Spi1 alleles (PU.1f/f) with transgenic mice expressing Cre recombianse along with the green fluorescent protein (GFP) driven by the human MRP8 promoter (MRP8-Cre-IRES/GFP). MRP8-Cre-IRES/GFP mice were also crossbred with Creinducible yellow fluorescent protein (YFP) reporter mice.
+Summary of mouse strains, mean age plus range, genetic background, sex: MRP8-Cre-IRES/GFP (Bl6.C57 background), 11 weeks (range: 8 - 14), both sexes MRP8-Cre-IRES/GFPxPU.1f/f (Bl6.C57 background), 11 weeks (range: 8 - 14), both sexes in similar distribution SJLxBl6 (mixed background Bl6.C57 and SJL), 17 weeks (range: 16 – 19), both sexes in similar distribution SJL.BL6 (SJL background), 26 weeks (range: 24 -27 weeks), both sexes in similar distribution ΔCYBB (Bl6.129 background), 9 weeks (no range), both sexes in similar distribution MRP8-Cre-IRES/GFPxYFP (Bl6.C57 background), 10 weeks (range 8 – 12 weeks), both sexes.
+General mouse work, such as daily animal care, breeding and offspring separation, was carried out in collaboration with the Zentrale Tierexperimentelle Einrichtung (ZTE), Muenster, Germany. All mice were housed and bred under specific pathogen-free conditions. ΔCYBB mice (stock N°: 002365) were received from The Jackson Laboratory.
+Wild animals No wild animals were used in this study.
+Field-collected samples This study did not involve collected samples from the field.
+Ethics oversight All animal experiments were approved by the local authorities (TLV-Abteilung 2, Thüringer Landesamt für Verbraucherschutz, D-99947 Bad Langensalza, Germany) according to the German Federal Animal Protection Act (Reg. no. 03-002/12, 03-003/14 and HKI-18-001).
+Note that full information on the approval of the study protocol must also be provided in the manuscript.
+ChIP-seq
+Data deposition
+Confirm that both raw and final processed data have been deposited in a public database such as GEO.
+Confirm that you have deposited or provided access to graph files (e.g. BED files) for the called peaks.
+Data access links
+May remain private before publication.
+The data that support the findings of this study are available from the corresponding author upon request. All sequencing data have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE110865.
+Files in database submission GSE110859 Whole transcriptome profiling of neutrophils (Gr1+) flow-sorted from the BM of PU.1 WT and PU.1 KO mice GSM3017948 PU.1-neutrophils_WT_rep1 GSM3017949 PU.1-neutrophils_WT_rep2 GSM3017950 PU.1-neutrophils_KO_rep1 GSM3017951 PU.1-neutrophils_KO_rep2 GSM3017952 PU.1-neutrophils_KO_rep3 GSE110860 Chromatin accessibility in C. albicans stimulated HoxER-PU.1 WT and HoxER-PU.1 KO neutrophils and DMSO, TSA or Entinostat treated HoxER-PU.1 WT neutrophils GSM3017953 ATACseq_unstimulated_WT_rep1 GSM3017954 ATACseq_unstimulated_WT_rep2 GSM3017955 ATACseq_unstimulated_KO_rep1 GSM3017956 ATACseq_unstimulated_KO_rep2 GSM3499318 ATACseq_stimulated_WT_rep1 GSM3499319 ATACseq_stimulated_WT_rep2 GSM3499320 ATACseq_stimulated_KO_rep1 GSM3499321 ATACseq_stimulated_KO_rep2 GSM3499322 ATACseq_DMSO_treated_WT_rep1 GSM3499323 ATACseq_DMSO_treated_WT_rep2 GSM3499324 ATACseq_TSA_treated_WT_rep1 GSM3499325 ATACseq_Entinostat_treated_WT_rep1 GSM3499326 ATACseq_Entinostat_treated_WT_rep2 GSE110861 Genome-wide maps of chromatin state in unstimulated HoxER-PU.1 WT and HoxER-PU.1 KO neutrophils GSM3017957 H3K4me1_ChIPseq_WT_unstimulated_rep1 GSM3017958 H3K4me1_ChIPseq_WT_unstimulated_rep2 GSM3017959 H3K27ac_ChIPseq_WT_unstimulated_rep1 GSM3017960 H3K27ac_ChIPseq_WT_unstimulated_rep2 GSM3017961 H3K4me1_ChIPseq_KO_unstimulated_rep1 GSM3017962 H3K4me1_ChIPseq_KO_unstimulated_rep2 GSM3017963 H3K27ac_ChIPseq_KO_unstimulated_rep1 GSM3017964 H3K27ac_ChIPseq_KO_unstimulated_rep2 GSE110862 Genome-wide binding profiles of JUNB in unstimulated HoxER-PU.1 WT and PU.1 KO neutrophils
+
+
+5
+nature research | reporting summary October 2018
+GSM3017965 JUNB_ChIPseq_unstimulated_WT_rep1 GSM3017966 JUNB_ChIPseq_unstimulated_WT_rep2 GSM3017967 IgG_ChIPseq_unstimulated_WT_rep1 GSM3017968 JUNB_ChIPseq_unstimulated_KO_rep1 GSM3017969 JUNB_ChIPseq_unstimulated_KO_rep2 GSM3017970 IgG_ChIPseq_unstimulated_KO_rep1 GSE110863 Genome-wide binding profiles of PU.1 in unstimulated and Candida albicans stimulated HoxER-PU.1 WT neutrophils GSM3017971 PU.1_ChIPseq_unstimulated_rep1 GSM3017972 PU.1_ChIPseq_unstimulated_rep2 GSM3017973 IgG ChIPseq_unstimulated_rep1 GSM3017974 PU.1_ChIPseq_Ca_stimulated_rep1 GSM3017975 PU.1_ChIPseq_Ca_stimulated_rep2 GSM3017976 IgG ChIPseq_Ca_stimulated_rep1 GSE110864 Transcritpional profiling of unstimulated and Candida albicans stimulated HoxER-PU.1 WT and HoxER-PU.1 KO neutrophils GSM3017977 mRNAseq_WT_unstimulated_rep1 GSM3017978 mRNAseq_WT_unstimulated_rep2 GSM3017979 mRNAseq_WT_unstimulated_rep3 GSM3017980 mRNAseq_WT_Ca_stimulated_rep1 GSM3017981 mRNAseq_WT_Ca_stimulated_rep2
+GSM3017982 mRNAseq_WT_Ca_stimulated_rep3 GSM3017983 mRNAseq_KO_unstimulated_rep1 GSM3017984 mRNAseq_KO_unstimulated_rep2 GSM3017985 mRNAseq_KO_unstimulated_rep3 GSM3017986 mRNAseq_KO_Ca_stimulated_rep1 GSM3017987 mRNAseq_KO_Ca_stimulated_rep2
+Genome browser session (e.g. UCSC)
+Provide a link to an anonymized genome browser session for "Initial submission" and "Revised version" documents only, to enable peer review. Write "no longer applicable" for "Final submission" documents.
+Methodology
+Replicates Biological duplicates were prepared for all ChIP-seq experiments.
+Sequencing depth 10 to 80 million raw reads 8 to 31 million uniquely aligned reads 50 bp (PU.1), 80 bp (H3K4me1, H3K27ac) and 79 bp (JUNB) single-end
+Antibodies HDAC1, abcam (ab7028) H3K27ac, abcam (ab4729) H3K4me1, abcam (ab8895) JUNB, Cell Signaling (3753S) normal rabbit IgG, abcam (ab171870) PU.1, Santa Cruz (sc-352x T-21)
+Peak calling parameters ChIP-Seq reads were aligned to the current mouse reference sequence (NCBI build 38, mm10) using bowtie2 version 2.0.2 and only uniquely mapped reads were used for downstream analysis. Peaks were called using MACS version 1.4 with a pvalue of 10e2 for JUNB and a stringent p-value of 10e10 for PU.1 and histone modifications.
+Data quality Peaks were determined MACS and were only called if they showed significant enrichment against the regarding IgG sample with a p-value of <10e2 or 10e10. Correlations of ChIP-Seq replicates were determined by DiffBind.
+Software Sequenced reads were aligned to the current mouse reference sequence (NCBI build 38, mm10) using bowtie2 and only uniquely mapped reads were used for downstream analysis. The ChIP-seq replicates with correlation values ≥0.9 as determined by DiffBind were merged and further analysed as one sample. MACS was used as peak calling algorithm with a stringent p-value of 10e10 for PU.1 and histone modifications and a p-value of 10e2 was used for JUNB. Motif analysis and gene annotations of different peak sets were performed with HOMER. Genomic localisation of the TSS was annotated by using the biomaRt tool with the Ensembl database as a reference. Heatmaps depicting co-occupancy of ChIP-seq peaks were generated using seqMINER. Binding profiles were created using R and were smoothed with the LOESS algorithm.
+
+
+6
+nature research | reporting summary October 2018
+Flow Cytometry
+Plots
+Confirm that:
+The axis labels state the marker and fluorochrome used (e.g. CD4-FITC).
+The axis scales are clearly visible. Include numbers along axes only for bottom left plot of group (a 'group' is an analysis of identical markers).
+All plots are contour plots with outliers or pseudocolor plots.
+A numerical value for number of cells or percentage (with statistics) is provided.
+Methodology
+Sample preparation BM cells were obtained from adult mice by thoroughly flushing femurs and tibiae with PBS (PAA) supplemented with 1% FSC (Biochrom). Single cell suspensions from BM, spleen and kidney were generated by mashing the organ through a cell strainer of 40 μm diameter. Peripheral blood was isolated periorbitally from living animals or by heart puncture from sacrificed animals with EDTA-treated cannula. Suspension of cells were incubated for 5 min with 1 to 5 ml of ice-cold ACK (0.15 M NH4Cl, 10 M KHCO3, 0.1 mM EDTA, pH 7.3) buffer to remove erythrocytes. Cells were washed in PBS before labeling with fluorochrome-conjugated antibodies. Labeling of single-cell suspensions was performed on ice in PBS supplemented with 1% FCS. Cells were first incubated for 10 min in PBS supplemented with 1% FCS and purified CD16/32 antibody to block Fc binding. Labeling was conducted for 10 min on ice in the dark.
+Instrument Analysis of flow cytmetry experiments was performed on a Canto II or Verse and sorting was performed on a FACS Aria III (BD Biosciences).
+Software BD FACSDiva software and BD FACSuite software were used for data collection and FlowJo version 10 (Treestar) for analysis of data.
+Cell population abundance The purity of flow sorted cells was higher than 95% and were determined by flow cytometry after sorting.
+Gating strategy Based on cell size (forward scatter, FSC) and cell granularity (sideward scatter, SSC), cell debris were excluded from cells. Subsequently, FCS and SSC doublets, as well as dead cells defined as 7-AAD positive cells, were excluded. Cell debris, doublets and dead cell exclusion were applied in all flow cytometry analysis.
+Tick this box to confirm that a figure exemplifying the gating strategy is provided in the Supplementary Information.

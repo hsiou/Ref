@@ -1,0 +1,228 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/biomedicines13030694\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "40149670",
+        "source": "MED",
+        "pmid": "40149670",
+        "pmcid": "PMC11940162",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11940162"
+          ]
+        },
+        "doi": "10.3390/biomedicines13030694",
+        "title": "Neutrophil Heterogeneity in Wound Healing.",
+        "authorString": "Renò F, Pagano CA, Bignotto M, Sabbatini M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Renò F",
+              "lastName": "Renò",
+              "firstName": "Filippo",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2410-4966"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Health Sciences Department (DiSS), San Paolo Hospital, Università di Milano, Via A. di Rudini 8, 20142 Milano, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pagano CA",
+              "lastName": "Pagano",
+              "firstName": "Corinna Anais",
+              "initials": "CA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Science and Innovation Technology (DISIT), Università del Piemonte Orientale, Via T. Michel 11, 15121 Alessandria, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bignotto M",
+              "lastName": "Bignotto",
+              "firstName": "Monica",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2043-7846"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Health Sciences Department (DiSS), San Paolo Hospital, Università di Milano, Via A. di Rudini 8, 20142 Milano, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sabbatini M",
+              "lastName": "Sabbatini",
+              "firstName": "Maurizio",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5263-3980"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Science and Innovation Technology (DISIT), Università del Piemonte Orientale, Via T. Michel 11, 15121 Alessandria, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2043-7846"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5263-3980"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2410-4966"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "13",
+          "journalIssueId": 3917197,
+          "dateOfPublication": "2025 Mar",
+          "monthOfPublication": 3,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Biomedicines",
+            "title": "Biomedicines",
+            "essn": "2227-9059",
+            "issn": "2227-9059",
+            "isoabbreviation": "Biomedicines",
+            "nlmid": "101691304"
+          },
+          "printPublicationDate": "2025-03-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "694",
+        "abstractText": "Neutrophils are the most abundant type of immune cells and also the most underestimated cell defenders in the human body. In fact, their lifespan has also been extensively revised in recent years, going from a half-life of 8-10 h to a longer lifespan of up to 5.4 days in humans; it has been discovered that their mechanisms of defense are multiple and finely modulated, and it has been suggested that the heterogeneity of neutrophils occurs as well as in other immune cells. Neutrophils also play a critical role in the wound healing process, and their involvement is not limited to the initial stages of defense against pathogens, but extends to the inflammatory phase of tissue reconstruction. Neutrophil heterogeneity has recently been reported at the presence of distinct subtypes expressing different functional states, which contribute uniquely to the different phases of innate immunity and wound healing. This heterogeneity can be induced by the local microenvironment, by the presence of specific cytokines and by the type of injury. The different functional states of neutrophils enable a finely tuned response to injury and stress, which is essential for effective healing. Understanding the functional heterogeneity of neutrophils in wound healing can unveil potential pathological profiles and therapeutic targets. Moreover, the understanding of neutrophil heterogeneity dynamics could help in designing strategies to manage excessive inflammation or impaired healing processes. This review highlights the complexity of neutrophil heterogeneity and its critical roles throughout the phases of wound healing.",
+        "affiliation": "Health Sciences Department (DiSS), San Paolo Hospital, Università di Milano, Via A. di Rudini 8, 20142 Milano, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Università degli Studi del Piemonte Orientale \"Amedeo Avogadro\"",
+              "grantId": "no number",
+              "orderIn": 0
+            },
+            {
+              "agency": "Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+              "grantId": "no number",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Aging",
+            "Neutrophils",
+            "Inflammation",
+            "Plasticity",
+            "SKin",
+            "innate immunity"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/biomedicines13030694"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11940162"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11940162?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 25,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2025-03-28",
+        "dateOfRevision": "2025-03-30",
+        "electronicPublicationDate": "2025-03-12",
+        "firstPublicationDate": "2025-03-12",
+        "firstIndexDate": "2025-04-01",
+        "fullTextReceivedDate": "2025-12-02",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

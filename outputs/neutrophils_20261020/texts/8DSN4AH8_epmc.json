@@ -1,0 +1,340 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/ijms21031015\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32033060",
+        "source": "MED",
+        "pmid": "32033060",
+        "pmcid": "PMC7037145",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7037145"
+          ]
+        },
+        "doi": "10.3390/ijms21031015",
+        "title": "JNK Signaling as a Key Modulator of Soft Connective Tissue Physiology, Pathology, and Healing.",
+        "authorString": "Nikoloudaki G, Brooks S, Peidl AP, Tinney D, Hamilton DW.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Nikoloudaki G",
+              "lastName": "Nikoloudaki",
+              "firstName": "Georgia",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9865-9951"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anatomy & Cell Biology, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brooks S",
+              "lastName": "Brooks",
+              "firstName": "Sarah",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Biomedical Engineering Graduate Program, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peidl AP",
+              "lastName": "Peidl",
+              "firstName": "Alexander P",
+              "initials": "AP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Physiology and Pharmacology, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tinney D",
+              "lastName": "Tinney",
+              "firstName": "Dylan",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Biomedical Engineering Graduate Program, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hamilton DW",
+              "lastName": "Hamilton",
+              "firstName": "Douglas W",
+              "initials": "DW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anatomy & Cell Biology, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  },
+                  {
+                    "affiliation": "Biomedical Engineering Graduate Program, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  },
+                  {
+                    "affiliation": "Division of Oral Biology, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9865-9951"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "21",
+          "journalIssueId": 2909802,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Int J Mol Sci",
+            "title": "International journal of molecular sciences",
+            "essn": "1422-0067",
+            "issn": "1422-0067",
+            "isoabbreviation": "Int J Mol Sci",
+            "nlmid": "101092791"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E1015",
+        "abstractText": "In healthy individuals, the healing of soft tissues such as skin after pathological insult or post injury follows a relatively predictable and defined series of cell and molecular processes to restore tissue architecture and function(s). Healing progresses through the phases of hemostasis, inflammation, proliferation, remodeling, and concomitant with re-epithelialization restores barrier function. Soft tissue healing is achieved through the spatiotemporal interplay of multiple different cell types including neutrophils, monocytes/macrophages, fibroblasts, endothelial cells/pericytes, and keratinocytes. Expressed in most cell types, c-Jun N-terminal kinases (JNK) are signaling molecules associated with the regulation of several cellular processes involved in soft tissue wound healing and in response to cellular stress. A member of the mitogen-activated protein kinase family (MAPK), JNKs have been implicated in the regulation of inflammatory cell phenotype, as well as fibroblast, stem/progenitor cell, and epithelial cell biology. In this review, we discuss our understanding of JNKs in the regulation of cell behaviors related to tissue injury, pathology, and wound healing of soft tissues. Using models as diverse as <i>Drosophila</i>, mice, rats, as well as human tissues, research is now defining important, but sometimes conflicting roles for JNKs in the regulation of multiple molecular processes in multiple different cell types central to wound healing processes. In this review, we focus specifically on the role of JNKs in the regulation of cell behavior in the healing of skin, cornea, tendon, gingiva, and dental pulp tissues. We conclude that while parallels can be drawn between some JNK activities and the control of cell behavior in healing, the roles of JNK can also be very specific modes of action depending on the tissue and the phase of healing.",
+        "affiliation": "Department of Anatomy & Cell Biology, Schulich School of Medicine and Dentistry, University of Western Ontario, 1151 Richmond St, London, ON N6A 5C1, Canada.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Connective Tissue",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Fibroblasts",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mitogen-Activated Protein Kinases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "JNK Mitogen-Activated Protein Kinases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Wound Healing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cornea",
+            "Wound healing",
+            "Dental pulp",
+            "Tendon",
+            "SKin",
+            "Imaginal Discs",
+            "Gingival Tissue"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Mitogen-Activated Protein Kinases",
+              "registryNumber": "EC 2.7.11.24"
+            },
+            {
+              "name": "JNK Mitogen-Activated Protein Kinases",
+              "registryNumber": "EC 2.7.11.24"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/ijms21031015"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7037145"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7037145?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 31,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2020-11-17",
+        "dateOfCreation": "2020-02-09",
+        "dateOfRevision": "2024-03-28",
+        "electronicPublicationDate": "2020-02-04",
+        "firstPublicationDate": "2020-02-04",
+        "firstIndexDate": "2020-02-09",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

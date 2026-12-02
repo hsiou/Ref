@@ -1,0 +1,173 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1182/blood.2022017345\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "36006676",
+        "source": "MED",
+        "pmid": "36006676",
+        "doi": "10.1182/blood.2022017345",
+        "title": "Immunosuppressive lung neutrophils.",
+        "authorString": "Kolaczkowska E.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kolaczkowska E",
+              "lastName": "Kolaczkowska",
+              "firstName": "Elzbieta",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3573-3584"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Jagiellonian University."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3573-3584"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "140",
+          "journalIssueId": 3411925,
+          "dateOfPublication": "2022 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Blood",
+            "title": "Blood",
+            "essn": "1528-0020",
+            "issn": "0006-4971",
+            "isoabbreviation": "Blood",
+            "nlmid": "7603509"
+          },
+          "printPublicationDate": "2022-08-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "802-803",
+        "affiliation": "Jagiellonian University.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Comment",
+            "Editorial"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lung"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Dinoprostone"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunosuppressive Agents"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Immunosuppressive Agents",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Dinoprostone",
+              "registryNumber": "K7Q1JQR04M"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://ashpublications.org/blood/article-pdf/140/8/802/1916658/bloodbld2022017345c.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1182/blood.2022017345"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "35679477",
+              "reference": "Blood. 2022 Aug 25;140(8):889-899. doi: 10.1182/blood.2021014283.",
+              "type": "Comment on",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 10,
+        "hasReferences": "N",
+        "hasTextMinedTerms": "N",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2022-08-29",
+        "dateOfCreation": "2022-08-25",
+        "dateOfRevision": "2025-07-28",
+        "firstPublicationDate": "2022-08-01",
+        "firstIndexDate": "2022-08-25",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

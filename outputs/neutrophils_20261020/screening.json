@@ -1,0 +1,2467 @@
+[
+  {
+    "key": "PKBA3DSC",
+    "title": "Gr-1+ Cells Other Than Ly6G+ Neutrophils Limit Virus Replication and Promote Myocardial Inflammation and Fibrosis Following Coxsackievirus B3 Infection of Mice",
+    "doi": "10.3389/fcimb.2018.00157",
+    "local_texts": [
+      {
+        "attachment": "BUB6K4Y4",
+        "source": "F:\\Github\\Zotero\\storage\\BUB6K4Y4\\.zotero-ft-cache",
+        "saved": "PKBA3DSC_BUB6K4Y4_local.txt",
+        "length": 59952
+      }
+    ],
+    "pmid": "29868513",
+    "pmcid": "PMC5962688",
+    "verified_title": "Gr-1+ Cells Other Than Ly6G+ Neutrophils Limit Virus Replication and Promote Myocardial Inflammation and Fibrosis Following Coxsackievirus B3 Infection of Mice.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Coxsackievirus B3 (CVB3) is the primary cause of viral myocarditis. An early and abundant neutrophil accumulation in the myocardium is a hallmark of early CVB3 infection. Yet the relative contribution of neutrophils to host susceptibility to CVB3 myocarditis remains largely unknown. Herein, peripheral neutrophil depletion was implemented in a BALB/c mouse model of acute CVB3 myocarditis using the specific 1A-8 (anti-Ly6G) or a RB6-8C5 (anti-Gr-1) mAb covering a wide range. Anti-Ly6G treatment led to systemic neutropenia throughout the disease, but did not alter virus replication, disease susceptibility and histopathological changes in the heart and pancreas of mice. In contrast, depletion of both neutrophils and monocytes/macrophages by anti-Gr-1 mAb prior to and after infection significantly promoted susceptibility of mice to CVB3 infection which was associated with exacerbated cardiac and pancreatic viral load. However, depletion of Gr1+ cells significantly suppressed acute myocarditis and pancreatic acini destruction at day 7 post infection via reducing Ly6C<sup>high</sup> monocyte population in the circulation. Additionally, cardiac interstitial fibrosis was not affected by neutrophil depletion, whereas Gr-1+ cells other than neutrophils increased cardiac fibrosis at day 21 p.i. by increasing cardiac expression of profibrotic cytokine TNF-α and TGF-β. Thus, Neutrophil function is most likely not essential for CVB3 control and peripheral neutrophils play dispensable role in the pathogenesis of acute myocarditis and pancreatitis during CVB3 infection. Whereas Gr-1+ cells other than neutrophils play a major role in limiting viral replication while promoting myocardial and pancreatic inflammatory injury and fibrosis.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3389/fcimb.2018.00157"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5962688"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5962688?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5962688/fullTextXML",
+      "saved": "PKBA3DSC_fulltext.txt",
+      "length": 48486
+    },
+    "decision": "exclude",
+    "category": "方法学相关",
+    "reason": "比较 Gr-1 与 Ly6G 去除特异性，主要差异来自单核细胞，不是中性粒细胞亚群研究。",
+    "access": "全文文本"
+  },
+  {
+    "key": "5CW49QD8",
+    "title": "Neutrophil ageing is regulated by the microbiome",
+    "doi": "10.1038/nature15367",
+    "local_texts": [
+      {
+        "attachment": "LPGLWQUV",
+        "source": "F:\\Github\\Zotero\\storage\\LPGLWQUV\\.zotero-ft-cache",
+        "saved": "5CW49QD8_LPGLWQUV_local.txt",
+        "length": 67887
+      }
+    ],
+    "pmid": "26374999",
+    "pmcid": "PMC4712631",
+    "verified_title": "Neutrophil ageing is regulated by the microbiome.",
+    "pubYear": "2015",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "Blood polymorphonuclear neutrophils provide immune protection against pathogens, but may also promote tissue injury in inflammatory diseases. Although neutrophils are generally considered to be a relatively homogeneous population, evidence for heterogeneity is emerging. Under steady-state conditions, neutrophil heterogeneity may arise from ageing and replenishment by newly released neutrophils from the bone marrow. Aged neutrophils upregulate CXCR4, a receptor allowing their clearance in the bone marrow, with feedback inhibition of neutrophil production via the IL-17/G-CSF axis, and rhythmic modulation of the haematopoietic stem-cell niche. The aged subset also expresses low levels of L-selectin. Previous studies have suggested that in vitro-aged neutrophils exhibit impaired migration and reduced pro-inflammatory properties. Here, using in vivo ageing analyses in mice, we show that neutrophil pro-inflammatory activity correlates positively with their ageing whilst in circulation. Aged neutrophils represent an overly active subset exhibiting enhanced αMβ2 integrin activation and neutrophil extracellular trap formation under inflammatory conditions. Neutrophil ageing is driven by the microbiota via Toll-like receptor and myeloid differentiation factor 88-mediated signalling pathways. Depletion of the microbiota significantly reduces the number of circulating aged neutrophils and dramatically improves the pathogenesis and inflammation-related organ damage in models of sickle-cell disease or endotoxin-induced septic shock. These results identify a role for the microbiota in regulating a disease-promoting neutrophil subset.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/nature15367"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC4712631"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC4712631?pdf=render"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "定义循环衰老 CD62L低/CXCR4高群体并验证微生物群、Mac-1 和 NET 相关功能。",
+    "access": "全文文本"
+  },
+  {
+    "key": "S787JF2Z",
+    "title": "Myeloperoxidase: Its role for host defense, inflammation, and neutrophil function",
+    "doi": "10.1016/j.abb.2018.01.004",
+    "local_texts": [
+      {
+        "attachment": "8HMIRC9N",
+        "source": "F:\\Github\\Zotero\\storage\\8HMIRC9N\\.zotero-ft-cache",
+        "saved": "S787JF2Z_8HMIRC9N_local.txt",
+        "length": 45024
+      }
+    ],
+    "pmid": "29336940",
+    "pmcid": null,
+    "verified_title": "Myeloperoxidase: Its role for host defense, inflammation, and neutrophil function.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Myeloperoxidase (MPO) is a heme-containing peroxidase expressed mainly in neutrophils and to a lesser degree in monocytes. In the presence of hydrogen peroxide and halides, MPO catalyzes the formation of reactive oxygen intermediates, including hypochlorous acid (HOCl). The MPO/HOCl system plays an important role in microbial killing by neutrophils. In addition, MPO has been demonstrated to be a local mediator of tissue damage and the resulting inflammation in various inflammatory diseases. These findings have implicated MPO as an important therapeutic target in the treatment of inflammatory conditions. In contrast to its injurious effects at sites of inflammation, recent studies using animal models of various inflammatory diseases have demonstrated that MPO deficiency results in the exaggeration of inflammatory response, and that it affects neutrophil functions including cytokine production. Given these diverse effects, a growing interest has emerged in the role of this well-studied enzyme in health and disease.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.abb.2018.01.004"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "一般功能综述",
+    "reason": "聚焦 MPO 酶的作用，未以可区分的中性粒细胞亚群为主要研究对象。",
+    "access": "全文文本"
+  },
+  {
+    "key": "LBEQWIY5",
+    "title": "PLD3 and PLD4 are single-stranded acid exonucleases that regulate endosomal nucleic-acid sensing",
+    "doi": "10.1038/s41590-018-0179-y",
+    "local_texts": [
+      {
+        "attachment": "4P4T4CFM",
+        "source": "F:\\Github\\Zotero\\storage\\4P4T4CFM\\.zotero-ft-cache",
+        "saved": "LBEQWIY5_4P4T4CFM_local.txt",
+        "length": 100161
+      }
+    ],
+    "pmid": "30111894",
+    "pmcid": "PMC6105523",
+    "verified_title": "PLD3 and PLD4 are single-stranded acid exonucleases that regulate endosomal nucleic-acid sensing.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "The sensing of microbial genetic material by leukocytes often elicits beneficial pro-inflammatory cytokines, but dysregulated responses can cause severe pathogenesis. Genome-wide association studies have linked the gene encoding phospholipase D3 (PLD3) to Alzheimer's disease and have linked PLD4 to rheumatoid arthritis and systemic sclerosis. PLD3 and PLD4 are endolysosomal proteins whose functions are obscure. Here, PLD4-deficient mice were found to have an inflammatory disease, marked by elevated levels of interferon-γ (IFN-γ) and splenomegaly. These phenotypes were traced to altered responsiveness of PLD4-deficient dendritic cells to ligands of the single-stranded DNA sensor TLR9. Macrophages from PLD3-deficient mice also had exaggerated TLR9 responses. Although PLD4 and PLD3 were presumed to be phospholipases, we found that they are 5' exonucleases, probably identical to spleen phosphodiesterase, that break down TLR9 ligands. Mice deficient in both PLD3 and PLD4 developed lethal liver inflammation in early life, which indicates that both enzymes are needed to regulate inflammatory cytokine responses via the degradation of nucleic acids.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://europepmc.org/articles/pmc6105523?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Unpaywall",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6105523"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Unpaywall",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6105523"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41590-018-0179-y"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6105523"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6105523?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6105523/fullTextXML",
+      "saved": "LBEQWIY5_fulltext.txt",
+      "length": 45085
+    },
+    "decision": "exclude",
+    "category": "其他细胞机制",
+    "reason": "主要为 PLD3/4 与树突细胞/巨噬细胞核酸感知，不能支撑中性粒细胞亚群标志物。",
+    "access": "全文文本"
+  },
+  {
+    "key": "GYW3KHNC",
+    "title": "Heterogeneity Among Neutrophils",
+    "doi": "10.1007/s00005-017-0476-4",
+    "local_texts": [
+      {
+        "attachment": "2PYDIUSU",
+        "source": "F:\\Github\\Zotero\\storage\\2PYDIUSU\\.zotero-ft-cache",
+        "saved": "GYW3KHNC_2PYDIUSU_local.txt",
+        "length": 42512
+      }
+    ],
+    "pmid": "28560557",
+    "pmcid": "PMC5767199",
+    "verified_title": "Heterogeneity Among Neutrophils.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils (PMNs) play a key role in innate defence mechanisms. Generally, PMNs were considered to have a homogeneous population of mature and diversified cells. It seems, however, that their pleiotropic action results from the existence of different subpopulations in this group of cells. There are data that confirm the involvement of PMNs in the direct activation of other cells in non-specific response, as well as specialised cells in specific response. For example, there have been observations of PMNs with different levels of activity in relation to lymphocytes, and a population was identified which had characteristics similar to those of cells which are capable of presenting antigens. There are also reports of PMNs which demonstrate different survival time or capacity for chemotaxis. Other studies suggest that the neutrophil response to Staphylococcus aureus is diverse (not identical among all neutrophil). There are also reports of PMNs with varying activity during inflammation, which might explain many as yet unknown pathophysiological aspects of their hyperreactivity. The functional dualism of PMNs in the course of neoplastic disorders raises a lot of controversy. This paper presents the current state of knowledge of the heterogeneity of PMNs and their potential roles in different stages of disease.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1007/s00005-017-0476-4"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5767199"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5767199?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5767199/fullTextXML",
+      "saved": "GYW3KHNC_fulltext.txt",
+      "length": 31541
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "专门讨论中性粒细胞异质性、免疫调节与亚群功能。",
+    "access": "全文文本"
+  },
+  {
+    "key": "VAPP4KEC",
+    "title": "Phagocytosis and oxycytosis: two arms of human innate immunity",
+    "doi": "10.1007/s12026-018-8988-5",
+    "local_texts": [
+      {
+        "attachment": "4BY4LWWF",
+        "source": "F:\\Github\\Zotero\\storage\\4BY4LWWF\\.zotero-ft-cache",
+        "saved": "VAPP4KEC_4BY4LWWF_local.txt",
+        "length": 47346
+      }
+    ],
+    "pmid": "29508205",
+    "pmcid": null,
+    "verified_title": "Phagocytosis and oxycytosis: two arms of human innate immunity.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Human innate immunity operates in two compartments: extravascular (the tissues) and intravascular (the bloodstream). Physical conditions (fluid dynamics) in the compartments are different and, as a result, bactericidal mechanisms and involved cells are different as well. In relatively static media (the tissues, lymph nodes), bacteria are killed by phagocytes; in dynamic media (the bloodstream), bacteria are killed by erythrocytes. In the tissues and lymph nodes, resident macrophages and transmigrated from blood leukocytes (neutrophils and monocytes) recognize, engulf, kill, and digest bacteria; the clearance of the bloodstream from bacteria is performed by oxycytosis: erythrocytes catch bacteria by electric charge attraction and kill them by the oxygen released from oxyhemoglobin. Killed by erythrocytes, bacteria are decomposed and digested in the liver and the spleen. Phagocytosis by leukocytes in the tissues and oxycytosis by erythrocytes in the bloodstream are the main bactericidal mechanisms of human innate immunity.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1007/s12026-018-8988-5"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "一般免疫机制",
+    "reason": "比较吞噬与红细胞 oxycytosis，不建立中性粒细胞亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "5NQQ744X",
+    "title": "Talk to your gut: the oral-gut microbiome axis and its immunomodulatory role in the etiology of rheumatoid arthritis",
+    "doi": "10.1093/femsre/fuy035",
+    "local_texts": [
+      {
+        "attachment": "LR8C8GX6",
+        "source": "F:\\Github\\Zotero\\storage\\LR8C8GX6\\.zotero-ft-cache",
+        "saved": "5NQQ744X_LR8C8GX6_local.txt",
+        "length": 116555
+      }
+    ],
+    "pmid": "30219863",
+    "pmcid": null,
+    "verified_title": "Talk to your gut: the oral-gut microbiome axis and its immunomodulatory role in the etiology of rheumatoid arthritis.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Microbial communities inhabiting the human body, collectively called the microbiome, are critical modulators of immunity. This notion is underpinned by associations between changes in the microbiome and particular autoimmune disorders. Specifically, in rheumatoid arthritis, one of the most frequently occurring autoimmune disorders worldwide, changes in the oral and gut microbiomes have been implicated in the loss of tolerance against self-antigens and in increased inflammatory events promoting the damage of joints. In the present review, we highlight recently gained insights in the roles of microbes in the etiology of rheumatoid arthritis. In addition, we address important immunomodulatory processes, including biofilm formation and neutrophil function, which have been implicated in host-microbe interactions relevant for rheumatoid arthritis. Lastly, we present recent advances in the development and evaluation of emerging microbiome-based therapeutic approaches. Altogether, we conclude that the key to uncovering the etiopathogenesis of rheumatoid arthritis will lie in the immunomodulatory functions of the oral and gut microbiomes.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1093/femsre/fuy035"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "其他主题综述",
+    "reason": "主线为口腔-肠道菌群与类风湿关节炎，中性粒细胞只是相关机制之一。",
+    "access": "全文文本"
+  },
+  {
+    "key": "9QVVQ24U",
+    "title": "IL-1 Family Cytokine Pathways Underlying NAFLD: Towards New Treatment Strategies",
+    "doi": "10.1016/j.molmed.2018.03.005",
+    "local_texts": [
+      {
+        "attachment": "I6WK7IQ7",
+        "source": "F:\\Github\\Zotero\\storage\\I6WK7IQ7\\.zotero-ft-cache",
+        "saved": "9QVVQ24U_I6WK7IQ7_local.txt",
+        "length": 56301
+      }
+    ],
+    "pmid": "29665983",
+    "pmcid": "PMC5939989",
+    "verified_title": "IL-1 Family Cytokine Pathways Underlying NAFLD: Towards New Treatment Strategies.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Nonalcoholic fatty liver disease (NAFLD) is the most common liver disease worldwide. Pathways responsible for the activation of IL-1 family cytokines are key in the development of NAFLD but underlying mechanisms are not fully understood. Many studies have focused on the inflammasome-caspase-1 pathway and have shown that this pathway is an important inducer of inflammation in NAFLD. However, this pathway is not solely responsible for the activation of proinflammatory cytokines. Also, neutrophil serine proteases (NSPs) are capable of activating cytokines and recent studies reported that these proteases also contribute to NAFLD. These studies provided, for the first time, evidence that this inflammasome-independent pathway is involved in NAFLD. In our opinion, these new insights open up new approaches for therapeutic intervention.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://europepmc.org/articles/pmc5939989?pdf=render"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.molmed.2018.03.005"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5939989"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5939989?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.molmed.2018.03.005"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "exclude",
+    "category": "其他主题综述",
+    "reason": "主线为 IL-1 家族与 NAFLD，未定义目标亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "9SXFLEE5",
+    "title": "Heterogeneity of neutrophils",
+    "doi": "10.1038/s41577-019-0141-8",
+    "local_texts": [
+      {
+        "attachment": "7I4QC4RU",
+        "source": "F:\\Github\\Zotero\\storage\\7I4QC4RU\\.zotero-ft-cache",
+        "saved": "9SXFLEE5_7I4QC4RU_local.txt",
+        "length": 78026
+      }
+    ],
+    "pmid": "30816340",
+    "pmcid": null,
+    "verified_title": "Heterogeneity of neutrophils.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Structured models of ontogenic, phenotypic and functional diversity have been instrumental for a renewed understanding of the biology of immune cells, such as macrophages and lymphoid cells. However, there are no established models that can be used to define the diversity of neutrophils, the most abundant myeloid cells. This lack of an established model is largely due to the uniquely short lives of neutrophils, a consequence of their inability to divide once terminally differentiated, which has been perceived as a roadblock to functional diversity. This perception is rapidly evolving as multiple phenotypic and functional variants of neutrophils have been found, both in homeostatic and disease conditions. In this Opinion article, we present an overview of neutrophil heterogeneity and discuss possible mechanisms of diversification, including genomic regulation. We suggest that neutrophil heterogeneity is an important feature of immune pathophysiology, such that co-option of the mechanisms of diversification by cancer or other disorders contributes to disease progression.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41577-019-0141-8"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "专门讨论中性粒细胞异质性的来源、表型与功能。",
+    "access": "全文文本"
+  },
+  {
+    "key": "IGRLJW49",
+    "title": "Reactive species and pathogen antioxidant networks during phagocytosis",
+    "doi": "10.1084/jem.20181886",
+    "local_texts": [
+      {
+        "attachment": "9L98QUKW",
+        "source": "F:\\Github\\Zotero\\storage\\9L98QUKW\\.zotero-ft-cache",
+        "saved": "IGRLJW49_9L98QUKW_local.txt",
+        "length": 111028
+      }
+    ],
+    "pmid": "30792185",
+    "pmcid": "PMC6400530",
+    "verified_title": "Reactive species and pathogen antioxidant networks during phagocytosis.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "review-article",
+        "Review",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "The generation of phagosomal cytotoxic reactive species (i.e., free radicals and oxidants) by activated macrophages and neutrophils is a crucial process for the control of intracellular pathogens. The chemical nature of these species, the reactions they are involved in, and the subsequent effects are multifaceted and depend on several host- and pathogen-derived factors that influence their production rates and catabolism inside the phagosome. Pathogens rely on an intricate and synergistic antioxidant armamentarium that ensures their own survival by detoxifying reactive species. In this review, we discuss the generation, kinetics, and toxicity of reactive species generated in phagocytes, with a focus on the response of macrophages to internalized pathogens and concentrating on <i>Mycobacterium tuberculosis</i> and <i>Trypanosoma cruzi</i> as examples of bacterial and parasitic infection, respectively. The ability of pathogens to deal with host-derived reactive species largely depends on the competence of their antioxidant networks at the onset of invasion, which in turn can tilt the balance toward pathogen survival, proliferation, and virulence over redox-dependent control of infection.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1084/jem.20181886"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6400530"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6400530?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6400530/fullTextXML",
+      "saved": "IGRLJW49_fulltext.txt",
+      "length": 57495
+    },
+    "decision": "exclude",
+    "category": "一般功能综述",
+    "reason": "讨论吞噬体活性物质和病原体抗氧化，不提供特定亚群的鉴定框架。",
+    "access": "全文文本"
+  },
+  {
+    "key": "JYAK8HJ6",
+    "title": "Dok3-protein phosphatase 1 interaction attenuates Card9 signaling and neutrophil-dependent antifungal immunity",
+    "doi": "10.1172/JCI126341",
+    "local_texts": [
+      {
+        "attachment": "IVBYAPA8",
+        "source": "F:\\Github\\Zotero\\storage\\IVBYAPA8\\.zotero-ft-cache",
+        "saved": "JYAK8HJ6_IVBYAPA8_local.txt",
+        "length": 57794
+      }
+    ],
+    "pmid": "31180338",
+    "pmcid": "PMC6597244",
+    "verified_title": "Dok3-protein phosphatase 1 interaction attenuates Card9 signaling and neutrophil-dependent antifungal immunity.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Invasive fungal infection is a serious health threat with high morbidity and mortality. Current antifungal drugs only demonstrate partial success in improving prognosis. Furthermore, mechanisms regulating host defense against fungal pathogens remain elusive. Here, we report that the downstream of kinase 3 (Dok3) adaptor negatively regulates antifungal immunity in neutrophils. Our data revealed that Dok3 deficiency increased phagocytosis, proinflammatory cytokine production, and netosis in neutrophils, thereby enhancing mutant mouse survival against systemic infection with a lethal dose of the pathogenic fungus Candida albicans. Biochemically, Dok3 recruited protein phosphatase 1 (PP1) to dephosphorylate Card9, an essential player in innate antifungal defense, to dampen downstream NF-κB and JNK activation and immune responses. Thus, Dok3 suppresses Card9 signaling, and disrupting Dok3-Card9 interaction or inhibiting PP1 activity represents therapeutic opportunities to develop drugs to combat candidaemia.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "http://www.jci.org/articles/view/126341/files/pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/JCI126341"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6597244"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6597244?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/jci126341"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "exclude",
+    "category": "一般功能机制",
+    "reason": "Dok3/PP1/Card9 缺失机制改变中性粒细胞功能，未定义自然存在的功能亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "NC3QUV2S",
+    "title": "Cell death-mediated cytokine release and its therapeutic implications",
+    "doi": "10.1084/jem.20181892",
+    "local_texts": [
+      {
+        "attachment": "MPE7I3IN",
+        "source": "F:\\Github\\Zotero\\storage\\MPE7I3IN\\.zotero-ft-cache",
+        "saved": "NC3QUV2S_MPE7I3IN_local.txt",
+        "length": 79467
+      }
+    ],
+    "pmid": "31186281",
+    "pmcid": "PMC6605758",
+    "verified_title": "Cell death-mediated cytokine release and its therapeutic implications.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Targeting apoptosis to treat diseases has seen tremendous success over the past decades. More recently, alternative forms of regulated cell death, including pyroptosis and necroptosis, have been described. Understanding the molecular cascades regulating both pyroptosis and necroptosis will yield even more targets to treat diseases. These lytic forms of cell death are distinct from apoptosis due to their characteristic lysis and release of cellular components that promote disease or direct a beneficial immune response. In this review, we focus on how pyroptosis and necroptosis, which release potent immune cytokines such as IL-1 and IL-18, contribute to various diseases. We also consider the important role that the executioners of these cell death pathways, GSDMD and MLKL, play in the progression of inflammatory diseases. Crosstalk between the different cell death pathways likely plays a major role physiologically. New therapeutic strategies targeting these specific molecules hold enormous potential for managing inflammatory diseases.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1084/jem.20181892"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6605758"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6605758?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6605758/fullTextXML",
+      "saved": "NC3QUV2S_fulltext.txt",
+      "length": 39210
+    },
+    "decision": "exclude",
+    "category": "其他主题综述",
+    "reason": "聚焦焦亡、坏死性凋亡与细胞因子释放，非目标亚群研究。",
+    "access": "全文文本"
+  },
+  {
+    "key": "IVWK5PJB",
+    "title": "Neutrophils contribute to spontaneous resolution of liver inflammation and fibrosis via microRNA-223",
+    "doi": "10.1172/JCI122258",
+    "local_texts": [
+      {
+        "attachment": "5HT8ZQDA",
+        "source": "F:\\Github\\Zotero\\storage\\5HT8ZQDA\\.zotero-ft-cache",
+        "saved": "IVWK5PJB_5HT8ZQDA_local.txt",
+        "length": 72416
+      }
+    ],
+    "pmid": "31295147",
+    "pmcid": "PMC6763256",
+    "verified_title": "Neutrophils contribute to spontaneous resolution of liver inflammation and fibrosis via microRNA-223.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "Persistent, unresolved inflammation in the liver represents a key trigger for hepatic injury and fibrosis in various liver diseases and is controlled by classically activated pro-inflammatory macrophages, while restorative macrophages of the liver are capable of reversing inflammation once the injury trigger ceases. Here we have identified a novel role for neutrophils as key contributors to resolving the inflammatory response in the liver. Using two models of liver inflammatory resolution, we found that mice undergoing neutrophil depletion during the resolution phase exhibited unresolved hepatic inflammation, activation of the fibrogenic machinery and early fibrosis. These findings were associated with an impairment of the phenotypic switch of pro-inflammatory macrophages into a restorative stage after removal of the cause of injury and an increased NLRP3 / miR-223 ratio. Mice with a deletion of the granulocyte specific miR-223 gene showed a similarly impaired resolution profile that could be reversed by restoring miR-223 levels using a miR-223 3p mimic or infusing neutrophils from wildtype animals. Collectively, our findings reveal a novel role for neutrophils in the liver as resolving effector cells that induce pro-inflammatory macrophages into a restorative phenotype, potentially via miR-223.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "http://www.jci.org/articles/view/122258/files/pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/JCI122258"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6763256"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6763256?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/jci122258"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "exclude",
+    "category": "消退机制补充",
+    "reason": "miR-223 支持中性粒细胞促炎症消退作用，但未给出能分离促修复中性粒细胞亚群的标志物组合；报告用于界定证据边界。",
+    "access": "全文文本"
+  },
+  {
+    "key": "GGUPU9TL",
+    "title": "Safeguard function of PU.1 shapes the inflammatory epigenome of neutrophils",
+    "doi": "10.1038/s41590-019-0343-z",
+    "local_texts": [
+      {
+        "attachment": "5ST43WAJ",
+        "source": "F:\\Github\\Zotero\\storage\\5ST43WAJ\\.zotero-ft-cache",
+        "saved": "GGUPU9TL_5ST43WAJ_local.txt",
+        "length": 113359
+      },
+      {
+        "attachment": "FSJU5W5Y",
+        "source": "F:\\Github\\Zotero\\storage\\FSJU5W5Y\\.zotero-ft-cache",
+        "saved": "GGUPU9TL_FSJU5W5Y_local.txt",
+        "length": 116158
+      }
+    ],
+    "pmid": "30911105",
+    "pmcid": null,
+    "verified_title": "Safeguard function of PU.1 shapes the inflammatory epigenome of neutrophils.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils are essential first-line defense cells against invading pathogens, yet when inappropriately activated, their strong immune response can cause collateral tissue damage and contributes to immunological diseases. However, whether neutrophils can intrinsically titrate their immune response remains unknown. Here we conditionally deleted the Spi1 gene, which encodes the myeloid transcription factor PU.1, from neutrophils of mice undergoing fungal infection and then performed comprehensive epigenomic profiling. We found that as well as providing the transcriptional prerequisite for eradicating pathogens, the predominant function of PU.1 was to restrain the neutrophil defense by broadly inhibiting the accessibility of enhancers via the recruitment of histone deacetylase 1. Such epigenetic modifications impeded the immunostimulatory AP-1 transcription factor JUNB from entering chromatin and activating its targets. Thus, neutrophils rely on a PU.1-installed inhibitor program to safeguard their epigenome from undergoing uncontrolled activation, protecting the host against an exorbitant innate immune response.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41590-019-0343-z"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "一般功能机制",
+    "reason": "Spi1/PU.1 条件敲除揭示表观遗传调控，不足以命名独立的自然亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "5JVBZXLL",
+    "title": "Autophagy in Neutrophils: From Granulopoiesis to Neutrophil Extracellular Traps",
+    "doi": "10.3389/fcell.2018.00109",
+    "local_texts": [
+      {
+        "attachment": "LZZCWFS4",
+        "source": "F:\\Github\\Zotero\\storage\\LZZCWFS4\\.zotero-ft-cache",
+        "saved": "5JVBZXLL_LZZCWFS4_local.txt",
+        "length": 72231
+      }
+    ],
+    "pmid": "30234114",
+    "pmcid": "PMC6131573",
+    "verified_title": "Autophagy in Neutrophils: From Granulopoiesis to Neutrophil Extracellular Traps.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Autophagy is an evolutionarily conserved intracellular degradation system aiming to maintain cell homeostasis in response to cellular stress. At physiological states, basal or constitutive level of autophagy activity is usually low; however, it is markedly up-regulated in response to oxidative stress, nutrient starvation, and various immunological stimuli including pathogens. Many studies over the last years have indicated the implication of autophagy in a plethora of cell populations and functions. In this review, we focus on the role of autophagy in the biology of neutrophils. Early studies provided a link between autophagy and neutrophil cell death, a process essential for resolution of inflammation. Since then, several lines of evidence both in the human system and in murine models propose a critical role for autophagy in neutrophil-driven inflammation and defense against pathogens. Autophagy is essential for major neutrophil functions, including degranulation, reactive oxygen species production, and release of neutrophil extracellular traps. Going back to neutrophil generation in the bone marrow, autophagy plays a critical role in myelopoiesis, driving the differentiation of progenitor cells of the myeloid lineage toward neutrophils. Taken together, in this review we discuss the functional role of autophagy in neutrophils throughout their life, from their production in the bone marrow to inflammatory responses and NETotic cell death.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3389/fcell.2018.00109"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6131573"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6131573?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6131573/fullTextXML",
+      "saved": "5JVBZXLL_fulltext.txt",
+      "length": 42410
+    },
+    "decision": "exclude",
+    "category": "一般功能综述",
+    "reason": "聚焦自噬、粒细胞生成和 NET，不以功能亚群分类为主线。",
+    "access": "全文文本"
+  },
+  {
+    "key": "CBLWMEGH",
+    "title": "Extracellular Traps: An Ancient Weapon of Multiple Kingdoms",
+    "doi": "10.3390/biology9020034",
+    "local_texts": [
+      {
+        "attachment": "DKJEJD87",
+        "source": "F:\\Github\\Zotero\\storage\\DKJEJD87\\.zotero-ft-cache",
+        "saved": "CBLWMEGH_DKJEJD87_local.txt",
+        "length": 97378
+      }
+    ],
+    "pmid": "32085405",
+    "pmcid": "PMC7168307",
+    "verified_title": "Extracellular Traps: An Ancient Weapon of Multiple Kingdoms.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "The discovery, in 2004, of extracellular traps released by neutrophils has extended our understanding of the mode of action of various innate immune cells. This fascinating discovery demonstrated the extracellular trapping and killing of various pathogens by neutrophils. During the last decade, evidence has accumulated showing that extracellular traps play a crucial role in the defence mechanisms of various cell types present in vertebrates, invertebrates, and plants. The aim of this review is to summarise the relevant literature on the evolutionary history of extracellular traps used as a weapon in various kingdoms of life.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.mdpi.com/2079-7737/9/2/34/pdf?version=1582817182"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/biology9020034"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7168307"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7168307?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7168307/fullTextXML",
+      "saved": "CBLWMEGH_fulltext.txt",
+      "length": 51000
+    },
+    "decision": "exclude",
+    "category": "其他主题综述",
+    "reason": "跨物种胞外诱捕网综述，不用于中性粒细胞特定亚群区分。",
+    "access": "全文文本"
+  },
+  {
+    "key": "Y5QDT3YF",
+    "title": "Interleukin-17A and Keratinocytes in Psoriasis",
+    "doi": "10.3390/ijms21041275",
+    "local_texts": [
+      {
+        "attachment": "FV3KQB6K",
+        "source": "F:\\Github\\Zotero\\storage\\FV3KQB6K\\.zotero-ft-cache",
+        "saved": "Y5QDT3YF_FV3KQB6K_local.txt",
+        "length": 88530
+      }
+    ],
+    "pmid": "32070069",
+    "pmcid": "PMC7072868",
+    "verified_title": "Interleukin-17A and Keratinocytes in Psoriasis.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "The excellent clinical efficacy of anti-interleukin 17A (IL-17A) biologics on psoriasis indicates a crucial pathogenic role of IL-17A in this autoinflammatory skin disease. IL-17A accelerates the proliferation of epidermal keratinocytes. Keratinocytes produce a myriad of antimicrobial peptides and chemokines, such as CXCL1, CXCL2, CXCL8, and CCL20. Antimicrobial peptides enhance skin inflammation. IL-17A is capable of upregulating the production of these chemokines and antimicrobial peptides in keratinocytes. CXCL1, CXCL2, and CXCL8 recruit neutrophils and CCL20 chemoattracts IL-17A-producing CCR6<sup>+</sup> immune cells, which further contributes to forming an IL-17A-rich milieu. This feed-forward pathogenic process results in characteristic histopathological features, such as epidermal hyperproliferation, intraepidermal neutrophilic microabscess, and dermal CCR6<sup>+</sup> cell infiltration. In this review, we focus on IL-17A and keratinocyte interaction regarding psoriasis pathogenesis.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.mdpi.com/1422-0067/21/4/1275/pdf?version=1582598956"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ijms21041275"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7072868"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7072868?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7072868/fullTextXML",
+      "saved": "Y5QDT3YF_fulltext.txt",
+      "length": 33533
+    },
+    "decision": "exclude",
+    "category": "其他细胞机制",
+    "reason": "聚焦银屑病角质形成细胞与 IL-17A。",
+    "access": "全文文本"
+  },
+  {
+    "key": "FNRITK3F",
+    "title": "The Impact of Hypoxia on Neutrophil Degranulation and Consequences for the Host",
+    "doi": "10.3390/ijms21041183",
+    "local_texts": [
+      {
+        "attachment": "V87BZV58",
+        "source": "F:\\Github\\Zotero\\storage\\V87BZV58\\.zotero-ft-cache",
+        "saved": "FNRITK3F_V87BZV58_local.txt",
+        "length": 89620
+      }
+    ],
+    "pmid": "32053993",
+    "pmcid": "PMC7072819",
+    "verified_title": "The Impact of Hypoxia on Neutrophil Degranulation and Consequences for the Host.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils are key effector cells of innate immunity, rapidly recruited to defend the host against invading pathogens. Neutrophils may kill pathogens intracellularly, following phagocytosis, or extracellularly, by degranulation and the release of neutrophil extracellular traps; all of these microbicidal strategies require the deployment of cytotoxic proteins and proteases, packaged during neutrophil development within cytoplasmic granules. Neutrophils operate in infected and inflamed tissues, which can be profoundly hypoxic. Neutrophilic infiltration of hypoxic tissues characterises a myriad of acute and chronic infectious and inflammatory diseases, and as well as potentially protecting the host from pathogens, neutrophil granule products have been implicated in causing collateral tissue damage in these scenarios. This review discusses the evidence for the enhanced secretion of destructive neutrophil granule contents observed in hypoxic environments and the potential mechanisms for this heightened granule exocytosis, highlighting implications for the host. Understanding the dichotomy of the beneficial and detrimental consequences of neutrophil degranulation in hypoxic environments is crucial to inform potential neutrophil-directed therapeutics in order to limit persistent, excessive, or inappropriate inflammation.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ijms21041183"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7072819"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7072819?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7072819/fullTextXML",
+      "saved": "FNRITK3F_fulltext.txt",
+      "length": 56069
+    },
+    "decision": "exclude",
+    "category": "一般功能综述",
+    "reason": "聚焦缺氧对脱颗粒的影响，环境反应未形成独立亚群分群依据。",
+    "access": "全文文本"
+  },
+  {
+    "key": "8DSN4AH8",
+    "title": "JNK Signaling as a Key Modulator of Soft Connective Tissue Physiology, Pathology, and Healing",
+    "doi": "10.3390/ijms21031015",
+    "local_texts": [
+      {
+        "attachment": "8KLC9I2K",
+        "source": "F:\\Github\\Zotero\\storage\\8KLC9I2K\\.zotero-ft-cache",
+        "saved": "8DSN4AH8_8KLC9I2K_local.txt",
+        "length": 84845
+      }
+    ],
+    "pmid": "32033060",
+    "pmcid": "PMC7037145",
+    "verified_title": "JNK Signaling as a Key Modulator of Soft Connective Tissue Physiology, Pathology, and Healing.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "In healthy individuals, the healing of soft tissues such as skin after pathological insult or post injury follows a relatively predictable and defined series of cell and molecular processes to restore tissue architecture and function(s). Healing progresses through the phases of hemostasis, inflammation, proliferation, remodeling, and concomitant with re-epithelialization restores barrier function. Soft tissue healing is achieved through the spatiotemporal interplay of multiple different cell types including neutrophils, monocytes/macrophages, fibroblasts, endothelial cells/pericytes, and keratinocytes. Expressed in most cell types, c-Jun N-terminal kinases (JNK) are signaling molecules associated with the regulation of several cellular processes involved in soft tissue wound healing and in response to cellular stress. A member of the mitogen-activated protein kinase family (MAPK), JNKs have been implicated in the regulation of inflammatory cell phenotype, as well as fibroblast, stem/progenitor cell, and epithelial cell biology. In this review, we discuss our understanding of JNKs in the regulation of cell behaviors related to tissue injury, pathology, and wound healing of soft tissues. Using models as diverse as <i>Drosophila</i>, mice, rats, as well as human tissues, research is now defining important, but sometimes conflicting roles for JNKs in the regulation of multiple molecular processes in multiple different cell types central to wound healing processes. In this review, we focus specifically on the role of JNKs in the regulation of cell behavior in the healing of skin, cornea, tendon, gingiva, and dental pulp tissues. We conclude that while parallels can be drawn between some JNK activities and the control of cell behavior in healing, the roles of JNK can also be very specific modes of action depending on the tissue and the phase of healing.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ijms21031015"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7037145"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7037145?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7037145/fullTextXML",
+      "saved": "8DSN4AH8_fulltext.txt",
+      "length": 50044
+    },
+    "decision": "exclude",
+    "category": "其他主题综述",
+    "reason": "聚焦结缔组织 JNK 信号、生理及修复。",
+    "access": "全文文本"
+  },
+  {
+    "key": "224BJGGM",
+    "title": "The double-edged role of neutrophil extracellular traps in inflammation",
+    "doi": "10.1042/BST20190629",
+    "local_texts": [],
+    "pmid": "31754705",
+    "pmcid": null,
+    "verified_title": "The double-edged role of neutrophil extracellular traps in inflammation.",
+    "pubYear": "2019",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "While there are numerous studies showing that neutrophil extracellular traps (NETs) contribute to autoimmune inflammation and cause bystander tissue injury, human individuals with genetic impairments in NET formation curiously often suffer from exacerbated autoimmune diseases and/or chronic inflammatory conditions. These findings are confirmed in some mouse models of systemic lupus erythematosus (SLE) and gouty arthritis, where an absence of neutrophils or impairment of NET formation leads to exacerbation of autoimmunity and chronic inflammation. Thus, aside from their role as archetypical pro-inflammatory cells, neutrophils in general, and NETs in particular, can also interrupt the self-amplifying loop of cell activation and cell recruitment that characterizes neutrophilic inflammation. Here, we review the current state-of-the-science regarding anti-inflammatory and immune-regulatory action of NETs. We give an overview about the mechanistic involvement of NET-associated neutrophil serine proteases and suggest how tailored induction of NET formation could be exploited for the treatment of chronic autoinflammatory disorders.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1042/BST20190629"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "一般功能综述",
+    "reason": "聚焦 NET 的双面作用，NET 阳性不是稳定亚群身份。",
+    "access": "仅摘要"
+  },
+  {
+    "key": "V8KA5PS7",
+    "title": "ERM Proteins at the Crossroad of Leukocyte Polarization, Migration and Intercellular Adhesion",
+    "doi": "10.3390/ijms21041502",
+    "local_texts": [
+      {
+        "attachment": "SLJTISMW",
+        "source": "F:\\Github\\Zotero\\storage\\SLJTISMW\\.zotero-ft-cache",
+        "saved": "V8KA5PS7_SLJTISMW_local.txt",
+        "length": 91219
+      }
+    ],
+    "pmid": "32098334",
+    "pmcid": "PMC7073024",
+    "verified_title": "ERM Proteins at the Crossroad of Leukocyte Polarization, Migration and Intercellular Adhesion.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Ezrin, radixin and moesin proteins (ERMs) are plasma membrane (PM) organizers that link the actin cytoskeleton to the cytoplasmic tail of transmembrane proteins, many of which are adhesion receptors, in order to regulate the formation of F-actin-based structures (e.g., microspikes and microvilli). ERMs also effect transmission of signals from the PM into the cell, an action mainly exerted through the compartmentalized activation of the small Rho GTPases Rho, Rac and Cdc42. Ezrin and moesin are the ERMs more highly expressed in leukocytes, and although they do not always share functions, both are mainly regulated through phosphatidylinositol 4,5-bisphosphate (PIP<sub>2</sub>) binding to the N-terminal band 4.1 protein-ERM (FERM) domain and phosphorylation of a conserved Thr in the C-terminal ERM association domain (C-ERMAD), exerting their functions through a wide assortment of mechanisms. In this review we will discuss some of these mechanisms, focusing on how they regulate polarization and migration in leukocytes, and formation of actin-based cellular structures like the phagocytic cup-endosome and the immune synapse in macrophages/neutrophils and lymphocytes, respectively, which represent essential aspects of the effector immune response.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.mdpi.com/1422-0067/21/4/1502/pdf?version=1582603523"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ijms21041502"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7073024"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7073024?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7073024/fullTextXML",
+      "saved": "V8KA5PS7_fulltext.txt",
+      "length": 46750
+    },
+    "decision": "exclude",
+    "category": "一般迁移机制",
+    "reason": "聚焦 ERM 蛋白与白细胞极化、迁移和黏附。",
+    "access": "全文文本"
+  },
+  {
+    "key": "WAGN7WU2",
+    "title": "Glutamine Metabolism and Its Role in Immunity, a Comprehensive Review",
+    "doi": "10.3390/ani10020326",
+    "local_texts": [
+      {
+        "attachment": "PPW25HC2",
+        "source": "F:\\Github\\Zotero\\storage\\PPW25HC2\\.zotero-ft-cache",
+        "saved": "WAGN7WU2_PPW25HC2_local.txt",
+        "length": 56591
+      }
+    ],
+    "pmid": "32092847",
+    "pmcid": "PMC7070879",
+    "verified_title": "Glutamine Metabolism and Its Role in Immunity, a Comprehensive Review.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "Retracted Publication",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "In the body of an animal, glutamine is a plentiful and very useful amino acid. Glutamine consumption in the body of animals in normal or disease conditions is the same or higher than the glucose. Many in vivo as well as in vitro experiments have been conducted to evaluate the importance of glutamine. Glutamine is a valuable nutrient for the proliferation of the lymphocytes. It also plays a crucial role in the production of cytokines, macrophages, phagocytic, and neutrophil to kill the bacteria. Most of the metabolic organs like the liver, gut, and skeletal muscles control the circulation and availability secretion of glutamine. In catabolic and hypercatabolic conditions, glutamine can turn out to be essential and plays a vital role in metabolism; however, availability may be compromised due to the impairment of homeostasis in the inter-tissue metabolism of amino acids. This is why the supplementation of glutamine is commonly used in clinical nutrition and is especially recommended to immune-suppressed persons. Despite this, in catabolic and hyper-catabolic conditions, it is challenging due to the amino acid concentration in plasma/bloodstream and glutamine should be provided via either the oral, enteral or parenteral route. However, the effect of glutamine as an immune-based supplement has been previously recognized as many research studies conducted in vivo and in-vitro evaluated the beneficial effects of glutamine. Hence, the present study delivers a combined review of glutamine metabolism in essential organs of the cell immune system. In this review, we have also reviewed the metabolism and action of glutamine and crucial problems due to glutamine supplementation in catabolic conditions.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.mdpi.com/2076-2615/10/2/326/pdf?version=1616410725"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ani10020326"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7070879"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7070879/fullTextXML",
+      "saved": "WAGN7WU2_fulltext.txt",
+      "length": 35983
+    },
+    "decision": "exclude",
+    "category": "一般免疫代谢综述",
+    "reason": "谷氨酰胺代谢综述未提供目标亚群鉴定信息。",
+    "access": "全文文本"
+  },
+  {
+    "key": "DISGIKT3",
+    "title": "Noradrenergic sympathetic innervation of the spleen: II. Tyrosine hydroxylase (TH)-positive nerve terminals form synapticlike contacts on lymphocytes in the splenic white pulp",
+    "doi": "10.1002/jnr.490180108",
+    "local_texts": [],
+    "pmid": "2890771",
+    "pmcid": null,
+    "verified_title": "Noradrenergic sympathetic innervation of the spleen: II. Tyrosine hydroxylase (TH)-positive nerve terminals form synapticlike contacts on lymphocytes in the splenic white pulp.",
+    "pubYear": "1987",
+    "types": {
+      "pubType": [
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Immunocytochemistry was used to demonstrate tyrosine hydroxylase (TH)-positive profiles in the spleen of the adult Fischer 344 rat. At the light microscopic level, numerous varicose nerve profiles were seen in the white pulp, particularly surrounding the central arteries and their arteriole branches. At the electron microscopic level, varicosities were seen in close proximity to smooth muscle cells of the arteries, and directly abutting lymphocytes (presumable T-lymphocytes) of the nearby periarteriolar lymphatic sheath. There were no intervening cell processes between the TH-positive terminals and the lymphocyte. The opposing membranes were smooth and evenly spaced approximately 6 nm apart. Additional TH-positive nerve profiles were seen in the inner marginal zone and within trabeculae. The correlation between this immunocytochemical staining and previously demonstrated histofluorescence for norepinephrine leads to the conclusion that lymphocytes in the splenic white pulp have direct associations with noradrenergic fibers of the sympathetic nervous system. This association provides a route by which the autonomic nervous system could directly influence specific immune system effector cells.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1002/jnr.490180108"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "其他细胞机制",
+    "reason": "脾脏交感神经末梢与淋巴细胞接触的形态研究，非中性粒细胞亚群。",
+    "access": "仅摘要"
+  },
+  {
+    "key": "BJBE5IP4",
+    "title": "trans-Endothelial neutrophil migration activates bactericidal function via Piezo1 mechanosensing",
+    "doi": "10.1016/j.immuni.2023.11.007",
+    "local_texts": [
+      {
+        "attachment": "HPVYULTT",
+        "source": "F:\\Github\\Zotero\\storage\\HPVYULTT\\.zotero-ft-cache",
+        "saved": "BJBE5IP4_HPVYULTT_local.txt",
+        "length": 14159
+      },
+      {
+        "attachment": "MBKG4CKA",
+        "source": "F:\\Github\\Zotero\\storage\\MBKG4CKA\\.zotero-ft-cache",
+        "saved": "BJBE5IP4_MBKG4CKA_local.txt",
+        "length": 14164
+      },
+      {
+        "attachment": "SLKTZI8K",
+        "source": "F:\\Github\\Zotero\\storage\\SLKTZI8K\\.zotero-ft-cache",
+        "saved": "BJBE5IP4_SLKTZI8K_local.txt",
+        "length": 13590
+      },
+      {
+        "attachment": "B9MDRPW8",
+        "source": "F:\\Github\\Zotero\\storage\\B9MDRPW8\\.zotero-ft-cache",
+        "saved": "BJBE5IP4_B9MDRPW8_local.txt",
+        "length": 119443
+      }
+    ],
+    "pmid": "38091995",
+    "pmcid": "PMC10872880",
+    "verified_title": "trans-Endothelial neutrophil migration activates bactericidal function via Piezo1 mechanosensing.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "The regulation of polymorphonuclear leukocyte (PMN) function by mechanical forces encountered during their migration across restrictive endothelial cell junctions is not well understood. Using genetic, imaging, microfluidic, and in vivo approaches, we demonstrated that the mechanosensor Piezo1 in PMN plasmalemma induced spike-like Ca<sup>2+</sup> signals during trans-endothelial migration. Mechanosensing increased the bactericidal function of PMN entering tissue. Mice in which Piezo1 in PMNs was genetically deleted were defective in clearing bacteria, and their lungs were predisposed to severe infection. Adoptive transfer of Piezo1-activated PMNs into the lungs of Pseudomonas aeruginosa-infected mice or exposing PMNs to defined mechanical forces in microfluidic systems improved bacterial clearance phenotype of PMNs. Piezo1 transduced the mechanical signals activated during transmigration to upregulate nicotinamide adenine dinucleotide phosphate (NADPH) oxidase 4, crucial for the increased PMN bactericidal activity. Thus, Piezo1 mechanosensing of increased PMN tension, while traversing the narrow endothelial adherens junctions, is a central mechanism activating the host-defense function of transmigrating PMNs.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.immuni.2023.11.007"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC10872880"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC10872880?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.immuni.2023.11.007"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "include",
+    "category": "功能状态原始研究",
+    "reason": "以跨内皮迁移前后和 Piezo1/NOX4 机制区分杀菌适应状态；不作为稳定谱系亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "8RUJIJBH",
+    "title": "Adipose-derived mesenchymal stromal cells promote corneal wound healing by accelerating the clearance of neutrophils in cornea",
+    "doi": "10.1038/s41419-020-02914-y",
+    "local_texts": [
+      {
+        "attachment": "N5Y9TE46",
+        "source": "F:\\Github\\Zotero\\storage\\N5Y9TE46\\.zotero-ft-cache",
+        "saved": "8RUJIJBH_N5Y9TE46_local.txt",
+        "length": 60601
+      }
+    ],
+    "pmid": "32848141",
+    "pmcid": "PMC7450061",
+    "verified_title": "Adipose-derived mesenchymal stromal cells promote corneal wound healing by accelerating the clearance of neutrophils in cornea.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "The dome-shaped cornea is a transparent, non-vascularized, and epithelialized highly organized tissue. Physical and chemical injuries may trigger corneal wound healing (CWH) response and result in neovascularization that impairs the visual function. CWH involves not only migration, proliferation, and differentiation of the cells in different layers of cornea, but also the mobilization of immune cells. We demonstrated here that human adipose-derived mesenchymal stromal cells (ADSCs) could effectively inhibit neovascularization during ethanol-induced injury in mouse cornea. Importantly, we found that while neutrophils are essential for CWH, excessive and prolonged neutrophil retention during the granulation stage contributes to neovascularization. ADSCs were found to promote the clearance of neutrophils in the cornea during the granulation stage, likely via increasing the reverse transendothelial cell migration of CXCR4<sup>high</sup> neutrophils from cornea to the lung. Our results demonstrate that ADSCs are effective in treating CWH-induced neovascularization and modulation of neutrophil clearance could be novel strategies for better vision recovery after injury.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41419-020-02914-y"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7450061"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7450061?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7450061/fullTextXML",
+      "saved": "8RUJIJBH_fulltext.txt",
+      "length": 59877
+    },
+    "decision": "exclude",
+    "category": "清除/修复机制",
+    "reason": "间充质细胞通过促进角膜中性粒细胞清除改善愈合，未建立可分离功能亚群。",
+    "access": "全文文本"
+  },
+  {
+    "key": "2QEGG633",
+    "title": "Prolonged Survival of Neutrophils Induced by Tumor-Derived G-CSF/GM-CSF Promotes Immunosuppression and Progression in Laryngeal Squamous Cell Carcinoma",
+    "doi": "10.1002/advs.202400836",
+    "local_texts": [
+      {
+        "attachment": "IGNPKFUJ",
+        "source": "F:\\Github\\Zotero\\storage\\IGNPKFUJ\\.zotero-ft-cache",
+        "saved": "2QEGG633_IGNPKFUJ_local.txt",
+        "length": 86211
+      }
+    ],
+    "pmid": "39447112",
+    "pmcid": "PMC11633501",
+    "verified_title": "Prolonged Survival of Neutrophils Induced by Tumor-Derived G-CSF/GM-CSF Promotes Immunosuppression and Progression in Laryngeal Squamous Cell Carcinoma.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Tumor-associated neutrophils (TANs) play a crucial role in tumor progression and exhibit prolonged survival. However, the mechanism underlying their extended lifespan and significance in laryngeal squamous cell carcinoma (LSCC) remains unclear. Herein, it is observed that apoptosis of TANs is significantly delayed owing to induction by tumor-derived G-CSF and GM-CSF through the activation of the PI3K-AKT signaling pathway, upregulation of anti-apoptotic Mcl-1 expression, and downregulation of activated Caspase-3 levels. It is found that prolonged survival of TANs leads to the accumulation of aged CXCR4<sup>+</sup> neutrophils that exhibit potent immunosuppressive properties and are associated with poor patient prognosis. Furthermore, extended survival promotes the enhanced immunosuppressive function of CD8<sup>+</sup> T cells by TANs, thereby facilitating the in vitro and in vivo progression and growth of human LSCC tumors. Importantly, this effect could be reversed by blocking G-CSF and GM-CSF stimulation of neutrophils. These findings elucidate the pivotal role of pathologically prolonged neutrophil survival in impairing CD8<sup>+</sup> T cell immunity and suggest targeting it as a potential therapeutic strategy for tumors.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1002/advs.202400836"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11633501"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11633501?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11633501/fullTextXML",
+      "saved": "2QEGG633_fulltext.txt",
+      "length": 80578
+    },
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "人喉鳞癌 CXCR4阳性长寿命 TAN 与 CD8 T 细胞抑制，并有诱导和干预证据。",
+    "access": "全文文本"
+  },
+  {
+    "key": "KRHQ2GIT",
+    "title": "CXCR4, the master regulator of neutrophil trafficking in homeostasis and disease",
+    "doi": "10.1111/eci.12949",
+    "local_texts": [
+      {
+        "attachment": "YNVHP8NB",
+        "source": "F:\\Github\\Zotero\\storage\\YNVHP8NB\\.zotero-ft-cache",
+        "saved": "KRHQ2GIT_YNVHP8NB_local.txt",
+        "length": 35918
+      }
+    ],
+    "pmid": "29734477",
+    "pmcid": "PMC6767022",
+    "verified_title": "CXCR4, the master regulator of neutrophil trafficking in homeostasis and disease.",
+    "pubYear": "2018",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "<h4>Background</h4>Chemokines play a critical role in orchestrating the distribution and trafficking of neutrophils in homeostasis and disease.<h4>Results</h4>The CXCR4/CXCL12 chemokine axis has been identified as a central regulator of these processes.<h4>Conclusion</h4>In this review, we focus on the role of CXCR4/CXCL12 chemokine axis in regulating neutrophil release from the bone marrow and the trafficking of senescent neutrophils back to the bone marrow for clearance under homeostasis and disease. We also discuss the role of CXCR4 in fine-tuning neutrophil responses in the context of inflammation.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1111/eci.12949"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6767022"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6767022?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6767022/fullTextXML",
+      "saved": "KRHQ2GIT_fulltext.txt",
+      "length": 26435
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "CXCR4 与成熟、衰老、归巢和组织定位，有助解释标志物重叠。",
+    "access": "全文文本"
+  },
+  {
+    "key": "96XCLTQQ",
+    "title": "Neutrophil diversity and function in health and disease",
+    "doi": "10.1038/s41392-024-02049-y",
+    "local_texts": [
+      {
+        "attachment": "IPEJFBV5",
+        "source": "F:\\Github\\Zotero\\storage\\IPEJFBV5\\.zotero-ft-cache",
+        "saved": "96XCLTQQ_IPEJFBV5_local.txt",
+        "length": 374980
+      }
+    ],
+    "pmid": "39638788",
+    "pmcid": "PMC11627463",
+    "verified_title": "Neutrophil diversity and function in health and disease.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils, the most abundant type of granulocyte, are widely recognized as one of the pivotal contributors to the acute inflammatory response. Initially, neutrophils were considered the mobile infantry of the innate immune system, tasked with the immediate response to invading pathogens. However, recent studies have demonstrated that neutrophils are versatile cells, capable of regulating various biological processes and impacting both human health and disease. Cytokines and other active mediators regulate the functional activity of neutrophils by activating multiple receptors on these cells, thereby initiating downstream signal transduction pathways. Dysfunctions in neutrophils and disruptions in neutrophil homeostasis have been implicated in the pathogenesis of numerous diseases, including cancer and inflammatory disorders, often due to aberrant intracellular signaling. This review provides a comprehensive synthesis of neutrophil biological functions, integrating recent advancements in this field. Moreover, it examines the biological roles of receptors on neutrophils and downstream signaling pathways involved in the regulation of neutrophil activity. The pathophysiology of neutrophils in numerous human diseases and emerging therapeutic approaches targeting them are also elaborated. This review also addresses the current limitations within the field of neutrophil research, highlighting critical gaps in knowledge that warrant further investigation. In summary, this review seeks to establish a comprehensive and multidimensional model of neutrophil regulation, providing new perspectives for potential clinical applications and further research.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41392-024-02049-y"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11627463"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11627463?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11627463/fullTextXML",
+      "saved": "96XCLTQQ_fulltext.txt",
+      "length": 256235
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "全面讨论稳态与疾病中的中性粒细胞亚群、标志物和功能。",
+    "access": "全文文本"
+  },
+  {
+    "key": "U4AFT5EN",
+    "title": "A subset of neutrophils in human systemic inflammation inhibits T cell responses through Mac-1",
+    "doi": "10.1172/JCI57990",
+    "local_texts": [
+      {
+        "attachment": "FJKF8KQL",
+        "source": "F:\\Github\\Zotero\\storage\\FJKF8KQL\\.zotero-ft-cache",
+        "saved": "U4AFT5EN_FJKF8KQL_local.txt",
+        "length": 51837
+      }
+    ],
+    "pmid": "22156198",
+    "pmcid": "PMC3248287",
+    "verified_title": "A subset of neutrophils in human systemic inflammation inhibits T cell responses through Mac-1.",
+    "pubYear": "2012",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Suppression of immune responses is necessary to limit damage to host tissue during inflammation, but it can be detrimental in specific immune responses, such as sepsis and antitumor immunity. Recently, immature myeloid cells have been implicated in the suppression of immune responses in mouse models of cancer, infectious disease, bone marrow transplantation, and autoimmune disease. Here, we report the identification of a subset of mature human neutrophils (CD11cbright/CD62Ldim/CD11bbright/CD16bright) as what we believe to be a unique circulating population of myeloid cells, capable of suppressing human T cell proliferation. These cells were observed in humans in vivo during acute systemic inflammation induced by endotoxin challenge or by severe injury. Local release of hydrogen peroxide from the neutrophils into the immunological synapse between the neutrophils and T cells mediated the suppression of T cell proliferation and required neutrophil expression of the integrin Mac-1 (αMβ2). Our data demonstrate that suppression of T cell function can be accomplished by a subset of human neutrophils that can be systemically induced in response to acute inflammation. Identification of the pivotal role of neutrophil Mac-1 and ROS in this process provides a potential target for modulating immune responses in humans.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "http://www.jci.org/articles/view/57990/files/pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/JCI57990"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3248287"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3248287?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1172/jci57990"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "人急性炎症 CD16亮/CD62L低等组合与 Mac-1/H2O2 依赖的 T 细胞抑制。",
+    "access": "全文文本"
+  },
+  {
+    "key": "J2C394BI",
+    "title": "Immunosuppressive lung neutrophils",
+    "doi": "10.1182/blood.2022017345",
+    "local_texts": [
+      {
+        "attachment": "K5WDFQNZ",
+        "source": "F:\\Github\\Zotero\\storage\\K5WDFQNZ\\.zotero-ft-cache",
+        "saved": "J2C394BI_K5WDFQNZ_local.txt",
+        "length": 10729
+      }
+    ],
+    "pmid": "36006676",
+    "pmcid": null,
+    "verified_title": "Immunosuppressive lung neutrophils.",
+    "pubYear": "2022",
+    "types": {
+      "pubType": [
+        "Comment",
+        "Editorial"
+      ]
+    },
+    "abstract": "",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://ashpublications.org/blood/article-pdf/140/8/802/1916658/bloodbld2022017345c.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1182/blood.2022017345"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "评论",
+    "reason": "Immunosuppressive lung neutrophils 是针对肺中性粒细胞原始研究的评论，不作为独立原始证据重复计数。",
+    "access": "全文文本"
+  },
+  {
+    "key": "N3X43ZQ7",
+    "title": "Single-cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection",
+    "doi": "10.1038/s41590-020-0736-z",
+    "local_texts": [
+      {
+        "attachment": "XE5DYJXP",
+        "source": "F:\\Github\\Zotero\\storage\\XE5DYJXP\\.zotero-ft-cache",
+        "saved": "N3X43ZQ7_XE5DYJXP_local.txt",
+        "length": 121307
+      }
+    ],
+    "pmid": "32719519",
+    "pmcid": "PMC7442692",
+    "verified_title": "Single-cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection.",
+    "pubYear": "2020",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "The full neutrophil heterogeneity and differentiation landscape remains incompletely characterized. Here, we profiled >25,000 differentiating and mature mouse neutrophils using single-cell RNA sequencing to provide a comprehensive transcriptional landscape of neutrophil maturation, function and fate decision in their steady state and during bacterial infection. Eight neutrophil populations were defined by distinct molecular signatures. The three mature peripheral blood neutrophil subsets arise from distinct maturing bone marrow neutrophil subsets. Driven by both known and uncharacterized transcription factors, neutrophils gradually acquire microbicidal capability as they traverse the transcriptional landscape, representing an evolved mechanism for fine-tuned regulation of an effective but balanced neutrophil response. Bacterial infection reprograms the genetic architecture of neutrophil populations, alters dynamic transitions between subpopulations and primes neutrophils for augmented functionality without affecting overall heterogeneity. In summary, these data establish a reference model and general framework for studying neutrophil-related disease mechanisms, biomarkers and therapeutic targets at single-cell resolution.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.zora.uzh.ch/id/eprint/188998/1/2020.04.22.053561.full.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41590-020-0736-z"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7442692"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7442692?pdf=render"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "G0-G5c 单细胞成熟框架、ISG阳性群体及蛋白验证。",
+    "access": "全文文本"
+  },
+  {
+    "key": "FNXQXQR6",
+    "title": "Suppressive neutrophils require PIM1 for metabolic fitness and survival during chronic viral infection",
+    "doi": "10.1016/j.celrep.2021.109160",
+    "local_texts": [
+      {
+        "attachment": "HBVVZWHU",
+        "source": "F:\\Github\\Zotero\\storage\\HBVVZWHU\\.zotero-ft-cache",
+        "saved": "FNXQXQR6_HBVVZWHU_local.txt",
+        "length": 81593
+      }
+    ],
+    "pmid": "34038722",
+    "pmcid": "PMC8182757",
+    "verified_title": "Suppressive neutrophils require PIM1 for metabolic fitness and survival during chronic viral infection.",
+    "pubYear": "2021",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "The immune response to a chronic viral infection is uniquely tailored to balance viral control and immunopathology. The role of myeloid cells in shaping the response to chronic viral infection, however, is poorly understood. We perform single-cell RNA sequencing of myeloid cells during acute and chronic lymphocytic choriomeningitis virus (LCMV) infection to address this question. Our analysis identifies a cluster of suppressive neutrophils that is enriched in chronic infection. Furthermore, suppressive neutrophils highly express the gene encoding Proviral integration site for Moloney murine leukemia virus-1 (PIM1), a kinase known to promote mitochondrial fitness and cell survival. Pharmacological inhibition of PIM1 selectively diminishes suppressive neutrophil-mediated immunosuppression without affecting the function of monocytic myeloid-derived suppressor cells (M-MDSCs). Decreased accumulation of suppressive neutrophils leads to increased CD8 T cell function and viral control. Mechanistically, PIM kinase activity is required for maintaining fused mitochondrial networks in suppressive neutrophils, but not in M-MDSCs, and loss of PIM kinase function causes increased suppressive neutrophil apoptosis.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.celrep.2021.109160"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC8182757"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC8182757?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8182757/fullTextXML",
+      "saved": "FNXQXQR6_fulltext.txt",
+      "length": 45914
+    },
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "慢性 LCMV 感染 Pim1高/S100A9中等抑制性群体及代谢生存机制。",
+    "access": "全文文本"
+  },
+  {
+    "key": "WT22K8V2",
+    "title": "Neutrophils in Cancer immunotherapy: friends or foes?",
+    "doi": "10.1186/s12943-024-02004-z",
+    "local_texts": [
+      {
+        "attachment": "5GWZP6ZM",
+        "source": "F:\\Github\\Zotero\\storage\\5GWZP6ZM\\.zotero-ft-cache",
+        "saved": "WT22K8V2_5GWZP6ZM_local.txt",
+        "length": 115530
+      }
+    ],
+    "pmid": "38760815",
+    "pmcid": "PMC11102125",
+    "verified_title": "Neutrophils in Cancer immunotherapy: friends or foes?",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils play a Janus-faced role in the complex landscape of cancer pathogenesis and immunotherapy. As immune defense cells, neutrophils release toxic substances, including reactive oxygen species and matrix metalloproteinase 9, within the tumor microenvironment. They also modulate the expression of tumor necrosis factor-related apoptosis-inducing ligand and Fas ligand, augmenting their capacity to induce tumor cell apoptosis. Their involvement in antitumor immune regulation synergistically activates a network of immune cells, bolstering anticancer effects. Paradoxically, neutrophils can succumb to the influence of tumors, triggering signaling cascades such as JAK/STAT, which deactivate the immune system network, thereby promoting immune evasion by malignant cells. Additionally, neutrophil granular constituents, such as neutrophil elastase and vascular endothelial growth factor, intricately fuel tumor cell proliferation, metastasis, and angiogenesis. Understanding the mechanisms that guide neutrophils to collaborate with other immune cells for comprehensive tumor eradication is crucial to enhancing the efficacy of cancer therapeutics. In this review, we illuminate the underlying mechanisms governing neutrophil-mediated support or inhibition of tumor progression, with a particular focus on elucidating the internal and external factors that influence neutrophil polarization. We provide an overview of recent advances in clinical research regarding the involvement of neutrophils in cancer therapy. Moreover, the future prospects and limitations of neutrophil research are discussed, aiming to provide fresh insights for the development of innovative cancer treatment strategies targeting neutrophils.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1186/s12943-024-02004-z"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11102125"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11102125?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11102125/fullTextXML",
+      "saved": "WT22K8V2_fulltext.txt",
+      "length": 84048
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "肿瘤内中性粒细胞功能极化、抑制/抗肿瘤状态及治疗相关性。",
+    "access": "全文文本"
+  },
+  {
+    "key": "WXVQY7GY",
+    "title": "Unique characteristics of lung-resident neutrophils are maintained by PGE2/PKA/Tgm2-mediated signaling",
+    "doi": "10.1182/blood.2021014283",
+    "local_texts": [
+      {
+        "attachment": "FNYVU86S",
+        "source": "F:\\Github\\Zotero\\storage\\FNYVU86S\\.zotero-ft-cache",
+        "saved": "WXVQY7GY_FNYVU86S_local.txt",
+        "length": 55644
+      }
+    ],
+    "pmid": "35679477",
+    "pmcid": "PMC9412003",
+    "verified_title": "Unique characteristics of lung-resident neutrophils are maintained by PGE2/PKA/Tgm2-mediated signaling.",
+    "pubYear": "2022",
+    "types": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Lung-resident neutrophils need to be tightly regulated to avoid degranulation- and cytokine-associated damage to fragile alveolar structures that can lead to fatal outcomes. Here we show that lung neutrophils (LNs) express distinct surface proteins and genes that distinguish LNs from bone marrow and blood neutrophils. Functionally, LNs show impaired migratory activity toward chemoattractants and produce high levels of interleukin-6 (IL-6) at steady state and low levels of tumor necrosis factor-α in response to lipopolysaccharide (LPS) challenge. Treating bone marrow neutrophils with bronchoalveolar lavage fluid or prostaglandin E2 induces LN-associated characteristics, including the expression of transglutaminase 2 (Tgm2) and reduced production of inflammatory cytokines upon LPS challenge. Neutrophils from Tgm2-/- mice release high levels of inflammatory cytokines in response to LPS. Lung damage is significantly exacerbated in Tgm2-/- mice in an LPS-induced acute respiratory distress syndrome model. Collectively, we demonstrate that prostaglandin E2 is a key factor for the generation of LNs with unique immune suppressive characteristics, acting through protein kinase A and Tgm2, and LNs play essential roles in protection of the lungs against pathogenic inflammation.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://ashpublications.org/blood/article-pdf/140/8/889/1916705/bloodbld2021014283r2.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1182/blood.2021014283"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC9412003"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1182/blood.2021014283"
+        }
+      ]
+    },
+    "fulltext_error": "HTTP Error 500: ",
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "肺相关中性粒细胞表型和 PGE2/PKA/Tgm2 抗炎适应。",
+    "access": "全文文本"
+  },
+  {
+    "key": "EEYIFFQS",
+    "title": "The diverse roles of neutrophils from protection to pathogenesis",
+    "doi": "10.1038/s41590-024-02006-5",
+    "local_texts": [
+      {
+        "attachment": "VZ8N7YJG",
+        "source": "F:\\Github\\Zotero\\storage\\VZ8N7YJG\\.zotero-ft-cache",
+        "saved": "EEYIFFQS_VZ8N7YJG_local.txt",
+        "length": 72908
+      }
+    ],
+    "pmid": "39567761",
+    "pmcid": null,
+    "verified_title": "The diverse roles of neutrophils from protection to pathogenesis.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophil granulocytes are the most abundant leukocytes in the blood and constitute a critical arm of innate immunity. They are generated in the bone marrow, and under homeostatic conditions enter the bloodstream to patrol tissues and scout for potential pathogens that they quickly destroy through phagocytosis, intracellular degradation, release of granules and formation of extracellular traps. Thus, neutrophils are important effector cells involved in antibacterial defense. However, neutrophils can also be pathogenic. Emerging data suggest they have critical functions related to tissue repair and fibrosis. Moreover, similarly to other innate immune cells, neutrophil cell states are affected by their microenvironment. Notably, this includes tumors that co-opt neutrophils. Neutrophils can undergo transcriptional and epigenetic reprogramming, thus causing or modulating inflammation and injury. It is also possible that distinct neutrophil subsets are generated with designated functions in the bone marrow. Understanding neutrophil plasticity and alternative cell states will help resolve their contradictive roles. This Review summarizes the most recent key findings surrounding protective versus pathogenic functions of neutrophils; elaborating on phenotype-specific subsets of neutrophils and their involvement in homeostasis and disease.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41590-024-02006-5"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "讨论保护/致病表型和微环境对中性粒细胞状态的重编程。",
+    "access": "全文文本"
+  },
+  {
+    "key": "X4XYIFCU",
+    "title": "Siglec-F(+) neutrophils in the spleen induce immunosuppression following acute infection",
+    "doi": "10.7150/thno.93812",
+    "local_texts": [],
+    "pmid": "38646647",
+    "pmcid": "PMC11024851",
+    "verified_title": "Siglec-F&lt;sup&gt;+&lt;/sup&gt; neutrophils in the spleen induce immunosuppression following acute infection.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "<b>Background:</b> The mechanisms underlying the increased mortality of secondary infections during the immunosuppressive phase of sepsis remain elusive. <b>Objectives:</b> We sought to investigate the role of Siglec-F<sup>+</sup> neutrophils on splenic T lymphocytes in the immunosuppressed phase of sepsis and on secondary infection in PICS mice, and to elucidate the underlying mechanisms. <b>Methods:</b> We established a mouse model of sepsis-induced immunosuppression followed by secondary infection with LPS or <i>E. coli.</i> The main manifestation of immunosuppression is the functional exhaustion of splenic T lymphocytes. Treg depletion reagent Anti-IL-2, IL-10 blocker Anti-IL-10R, macrophage depletion reagent Liposomes, neutrophil depletion reagent Anti-Ly6G, neutrophil migration inhibitor SB225002, Siglec-F depletion reagent Anti-Siglec-F are all used on PICS mice. The function of neutrophil subsets was investigated by adoptive transplantation and the experiments in vitro. <b>Results:</b> Compared to other organs, we observed a significant reduction in pro-inflammatory cytokines in the spleen, accompanied by a marked increase in IL-10 production, primarily by infiltrating neutrophils. These infiltrating neutrophils in the spleen during the immunosuppressive phase of sepsis undergo phenotypic change in the local microenvironment, exhibiting high expression of neutrophil biomarkers such as Siglec-F, Ly6G, and Siglec-E. Depletion of neutrophils or specifically targeting Siglec-F leads to enhance the function of T lymphocytes and a notable improvement in the survival of mice with secondary infections. <b>Conclusions:</b> We identified Siglec-F<sup>+</sup> neutrophils as the primary producers of IL-10, which significantly contributed to T lymphocyte suppression represents a novel finding with potential therapeutic implications.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.7150/thno.93812"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11024851"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11024851?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11024851/fullTextXML",
+      "saved": "X4XYIFCU_fulltext.txt",
+      "length": 54911
+    },
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "小鼠脾 Siglec-F阳性中性粒细胞及 IL-10 介导的 T 细胞抑制。",
+    "access": "全文文本"
+  },
+  {
+    "key": "YTKFZ2HN",
+    "title": "Beyond Killing: The Overlooked Contribution of Neutrophils to Tissue Repair",
+    "doi": "10.3390/ijms26178669",
+    "local_texts": [
+      {
+        "attachment": "4XJ25FCR",
+        "source": "F:\\Github\\Zotero\\storage\\4XJ25FCR\\.zotero-ft-cache",
+        "saved": "YTKFZ2HN_4XJ25FCR_local.txt",
+        "length": 123719
+      }
+    ],
+    "pmid": "40943586",
+    "pmcid": "PMC12429570",
+    "verified_title": "Beyond Killing: The Overlooked Contribution of Neutrophils to Tissue Repair.",
+    "pubYear": "2025",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils are the most abundant immune cells in humans and the first responders to be recruited at the site of injury. They exhibit high microbicidal activity and a combination of cytotoxic mechanisms that may lead to bystander tissue damage. However, this classical and simplistic view of the neutrophil biology has recently dramatically changed. Emerging evidence indicates an active role for neutrophils in resolution of inflammation and tissue repair. This review specifically explores the mechanisms through which neutrophils perform their anti-inflammatory and tissue-repairing roles, which are also modulated by circadian rhythms-an aspect that influences immune activity and may have implications for treatment timing. A particular focus is placed on the role of platelet-derived products in modulating local neutrophil immune responses. The remarkable phenotypic plasticity of neutrophils and their crucial role in resolving inflammation and restoring homeostasis underscore their promise as a therapeutic approach. However, their activity must be finely regulated to prevent potential tissue damage.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/ijms26178669"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12429570"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12429570?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12429570/fullTextXML",
+      "saved": "YTKFZ2HN_fulltext.txt",
+      "length": 72092
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "讨论促消退和组织修复相关中性粒细胞可塑性，作为功能解释资料。",
+    "access": "全文文本"
+  },
+  {
+    "key": "8GWB3M4Z",
+    "title": "From complexity to consensus: A roadmap for neutrophil classification",
+    "doi": "10.1016/j.immuni.2025.07.011",
+    "local_texts": [
+      {
+        "attachment": "5Q2YD2I3",
+        "source": "F:\\Github\\Zotero\\storage\\5Q2YD2I3\\.zotero-ft-cache",
+        "saved": "8GWB3M4Z_5Q2YD2I3_local.txt",
+        "length": 89307
+      }
+    ],
+    "pmid": "40763729",
+    "pmcid": null,
+    "verified_title": "From complexity to consensus: A roadmap for neutrophil classification.",
+    "pubYear": "2025",
+    "types": {
+      "pubType": [
+        "Review",
+        "Consensus Statement",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils, previously considered a homogeneous immune cell population, exhibit substantial heterogeneity. Their diverse phenotypic and functional states are shaped by tissue microenvironments and disease-specific signals. However, the lack of robust fate-mapping methods and standardized classification criteria has led to overlapping and ambiguous descriptions of neutrophil heterogeneity. The growing number of neutrophil subpopulations reported in recent years highlights the need for a standardized framework to report how they might relate to each other. Here, we propose a framework that integrates maturation, tissue localization, and functional adaptations. This standardized system aims to harmonize research efforts, foster clearer cross-disciplinary communication, and accelerate both fundamental discoveries in neutrophil biology and the development of targeted therapies.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.immuni.2025.07.011"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "2025 共识以成熟度、组织位置和功能适应组织分类，并说明亚群命名局限。",
+    "access": "全文文本"
+  },
+  {
+    "key": "J295YGMR",
+    "title": "A circadian checkpoint relocates neutrophils to minimize injury",
+    "doi": "10.1084/jem.20250240",
+    "local_texts": [
+      {
+        "attachment": "IWHAJGB8",
+        "source": "F:\\Github\\Zotero\\storage\\IWHAJGB8\\.zotero-ft-cache",
+        "saved": "J295YGMR_IWHAJGB8_local.txt",
+        "length": 149471
+      }
+    ],
+    "pmid": "41385080",
+    "pmcid": "PMC7618653",
+    "verified_title": "A circadian checkpoint relocates neutrophils to minimize injury.",
+    "pubYear": "2026",
+    "types": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Inflammation-driven injury, a significant source of morbidity and mortality worldwide, is largely mediated by the cytotoxic activities of neutrophils, which extend the initial lesion and jeopardize organ function. Intriguingly, inflammatory injury naturally declines at specific times of day, suggesting that circadian mechanisms exist that mitigate the destructive activity of neutrophils and protect the host. Here, we show that the periods of diurnal protection coincide with peaks in plasma CXCL12, a chemokine that inhibits the neutrophil-intrinsic circadian clock by signaling through CXCR4. Genetic deletion of this clock, or a hyperactive form of CXCR4, prevented the diurnal spikes of injury, and treatment with a synthetic CXCR4 agonist conferred protection from myocardial and vascular injury. In tissues, this protection was mediated by repositioning neutrophils in the wound core, which spared neighboring host cells from apoptotic death. Thus, a circadian neutrophil checkpoint protects from exuberant inflammation and can be activated to protect the host.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1084/jem.20250240"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7618653"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC7618653?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618653/fullTextXML",
+      "saved": "J295YGMR_fulltext.txt",
+      "length": 88409
+    },
+    "decision": "include",
+    "category": "功能状态原始研究",
+    "reason": "CXCL12/CXCR4 昼夜节律与损伤核心重定位；属于动态状态。",
+    "access": "全文文本"
+  },
+  {
+    "key": "76ZY8UEK",
+    "title": "Neutrophils in Tissue Injury and Repair: Molecular Mechanisms and Therapeutic Targets",
+    "doi": "10.1002/mco2.70184",
+    "local_texts": [
+      {
+        "attachment": "QCDB7GCH",
+        "source": "F:\\Github\\Zotero\\storage\\QCDB7GCH\\.zotero-ft-cache",
+        "saved": "76ZY8UEK_QCDB7GCH_local.txt",
+        "length": 106367
+      }
+    ],
+    "pmid": "40260014",
+    "pmcid": "PMC12010766",
+    "verified_title": "Neutrophils in Tissue Injury and Repair: Molecular Mechanisms and Therapeutic Targets.",
+    "pubYear": "2025",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Tissue repair represents a highly intricate and ordered dynamic process, critically reliant on the orchestration of immune cells. Among these, neutrophils, the most abundant leukocytes in the body, emerge as the initial immune responders at injury sites. Traditionally recognized for their antimicrobial functions in innate immunity, neutrophils now garner attention for their indispensable roles in tissue repair. This review delves into their novel functions during the early stages of tissue injury. We elucidate the mechanisms underlying neutrophil recruitment and activation following tissue damage and explore their contributions to vascular network formation. Furthermore, we investigate the pivotal role of neutrophils during the initial phase of repair across different tissue types. Of particular interest is the investigation into how the fate of neutrophils influences overall tissue healing outcomes. By shedding light on these emerging aspects of neutrophil function in tissue repair, this review aims to pave the way for novel strategies and approaches in future organ defect repair, regeneration studies, and advancements in tissue engineering. The insights provided here have the potential to significantly impact the field of tissue repair and regeneration.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1002/mco2.70184"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12010766"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12010766?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12010766/fullTextXML",
+      "saved": "76ZY8UEK_fulltext.txt",
+      "length": 70937
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "组织损伤及修复中的不同表型和功能适应，作为修复部分背景。",
+    "access": "全文文本"
+  },
+  {
+    "key": "7PVF7C6U",
+    "title": "Neutrophil Heterogeneity in Wound Healing",
+    "doi": "10.3390/biomedicines13030694",
+    "local_texts": [
+      {
+        "attachment": "27H42WSP",
+        "source": "F:\\Github\\Zotero\\storage\\27H42WSP\\.zotero-ft-cache",
+        "saved": "7PVF7C6U_27H42WSP_local.txt",
+        "length": 77644
+      }
+    ],
+    "pmid": "40149670",
+    "pmcid": "PMC11940162",
+    "verified_title": "Neutrophil Heterogeneity in Wound Healing.",
+    "pubYear": "2025",
+    "types": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Neutrophils are the most abundant type of immune cells and also the most underestimated cell defenders in the human body. In fact, their lifespan has also been extensively revised in recent years, going from a half-life of 8-10 h to a longer lifespan of up to 5.4 days in humans; it has been discovered that their mechanisms of defense are multiple and finely modulated, and it has been suggested that the heterogeneity of neutrophils occurs as well as in other immune cells. Neutrophils also play a critical role in the wound healing process, and their involvement is not limited to the initial stages of defense against pathogens, but extends to the inflammatory phase of tissue reconstruction. Neutrophil heterogeneity has recently been reported at the presence of distinct subtypes expressing different functional states, which contribute uniquely to the different phases of innate immunity and wound healing. This heterogeneity can be induced by the local microenvironment, by the presence of specific cytokines and by the type of injury. The different functional states of neutrophils enable a finely tuned response to injury and stress, which is essential for effective healing. Understanding the functional heterogeneity of neutrophils in wound healing can unveil potential pathological profiles and therapeutic targets. Moreover, the understanding of neutrophil heterogeneity dynamics could help in designing strategies to manage excessive inflammation or impaired healing processes. This review highlights the complexity of neutrophil heterogeneity and its critical roles throughout the phases of wound healing.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3390/biomedicines13030694"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11940162"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11940162?pdf=render"
+        }
+      ]
+    },
+    "epmc_fulltext": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11940162/fullTextXML",
+      "saved": "7PVF7C6U_fulltext.txt",
+      "length": 45620
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "以伤口愈合中中性粒细胞异质性为专门主题。",
+    "access": "全文文本"
+  },
+  {
+    "key": "C7LZ3BY7",
+    "title": "Shaping neutrophil morphology and function: the importance of a segmented nucleus",
+    "doi": "10.1038/s41577-025-01237-3",
+    "local_texts": [
+      {
+        "attachment": "PLGLAGZH",
+        "source": "F:\\Github\\Zotero\\storage\\PLGLAGZH\\.zotero-ft-cache",
+        "saved": "C7LZ3BY7_PLGLAGZH_local.txt",
+        "length": 95327
+      }
+    ],
+    "pmid": "41233535",
+    "pmcid": null,
+    "verified_title": "Shaping neutrophil morphology and function: the importance of a segmented nucleus.",
+    "pubYear": "2026",
+    "types": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "Since the discovery of the segmented shape of the neutrophil nucleus, scientists have pondered its physiological relevance. Yet, to this day, neither the functional relevance nor the molecular mechanisms underlying the segmentation of the neutrophil nucleus are fully understood. Some experimental evidence supports a role of nuclear segmentation in efficient neutrophil migration but its impact on key neutrophil functions, such as phagocytosis, degranulation or production of reactive oxygen species, remains unclear. Nonetheless, the role of nuclear shape in remodelling chromatin and regulating gene expression has high potential for biological and translational relevance. This Review aims to compile and connect the current studies on the neutrophil nucleus, while also discussing studies in other cell types that could inform us about the relevance or mechanisms of nuclear segmentation.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41577-025-01237-3"
+        }
+      ]
+    },
+    "decision": "exclude",
+    "category": "形态学综述",
+    "reason": "专门讨论核分叶机制及功能，未提供所需的亚群分群标志物组合。",
+    "access": "全文文本"
+  },
+  {
+    "key": "RXL3UV4I",
+    "title": "The splenic norepinephrine-β2-adrenergic receptor axis aggravates sepsis-associated acute kidney injury via neutrophil-mediated immunosuppression",
+    "doi": "10.1016/j.kint.2026.01.024",
+    "local_texts": [],
+    "pmid": "41724376",
+    "pmcid": null,
+    "verified_title": "The splenic norepinephrine-β2-adrenergic receptor axis aggravates sepsis-associated acute kidney injury via neutrophil-mediated immunosuppression.",
+    "pubYear": "2026",
+    "types": {
+      "pubType": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "abstract": "<h4>Introduction</h4>Sepsis-associated acute kidney injury (SA-AKI) is frequently complicated by immune paralysis and kidney infection. Despite the spleen's critical immunological role, the neural mechanisms regulating the splenic immune responses during SA-AKI remain unclear.<h4>Methods</h4>To examine this, we used splenic denervation, continuous intrasplenic infusion, single-cell sequencing and neutrophil-specific β<sub>2-</sub>adrenergic receptor Adrb2 knockout mice to define the role of the splenic norepinephrine-β2-adrenergic receptor (NE/β2-AR) axis in SA-AKI.<h4>Results</h4>Our findings indicate that pre-emptive splenic denervation in mice mitigates sepsis-induced kidney injury, whereas local intrasplenic norepinephrine infusion exacerbates kidney damage in a cecal ligation/puncture (CLP) mouse model. Targeted blockade of splenic β2-adrenergic receptor (β2-AR) signaling enhances survival and attenuates kidney damage in CLP mice. Local splenic depletion of neutrophil and neutrophil-specific conditional knockout of Adrb2 demonstrate that NE/β2-AR signaling influences splenic neutrophils, thereby driving the progression of acute sepsis. Mechanistic investigations reveal that splenic NE/β2-AR signaling enhances neutrophil prostaglandin E<sub>2</sub> synthesis via the cAMP-response element binding protein pathway, thereby suppressing T helper 1 cell activation, increasing local bacterial infections, and aggravating SA-AKI.<h4>Conclusions</h4>These findings clarify the role of splenic NE/β2-AR signaling in modulating neutrophil-mediated immunosuppression, thereby driving sepsis progression and aggravating kidney damage.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.kint.2026.01.024"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "功能状态原始研究",
+    "reason": "脾 NE/β2-AR/CREB/PGE2 与 Th1 抑制；仅摘要可得，不据此虚构独特表面亚群。",
+    "access": "仅摘要"
+  },
+  {
+    "key": "NT86RKHG",
+    "title": "Is there a role for N1-N2 neutrophil phenotypes in bone regeneration? A systematic review",
+    "doi": "10.1016/j.bone.2024.117021",
+    "local_texts": [],
+    "pmid": "38253189",
+    "pmcid": null,
+    "verified_title": "Is there a role for N1-N2 neutrophil phenotypes in bone regeneration? A systematic review.",
+    "pubYear": "2024",
+    "types": {
+      "pubType": [
+        "Systematic Review",
+        "Journal Article"
+      ]
+    },
+    "abstract": "<h4>Purpose</h4>This review aims to provide an overview of the multiple functions of neutrophils, with the recognition of the inflammatory (N1) and regenerative (N2) phenotypes, in relation to fracture healing.<h4>Methods</h4>A literature search was performed using the PubMed database. The quality of the articles was evaluated using critical appraisal checklists.<h4>Results</h4>Thirty one studies were included in this review. These studies consistently support that neutrophils exert both beneficial and detrimental effects on bone regeneration, influenced by Tumor Necrosis Factor-α (TNF-α), Interleukin 8 (IL-8), mast cells, and macrophages. The N2 phenotype has recently emerged as one promoter of bone healing. The N1 phenotype has progressively been connected with inflammatory neutrophils during fracture healing.<h4>Conclusions</h4>This review has pinpointed various aspects and mechanisms of neutrophil influence on bone healing. The recognition of N1 and N2 neutrophil phenotypes potentially shed new light on the dynamic shifts taking place within the Fracture Hematoma (FH).",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.bone.2024.117021"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "综述/框架",
+    "reason": "骨再生 N1/N2 系统综述；仅摘要可得，作为有限背景。",
+    "access": "仅摘要"
+  },
+  {
+    "key": "3EIDRXHE",
+    "title": "The increasing N2/N1 neutrophil ratio over time in human fracture hematoma indicates a transition from inflammation to regeneration",
+    "doi": "10.1016/j.biomaterials.2026.124028",
+    "local_texts": [],
+    "pmid": "41628533",
+    "pmcid": null,
+    "verified_title": "The increasing N2/N1 neutrophil ratio over time in human fracture hematoma indicates a transition from inflammation to regeneration.",
+    "pubYear": "2026",
+    "types": {
+      "pubType": [
+        "Journal Article"
+      ]
+    },
+    "abstract": "<h4>Objectives</h4>Fracture hematoma (FH) initiates fracture healing and is key in the inflammatory phase. Neutrophils, the first infiltrating cells, play a dual role in this process. The discovery of pro-inflammatory N1 and regenerative N2 neutrophil phenotypes provides new insights into their functions. This study aims to investigate the presence, dynamics, and osteogenic effects of N1 and N2 neutrophils in human FH.<h4>Methods</h4>Human neutrophils were polarized into N1 and N2 phenotypes in vitro. CD15 and CD16 served as general markers, while CD54, CD95, and CD182 expression and TNF-α, IL-8, MCP-1, and SDF-1α secretion characterized N1/N2 polarization. After validation, 15 FH samples (4-14 days post-trauma) were analyzed by flow cytometry and immunofluorescence to determine the N2/N1 ratio and its temporal trend. Functional assays assessed their influence on human BMSC osteogenesis in co-culture.<h4>Results</h4>In vitro, N1 neutrophils expressed high CD54 and CD95 and secreted elevated TNF-α, IL-8, MCP-1, and SDF-1α, whereas N2 cells showed increased CD182 and SDF-1α. Both phenotypes were detected in human FH, with a rising N2/N1 ratio over time, indicating a shift from inflammation to regeneration. Functionally, N1 neutrophils counteracted N0-induced inhibition of early osteogenesis but reduced cell metabolism, while N2 neutrophils alleviated N0-mediated suppression of late mineralization.<h4>Conclusions</h4>Our findings provide the first evidence of the coexistence and temporal evolution of N1 and N2 neutrophils within human fracture hematoma, consistent with their polarization characteristics observed in vitro. Moreover, these phenotypes exert distinct effects on osteogenesis, in alignment with the progressive increase of the N2/N1 ratio in vivo, supporting the gradual transition from inflammation to regeneration during the human fracture-healing cascade. Collectively, this study advances the understanding of neutrophil heterogeneity in bone regeneration and bridges fundamental immunobiological mechanisms with potential clinical translation.",
+    "urls": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124028"
+        }
+      ]
+    },
+    "decision": "include",
+    "category": "亚群原始研究",
+    "reason": "人骨折血肿 CD54/CD95 与 CD182 相关表型及成骨作用；当前仅核实摘要，保留为待全文复核候选。",
+    "access": "仅摘要"
+  }
+]

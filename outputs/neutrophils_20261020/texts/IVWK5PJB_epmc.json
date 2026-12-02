@@ -1,0 +1,528 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1172/JCI122258\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "31295147",
+        "source": "MED",
+        "pmid": "31295147",
+        "pmcid": "PMC6763256",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6763256"
+          ]
+        },
+        "doi": "10.1172/jci122258",
+        "title": "Neutrophils contribute to spontaneous resolution of liver inflammation and fibrosis via microRNA-223.",
+        "authorString": "Calvente CJ, Tameda M, Johnson CD, Del Pilar H, Lin YC, Adronikou N, De Mollerat Du Jeu X, Llorente C, Boyer J, Feldstein AE.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Calvente CJ",
+              "lastName": "Calvente",
+              "firstName": "Carolina Jimenez",
+              "initials": "CJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tameda M",
+              "lastName": "Tameda",
+              "firstName": "Masahiko",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4616-9939"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Johnson CD",
+              "lastName": "Johnson",
+              "firstName": "Casey D",
+              "initials": "CD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Del Pilar H",
+              "lastName": "Del Pilar",
+              "firstName": "Hana",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lin YC",
+              "lastName": "Lin",
+              "firstName": "Yun Chin",
+              "initials": "YC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Adronikou N",
+              "lastName": "Adronikou",
+              "firstName": "Nektaria",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Thermo Fisher Scientific, Carlsbad, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "De Mollerat Du Jeu X",
+              "lastName": "De Mollerat Du Jeu",
+              "firstName": "Xavier",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Thermo Fisher Scientific, Carlsbad, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Llorente C",
+              "lastName": "Llorente",
+              "firstName": "Cristina",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8135-9186"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Boyer J",
+              "lastName": "Boyer",
+              "firstName": "Josh",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Feldstein AE",
+              "lastName": "Feldstein",
+              "firstName": "Ariel E",
+              "initials": "AE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8135-9186"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4616-9939"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "10",
+          "volume": "129",
+          "journalIssueId": 2948474,
+          "dateOfPublication": "2019 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "J Clin Invest",
+            "title": "The Journal of clinical investigation",
+            "essn": "1558-8238",
+            "issn": "0021-9738",
+            "nlmid": "7802877",
+            "isoabbreviation": "J Clin Invest"
+          },
+          "printPublicationDate": "2019-07-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "4091-4109",
+        "abstractText": "Persistent, unresolved inflammation in the liver represents a key trigger for hepatic injury and fibrosis in various liver diseases and is controlled by classically activated pro-inflammatory macrophages, while restorative macrophages of the liver are capable of reversing inflammation once the injury trigger ceases. Here we have identified a novel role for neutrophils as key contributors to resolving the inflammatory response in the liver. Using two models of liver inflammatory resolution, we found that mice undergoing neutrophil depletion during the resolution phase exhibited unresolved hepatic inflammation, activation of the fibrogenic machinery and early fibrosis. These findings were associated with an impairment of the phenotypic switch of pro-inflammatory macrophages into a restorative stage after removal of the cause of injury and an increased NLRP3 / miR-223 ratio. Mice with a deletion of the granulocyte specific miR-223 gene showed a similarly impaired resolution profile that could be reversed by restoring miR-223 levels using a miR-223 3p mimic or infusing neutrophils from wildtype animals. Collectively, our findings reveal a novel role for neutrophils in the liver as resolving effector cells that induce pro-inflammatory macrophages into a restorative phenotype, potentially via miR-223.",
+        "affiliation": "Department of Pediatrics, School of Medicine, UCSD, San Diego, California, USA.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "P30 AI036214",
+              "orderIn": 0
+            },
+            {
+              "agency": "NINDS NIH HHS",
+              "acronym": "NS",
+              "grantId": "P30 NS047101",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAAA NIH HHS",
+              "acronym": "AA",
+              "grantId": "R01 AA024206",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH",
+              "grantId": "R01 DK113592",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH",
+              "grantId": "U01 AA024206",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAAA NIH HHS",
+              "acronym": "AA",
+              "grantId": "U01 AA024206",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "R01 DK113592",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Liver",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Macrophages",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Liver Cirrhosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "MicroRNAs",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "NLR Family, Pyrin Domain-Containing 3 Protein",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Neutrophils",
+            "Hepatology"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "MicroRNAs",
+              "registryNumber": "0"
+            },
+            {
+              "name": "NLR Family, Pyrin Domain-Containing 3 Protein",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Nlrp3 protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://www.jci.org/articles/view/122258/files/pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/JCI122258"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6763256"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6763256?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/jci122258"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "31483871",
+              "reference": "Hepatology. 2020 Feb;71(2):749-751. doi: 10.1002/hep.30925",
+              "type": "Comment in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 226,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-06-15",
+        "dateOfCreation": "2019-07-12",
+        "dateOfRevision": "2024-04-20",
+        "electronicPublicationDate": "2019-07-11",
+        "firstPublicationDate": "2019-07-11",
+        "firstIndexDate": "2019-07-12",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2020-01-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

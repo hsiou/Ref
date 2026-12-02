@@ -43,13 +43,12 @@ CODE_VAR_PREFIX = "ZOTERO_HTTP_CODE_"
 DOC_DATA_VAR = "ZOTERO_HTTP_DOCUMENT_DATA"
 DEFAULT_STYLE_ID = (
     "http://www.zotero.org/styles/"
-    "gb-t-7714-2015-numeric-bilingual-no-uppercase-no-url-doi"
+    "experimental-eye-research"
 )
 SCHEMA_URL = "https://github.com/citation-style-language/schema/raw/master/csl-citation.json"
 CONNECTOR_BASE_URL = "http://127.0.0.1:23119/connector"
 PROCESSOR_NAME = "Zotero Word MCP Bridge"
 LOG_PATH = default_log_path()
-SQLITE_PATH = discover_zotero_sqlite()
 
 
 class BridgeError(RuntimeError):
@@ -154,8 +153,8 @@ class WordHandle:
 
 
 class ZoteroLocalLibrary:
-    def __init__(self, sqlite_path: Path = SQLITE_PATH) -> None:
-        self.sqlite_path = sqlite_path
+    def __init__(self, sqlite_path: Optional[Path] = None) -> None:
+        self.sqlite_path = sqlite_path or discover_zotero_sqlite()
         self._cache: Dict[Tuple[int, str], Dict[str, Any]] = {}
 
     def _connect(self) -> sqlite3.Connection:

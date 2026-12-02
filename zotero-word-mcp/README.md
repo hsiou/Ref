@@ -20,6 +20,7 @@
 - 设置文档的 CSL 样式
 - 使用 Zotero 官方 `libzoteroWinWordIntegration.dll` 探测文档是否可被识别
 - 分析并批量转换 `[1]`、`[1, 2]`、`[1-3]` 这类静态数字引用
+- 在副本中一键预检 CSL、修复本地 libraryID、官方刷新、探测并重开验证
 
 ## 为什么单独做这个 MCP
 
@@ -42,7 +43,7 @@
 
 - Windows
 - Microsoft Word 桌面版
-- Zotero 7
+- Zotero 9.0.6（当前已验证；Zotero 7/8 应在使用前单独验证）
 - Python 3.10+
 
 当前未完整验证：
@@ -78,6 +79,19 @@ pip install "mcp[cli]" pywin32 requests
   指向 `libzoteroWinWordIntegration.dll`
 
 如果不显式设置，程序会优先从 Zotero `prefs.js` 自动发现数据目录。
+
+## 推荐的一键修复与刷新
+
+`doctor` 是现有 Word 文档的首选入口。它不会修改源文档，也不依赖截图或鼠标坐标：
+
+```powershell
+python -m zotero_word_mcp.native_bridge doctor `
+  --doc '<SOURCE.docx>' `
+  --output-doc '<OUTPUT.docx>' `
+  --style-id 'http://www.zotero.org/styles/experimental-eye-research'
+```
+
+该命令会在调用 Zotero 官方 Refresh 前确认 CSL 已安装、所有 item key 均存在于本地库，并纠正把 Zotero web user ID 误当成本地 `libraryID` 的字段。成功后还会通过官方 Word DLL 检查字段、关闭并重新打开输出文档。
 
 ## MCP 工具
 

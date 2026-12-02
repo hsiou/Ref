@@ -1,0 +1,919 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1084/jem.20250240\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41385080",
+        "source": "MED",
+        "pmid": "41385080",
+        "pmcid": "PMC7618653",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7618653"
+          ]
+        },
+        "doi": "10.1084/jem.20250240",
+        "title": "A circadian checkpoint relocates neutrophils to minimize injury.",
+        "authorString": "Aroca-Crevillén A, Martín-Salamanca S, Torres LS, Crainiciuc G, Sicilia J, Peñaloza-Martínez E, Rosillo N, Molina-Moreno M, Adrover JM, Rubio-Ponce A, Vicanolo T, Liu X, Wichapong K, Núñez V, Balabanian K, Bachelerie F, Sancho D, Casanova-Acebes M, Ortiz-Pérez JT, Moro MÁ, Bueno H, Nicolaes GAF, Hidalgo A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Aroca-Crevillén A",
+              "lastName": "Aroca-Crevillén",
+              "firstName": "Alejandra",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2481-0863"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Martín-Salamanca S",
+              "lastName": "Martín-Salamanca",
+              "firstName": "Sandra",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0002-3624-4149"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Torres LS",
+              "lastName": "Torres",
+              "firstName": "Lidiane S",
+              "initials": "LS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4598-1899"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology and Ruth L. and David S. Gottesman Institute for Stem Cell Biology and Regenerative Medicine, Albert Einstein College of Medicine, New York, NY, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Crainiciuc G",
+              "lastName": "Crainiciuc",
+              "firstName": "Georgiana",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0912-7425"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sicilia J",
+              "lastName": "Sicilia",
+              "firstName": "Jon",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5073-9132"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peñaloza-Martínez E",
+              "lastName": "Peñaloza-Martínez",
+              "firstName": "Eduardo",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0007-1065-9887"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiology Department. Hospital Universitario 12 de Octubre, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Instituto de Investigación Sanitaria Hospital 12 de Octubre (imas12) , Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red Enfermedades Cardiovasculares , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rosillo N",
+              "lastName": "Rosillo",
+              "firstName": "Nicolás",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4046-8092"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiology Department. Hospital Universitario 12 de Octubre, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Instituto de Investigación Sanitaria Hospital 12 de Octubre (imas12) , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Molina-Moreno M",
+              "lastName": "Molina-Moreno",
+              "firstName": "Miguel",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3493-7470"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vascular Biology and Therapeutics Program and Department of Immunobiology, Yale University School of Medicine, New Haven, CT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Adrover JM",
+              "lastName": "Adrover",
+              "firstName": "Jose M",
+              "initials": "JM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1395-5477"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Macroenvironment Lab, The Francis Crick Institute , London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rubio-Ponce A",
+              "lastName": "Rubio-Ponce",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4275-8835"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Vascular Biology and Therapeutics Program and Department of Immunobiology, Yale University School of Medicine, New Haven, CT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vicanolo T",
+              "lastName": "Vicanolo",
+              "firstName": "Tommaso",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1356-1352"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu X",
+              "lastName": "Liu",
+              "firstName": "Xiaosong",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0006-0620-9341"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, Cardiovascular Research Institute Maastricht, Maastricht University, Maastricht, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wichapong K",
+              "lastName": "Wichapong",
+              "firstName": "Kanin",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9678-7084"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, Cardiovascular Research Institute Maastricht, Maastricht University, Maastricht, Netherlands."
+                  },
+                  {
+                    "affiliation": "Hillmark BV , Maastricht, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Núñez V",
+              "lastName": "Núñez",
+              "firstName": "Vanessa",
+              "initials": "V",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7473-1514"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Balabanian K",
+              "lastName": "Balabanian",
+              "firstName": "Karl",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0534-3198"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Université Paris Cité, Institut de Recherche Saint-Louis, INSERM U1342 , Paris, France."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bachelerie F",
+              "lastName": "Bachelerie",
+              "firstName": "Françoise",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0399-3277"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Université Paris-Saclay, Inserm, Inflammation, Microbiome and Immunosurveillance , Orsay, France."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sancho D",
+              "lastName": "Sancho",
+              "firstName": "David",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2890-3984"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Casanova-Acebes M",
+              "lastName": "Casanova-Acebes",
+              "firstName": "María",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5790-1163"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Immunity Laboratory, Spanish National Cancer Centre , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ortiz-Pérez JT",
+              "lastName": "Ortiz-Pérez",
+              "firstName": "José T",
+              "initials": "JT",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8043-6055"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institut Clínic Cardiovascular, Hospital Clínic Barcelona and Institut d'investigacions Biomèdiques August Pi i Sunyer, University of Barcelona , Barcelona, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Moro MÁ",
+              "lastName": "Moro",
+              "firstName": "María Ángeles",
+              "initials": "MÁ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1010-8237"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bueno H",
+              "lastName": "Bueno",
+              "firstName": "Héctor",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0277-7596"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiology Department. Hospital Universitario 12 de Octubre, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Instituto de Investigación Sanitaria Hospital 12 de Octubre (imas12) , Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red Enfermedades Cardiovasculares , Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nicolaes GAF",
+              "lastName": "Nicolaes",
+              "firstName": "Gerry A F",
+              "initials": "GAF",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2482-0412"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, Cardiovascular Research Institute Maastricht, Maastricht University, Maastricht, Netherlands."
+                  },
+                  {
+                    "affiliation": "Hillmark BV , Maastricht, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hidalgo A",
+              "lastName": "Hidalgo",
+              "firstName": "Andrés",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5513-555X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Vascular Biology and Therapeutics Program and Department of Immunobiology, Yale University School of Medicine, New Haven, CT, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5513-555X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8043-6055"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0399-3277"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0534-3198"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0912-7425"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1395-5477"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2481-0863"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2482-0412"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3493-7470"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4046-8092"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4275-8835"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4598-1899"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5073-9132"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5790-1163"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7473-1514"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9678-7084"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0277-7596"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1010-8237"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1356-1352"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2890-3984"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0002-3624-4149"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0006-0620-9341"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0007-1065-9887"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "223",
+          "journalIssueId": 4052102,
+          "dateOfPublication": "2026 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "J Exp Med",
+            "title": "The Journal of experimental medicine",
+            "essn": "1540-9538",
+            "issn": "0022-1007",
+            "isoabbreviation": "J Exp Med",
+            "nlmid": "2985109R"
+          },
+          "printPublicationDate": "2026-02-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "e20250240",
+        "abstractText": "Inflammation-driven injury, a significant source of morbidity and mortality worldwide, is largely mediated by the cytotoxic activities of neutrophils, which extend the initial lesion and jeopardize organ function. Intriguingly, inflammatory injury naturally declines at specific times of day, suggesting that circadian mechanisms exist that mitigate the destructive activity of neutrophils and protect the host. Here, we show that the periods of diurnal protection coincide with peaks in plasma CXCL12, a chemokine that inhibits the neutrophil-intrinsic circadian clock by signaling through CXCR4. Genetic deletion of this clock, or a hyperactive form of CXCR4, prevented the diurnal spikes of injury, and treatment with a synthetic CXCR4 agonist conferred protection from myocardial and vascular injury. In tissues, this protection was mediated by repositioning neutrophils in the wound core, which spared neighboring host cells from apoptotic death. Thus, a circadian neutrophil checkpoint protects from exuberant inflammation and can be activated to protect the host.",
+        "affiliation": "Spanish National Centre for Cardiovascular Research Carlos III , Madrid, Spain.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "European Union",
+              "grantId": "EU4H-2022-JA-03",
+              "orderIn": 0
+            },
+            {
+              "agency": "AstraZeneca",
+              "orderIn": 0
+            },
+            {
+              "agency": "Centro Nacional de Investigaciones Cardiovasculares",
+              "orderIn": 0
+            },
+            {
+              "agency": "China Scholarship Council",
+              "grantId": "201606350089",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "CC2273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH HHS",
+              "acronym": "NH",
+              "grantId": "HL069438",
+              "orderIn": 0
+            },
+            {
+              "agency": "La Caixa Foundation",
+              "grantId": "HR17_00527",
+              "orderIn": 0
+            },
+            {
+              "agency": "Leducq Trans-Atlantic Network of Excellence on Circadian Effects in Stroke",
+              "grantId": "TNE-21CVD04",
+              "orderIn": 0
+            },
+            {
+              "agency": "Spanish State Research Agency",
+              "grantId": "CEX2020-001041-S",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "HL069438",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL116340",
+              "orderIn": 0
+            },
+            {
+              "agency": "Agence Nationale de la Recherche",
+              "grantId": "ANR-17-CE14-0019",
+              "orderIn": 0
+            },
+            {
+              "agency": "Fondation pour la Recherche Médicale",
+              "grantId": "EQU202203014627",
+              "orderIn": 0
+            },
+            {
+              "agency": "Instituto de Salud Carlos III",
+              "grantId": "PI21/01572",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL069438",
+              "orderIn": 0
+            },
+            {
+              "agency": "Sociedad Española de Cardiología",
+              "orderIn": 0
+            },
+            {
+              "agency": "La Caixa Foundation",
+              "grantId": "LCF/BQ/DR21/11880022",
+              "orderIn": 0
+            },
+            {
+              "agency": "Boehringer Ingelheim",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "CC2273",
+              "orderIn": 0
+            },
+            {
+              "agency": "La Caixa Foundation",
+              "grantId": "LCF/BQ/DR19/11740022",
+              "orderIn": 0
+            },
+            {
+              "agency": "Janssen",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH HHS",
+              "acronym": "NH",
+              "grantId": "HL116340",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "HL116340",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministerio de Ciencia, Innovación y Universidades",
+              "grantId": "PRE2019-089130",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pro-CNIC Foundation",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research UK",
+              "acronym": "CRUK_",
+              "grantId": "CC2273",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministerio de Ciencia, Innovación y Universidades",
+              "grantId": "PID2022-140616OB-I00",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Regional Development Fund",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Inbred C57BL"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Receptors, CXCR4",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Apoptosis"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Circadian Rhythm"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chemokine CXCL12",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BL",
+                    "qualifierName": "blood"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Circadian Clocks"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Receptors, CXCR4",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CXCR4 protein, mouse",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Chemokine CXCL12",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Cxcl12 protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1084/jem.20250240"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7618653"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7618653?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 9,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "Y",
+        "epmcAuthMan": "Y",
+        "nihAuthMan": "N",
+        "manuscriptId": "EMS212082",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2025-12-12",
+        "dateOfCreation": "2025-12-12",
+        "dateOfRevision": "2026-02-09",
+        "electronicPublicationDate": "2025-12-12",
+        "firstPublicationDate": "2025-12-12",
+        "firstIndexDate": "2025-12-12",
+        "fullTextReceivedDate": "2026-03-13",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41590-019-0343-z\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30911105",
+        "source": "MED",
+        "pmid": "30911105",
+        "doi": "10.1038/s41590-019-0343-z",
+        "title": "Safeguard function of PU.1 shapes the inflammatory epigenome of neutrophils.",
+        "authorString": "Fischer J, Walter C, Tönges A, Aleth H, Jordão MJC, Leddin M, Gröning V, Erdmann T, Lenz G, Roth J, Vogl T, Prinz M, Dugas M, Jacobsen ID, Rosenbauer F.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Fischer J",
+              "lastName": "Fischer",
+              "firstName": "Josephine",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3773-9311"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walter C",
+              "lastName": "Walter",
+              "firstName": "Carolin",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Medical Informatics, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tönges A",
+              "lastName": "Tönges",
+              "firstName": "Alexander",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aleth H",
+              "lastName": "Aleth",
+              "firstName": "Hanna",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jordão MJC",
+              "lastName": "Jordão",
+              "firstName": "Marta Joana Costa",
+              "initials": "MJC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7888-2195"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Neuropathology, Faculty of Medicine, University of Freiburg, Freiburg, Germany."
+                  },
+                  {
+                    "affiliation": "Faculty of Biology, University of Freiburg, Freiburg, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Leddin M",
+              "lastName": "Leddin",
+              "firstName": "Mathias",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Max-Delbrück-Center for Molecular Medicine, Berlin, Germany."
+                  },
+                  {
+                    "affiliation": "Roche Pharmaceuticals Research and Early Development Informatics, Roche Innovation Center Basel, Basel, Switzerland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gröning V",
+              "lastName": "Gröning",
+              "firstName": "Verena",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Erdmann T",
+              "lastName": "Erdmann",
+              "firstName": "Tabea",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine A, University Hospital Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lenz G",
+              "lastName": "Lenz",
+              "firstName": "Georg",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine A, University Hospital Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roth J",
+              "lastName": "Roth",
+              "firstName": "Johannes",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Immunology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vogl T",
+              "lastName": "Vogl",
+              "firstName": "Thomas",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Immunology, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Prinz M",
+              "lastName": "Prinz",
+              "firstName": "Marco",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Neuropathology, Faculty of Medicine, University of Freiburg, Freiburg, Germany."
+                  },
+                  {
+                    "affiliation": "Signalling Research Centres BIOSS and CIBSS, University of Freiburg, Freiburg, Germany."
+                  },
+                  {
+                    "affiliation": "Center for NeuroModulation, Faculty of Medicine, University of Freiburg, Freiburg, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dugas M",
+              "lastName": "Dugas",
+              "firstName": "Martin",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9740-0788"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Medical Informatics, University of Muenster, Muenster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jacobsen ID",
+              "lastName": "Jacobsen",
+              "firstName": "Ilse D",
+              "initials": "ID",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6033-9984"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Group Microbial Immunology, Leibniz Institute for Natural Product Research and Infection Biology-Hans Knoell Institute, Jena, Germany."
+                  },
+                  {
+                    "affiliation": "Institute for Microbiology, Friedrich-Schiller-University, Jena, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rosenbauer F",
+              "lastName": "Rosenbauer",
+              "firstName": "Frank",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7977-9421"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany. frank.rosenbauer@ukmuenster.de."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7888-2195"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7977-9421"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9740-0788"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6033-9984"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3773-9311"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "5",
+          "volume": "20",
+          "journalIssueId": 2807277,
+          "dateOfPublication": "2019 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Nat Immunol",
+            "title": "Nature immunology",
+            "essn": "1529-2916",
+            "issn": "1529-2908",
+            "isoabbreviation": "Nat Immunol",
+            "nlmid": "100941354"
+          },
+          "printPublicationDate": "2019-05-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "546-558",
+        "abstractText": "Neutrophils are essential first-line defense cells against invading pathogens, yet when inappropriately activated, their strong immune response can cause collateral tissue damage and contributes to immunological diseases. However, whether neutrophils can intrinsically titrate their immune response remains unknown. Here we conditionally deleted the Spi1 gene, which encodes the myeloid transcription factor PU.1, from neutrophils of mice undergoing fungal infection and then performed comprehensive epigenomic profiling. We found that as well as providing the transcriptional prerequisite for eradicating pathogens, the predominant function of PU.1 was to restrain the neutrophil defense by broadly inhibiting the accessibility of enhancers via the recruitment of histone deacetylase 1. Such epigenetic modifications impeded the immunostimulatory AP-1 transcription factor JUNB from entering chromatin and activating its targets. Thus, neutrophils rely on a PU.1-installed inhibitor program to safeguard their epigenome from undergoing uncontrolled activation, protecting the host against an exorbitant innate immune response.",
+        "affiliation": "Institute of Molecular Tumor Biology, University of Muenster, Muenster, Germany.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Inbred C57BL"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Transgenic"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Candida albicans",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Candidiasis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Trans-Activators",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DF",
+                    "qualifierName": "deficiency"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proto-Oncogene Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DF",
+                    "qualifierName": "deficiency"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Survival Analysis"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Expression Profiling",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Epigenesis, Genetic",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Epigenomics",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Transcriptome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Resistance",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proto-Oncogene Protein Spi-1"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "proto-oncogene protein Spi-1",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Trans-Activators",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proto-Oncogene Proteins",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41590-019-0343-z"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "30962594",
+              "reference": "Nat Immunol. 2019 May;20(5):520-522. doi: 10.1038/s41590-019-0380-7.",
+              "type": "Comment in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 49,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-04-29",
+        "dateOfCreation": "2019-03-27",
+        "dateOfRevision": "2026-10-10",
+        "electronicPublicationDate": "2019-03-25",
+        "firstPublicationDate": "2019-03-25",
+        "firstIndexDate": "2019-03-27",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

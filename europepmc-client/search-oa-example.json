@@ -1,0 +1,753 @@
+{
+  "version": "6.9",
+  "hitCount": 1668,
+  "nextCursorMark": "AoIIQI2l0ig1NjQyNjUxNg==",
+  "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28neutrophil+AND+ocular%29+AND+OPEN_ACCESS%3Ay+AND+FIRST_PDATE%3A%5B2026-01-01+TO+2026-10-19%5D&cursorMark=AoIIQI2l0ig1NjQyNjUxNg%3D%3D&resultType=core&pageSize=2&format=json",
+  "request": {
+    "queryString": "(neutrophil AND ocular) AND OPEN_ACCESS:y AND FIRST_PDATE:[2026-01-01 TO 2026-10-19]",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42549839",
+        "source": "MED",
+        "pmid": "42549839",
+        "pmcid": "PMC13446542",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13446542"
+          ]
+        },
+        "doi": "10.1167/iovs.67.10.8",
+        "title": "Association of IL-8 and IL-18 Expression With Histone-Associated NETosis in Aqueous-Deficient and Evaporative Dry Eye Disease.",
+        "authorString": "Prasad D, Siddiqui MG, Salman M, Sonar R, Maity M, Singh S, Donthineni PR, Basu S, Singh V.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Prasad D",
+              "lastName": "Prasad",
+              "firstName": "Deeksha",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Siddiqui MG",
+              "lastName": "Siddiqui",
+              "firstName": "Mohammad Gufran",
+              "initials": "MG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Salman M",
+              "lastName": "Salman",
+              "firstName": "Mohd",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sonar R",
+              "lastName": "Sonar",
+              "firstName": "Rohini",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maity M",
+              "lastName": "Maity",
+              "firstName": "Moumi",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singh S",
+              "lastName": "Singh",
+              "firstName": "Swati",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  },
+                  {
+                    "affiliation": "Hariram Motumal Nasta & Renu Hariram Nasta Ophthalmic Plastic Surgery Services, L.V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Donthineni PR",
+              "lastName": "Donthineni",
+              "firstName": "Pragnya Rao",
+              "initials": "PR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  },
+                  {
+                    "affiliation": "Shantilal Shanghvi Cornea Institute, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Basu S",
+              "lastName": "Basu",
+              "firstName": "Sayan",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  },
+                  {
+                    "affiliation": "Shantilal Shanghvi Cornea Institute, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singh V",
+              "lastName": "Singh",
+              "firstName": "Vivek",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "10",
+          "volume": "67",
+          "journalIssueId": 4237322,
+          "dateOfPublication": "2026 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Invest Ophthalmol Vis Sci",
+            "title": "Investigative ophthalmology & visual science",
+            "essn": "1552-5783",
+            "issn": "0146-0404",
+            "isoabbreviation": "Invest Ophthalmol Vis Sci",
+            "nlmid": "7703701"
+          },
+          "printPublicationDate": "2026-08-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "8",
+        "abstractText": "<h4>Purpose</h4>Dry eye disease (DED) is a chronic inflammatory disorder of the ocular surface; however, upstream immune mechanisms contributing to DED are complex and unclear. This study aimed to identify differentially expressed tear proteins in patients with DED and elucidate the underlying disease mechanism.<h4>Methods</h4>Tear fluid from healthy controls (HC; n = 26), aqueous-deficient DED (ADDE; n = 29), and evaporative DED (EDE; n = 26) patients were collected using Schirmer strips. Proteomic profiling was performed using nano-ESI LC-MS/MS. Differential proteins were identified using LIMMA and MBQN with Gene Ontology pathway enrichment. Key candidates were validated by ELISA (IL-8, IL-18, histones), Western blotting for citrullinated H3, PicoGreen for extracellular DNA, and in vitro assays in human corneal epithelial cells.<h4>Results</h4>A total of 2596 tear proteins were identified across groups, of which 101 were significantly altered (P < 0.001) in both ADDE and EDE groups. Principal component analysis and heatmap analyses revealed differential protein abundance patterns between HC and disease groups, with increased inflammatory and oxidative stress proteins (MMP9, MAPK3, S100A8/A9, and SOD1) and decreased lactoferrin, lysozyme, lipocalin-1, and mucins in ADDE and EDE. Pathway enrichment indicated activation of neutrophil-mediated inflammation and extracellular chromatin release. Validation confirmed significant upregulation of NETosis-associated markers, including IL-8 (P < 0.01), IL-18 (P < 0.001), and histone proteins (H1, H2A/B, H3, H4) (P < 0.001) in disease groups, which was further confirmed by in vitro DED model.<h4>Conclusions</h4>Our study shows that neutrophil-mediated inflammation and NETosis in DED may be associated with elevated IL-8, IL-18, and histone proteins in ADDE and EDE, which could be potential biomarkers or therapeutic targets.",
+        "affiliation": "Centre for Ocular Regeneration (CORE), Professor Brien Holden Eye Research Centre, L. V. Prasad Eye Institute, Hyderabad, Telangana, India.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Epithelium, Corneal",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tears",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Dry Eye Syndromes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Eye Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Histones",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Interleukin-8",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BI",
+                    "qualifierName": "biosynthesis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Interleukin-18",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BI",
+                    "qualifierName": "biosynthesis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Blotting, Western"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Enzyme-Linked Immunosorbent Assay"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chromatography, Liquid"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteomics"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Gene Expression Regulation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tandem Mass Spectrometry"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Extracellular Traps",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Biomarkers",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "tear proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Eye Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Histones",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Interleukin-8",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Interleukin-18",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CXCL8 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Biomarkers",
+              "registryNumber": "0"
+            },
+            {
+              "name": "IL18 protein, human",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1167/iovs.67.10.8"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13446542"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13446542?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "gen",
+            "uniprot"
+          ]
+        },
+        "dateOfCompletion": "2026-08-04",
+        "dateOfCreation": "2026-08-04",
+        "dateOfRevision": "2026-08-13",
+        "firstPublicationDate": "2026-08-01",
+        "firstIndexDate": "2026-08-04",
+        "fullTextReceivedDate": "2026-09-04",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "42745261",
+        "source": "MED",
+        "pmid": "42745261",
+        "pmcid": "PMC13576235",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13576235"
+          ]
+        },
+        "doi": "10.1186/s12886-026-05343-1",
+        "title": "Complete blood count-derived inflammatory parameters in pediatric idiopathic uveitis.",
+        "authorString": "Taşkın SN, Doğantan Ş, Ekici DY.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Taşkın SN",
+              "lastName": "Taşkın",
+              "firstName": "Sema Nur",
+              "initials": "SN",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Pediatric Rheumatology, Department of Pediatrics, Diyarbakır Children's Hospital, Diyarbakır, Türkiye. sntistanbul@gmail.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Doğantan Ş",
+              "lastName": "Doğantan",
+              "firstName": "Şeyda",
+              "initials": "Ş",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Pediatric Rheumatology, Department of Pediatrics, University of Health Sciences Türkiye, Mersin City Hospital, Mersin, Türkiye."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ekici DY",
+              "lastName": "Ekici",
+              "firstName": "Dilbade Yıldız",
+              "initials": "DY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Ophthalmology, Diyarbakır Gazi Yaşargil Training and Research Hospital, Diyarbakır, Türkiye."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "26",
+          "journalIssueId": 4253887,
+          "dateOfPublication": "2026 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "BMC Ophthalmol",
+            "title": "BMC ophthalmology",
+            "essn": "1471-2415",
+            "issn": "1471-2415",
+            "isoabbreviation": "BMC Ophthalmol",
+            "nlmid": "100967802"
+          },
+          "printPublicationDate": "2026-09-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "576",
+        "abstractText": "<h4>Background</h4>Pediatric idiopathic uveitis is a potentially vision-threatening inflammatory condition with limited available laboratory biomarkers for disease monitoring. Complete blood count (CBC)-derived inflammatory parameters have emerged as inexpensive and accessible markers of systemic inflammation in various inflammatory diseases. This study aimed to investigate the potential role of CBC-derived inflammatory parameters in pediatric idiopathic uveitis and their association with disease activity.<h4>Methods</h4>This retrospective study included 40 children with idiopathic uveitis and 44 age-matched healthy controls. Comparisons were performed between patients with active uveitis and healthy controls, between patients in remission and healthy controls, and between the active and remission phases of the same patients. The same patients were evaluated during both active disease and remission periods. Patients with elevated C-reactive protein (CRP) levels, acute infection, systemic disease, or corticosteroid use at the time of blood sampling were excluded. Hematological parameters including white blood cell count (WBC), platelet count (PLT), mean platelet volume (MPV), red cell distribution width (RDW), neutrophil count, lymphocyte count, neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), and platelet-to-monocyte ratio (PMR) were analyzed.<h4>Results</h4>A total of 40 children with idiopathic uveitis, all of whom had normal CRP levels, and 44 age- and sex-matched healthy controls were included. Compared with healthy controls, patients during the active phase had significantly higher WBC, RDW, PLT, MPV, neutrophil count, lymphocyte count, and PMR values (all p < 0.05). During remission, RDW, PLT, MPV, and lymphocyte counts remained significantly elevated, whereas NLR values were lower than those of healthy controls, with borderline statistical significance (p = 0.049). In paired comparisons, WBC, PLT, neutrophil count, and PMR values were significantly higher during active disease than during remission, whereas MPV values were significantly higher during remission (all p < 0.05).<h4>Conclusions</h4>CBC-derived inflammatory parameters, particularly RDW, platelet-related indices, and PMR, may reflect inflammatory activity in pediatric idiopathic uveitis despite normal CRP levels. Persistent alterations during remission may indicate ongoing subclinical inflammation. These inexpensive and readily available parameters may serve as complementary biomarkers in disease evaluation and follow-up.",
+        "affiliation": "Division of Pediatric Rheumatology, Department of Pediatrics, Diyarbakır Children's Hospital, Diyarbakır, Türkiye. sntistanbul@gmail.com.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Uveitis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BL",
+                    "qualifierName": "blood"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BL",
+                    "qualifierName": "blood"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "C-Reactive Protein",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Blood Cell Count"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Case-Control Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Retrospective Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adolescent"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Child"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Child, Preschool"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Biomarkers",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BL",
+                    "qualifierName": "blood"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Disease Activity",
+            "Mean Platelet Volume",
+            "Pediatric Uveitis",
+            "Complete Blood Count",
+            "Red Cell Distribution Width",
+            "Inflammatory Biomarkers",
+            "Subclinical Inflammation",
+            "Idiopathic Uveitis",
+            "Platelet-to-monocyte Ratio"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "C-Reactive Protein",
+              "registryNumber": "9007-41-4"
+            },
+            {
+              "name": "Biomarkers",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s12886-026-05343-1"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13576235"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13576235?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-09-16",
+        "dateOfCreation": "2026-09-16",
+        "dateOfRevision": "2026-09-17",
+        "electronicPublicationDate": "2026-09-15",
+        "firstPublicationDate": "2026-09-15",
+        "firstIndexDate": "2026-09-16",
+        "fullTextReceivedDate": "2026-09-16",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

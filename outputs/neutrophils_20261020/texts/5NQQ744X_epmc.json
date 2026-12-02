@@ -1,0 +1,269 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/femsre/fuy035\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30219863",
+        "source": "MED",
+        "pmid": "30219863",
+        "doi": "10.1093/femsre/fuy035",
+        "title": "Talk to your gut: the oral-gut microbiome axis and its immunomodulatory role in the etiology of rheumatoid arthritis.",
+        "authorString": "du Teil Espina M, Gabarrini G, Harmsen HJM, Westra J, van Winkelhoff AJ, van Dijl JM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "du Teil Espina M",
+              "lastName": "du Teil Espina",
+              "firstName": "Marines",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gabarrini G",
+              "lastName": "Gabarrini",
+              "firstName": "Giorgio",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6936-4919"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  },
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Center for Dentistry and Oral Hygiene, Antonius Deusinglaan 1, 9713 AV Groningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Harmsen HJM",
+              "lastName": "Harmsen",
+              "firstName": "Hermie J M",
+              "initials": "HJM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Westra J",
+              "lastName": "Westra",
+              "firstName": "Johanna",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Rheumatology and Clinical Immunology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Winkelhoff AJ",
+              "lastName": "van Winkelhoff",
+              "firstName": "Arie Jan",
+              "initials": "AJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  },
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Center for Dentistry and Oral Hygiene, Antonius Deusinglaan 1, 9713 AV Groningen, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Dijl JM",
+              "lastName": "van Dijl",
+              "firstName": "Jan Maarten",
+              "initials": "JM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5688-8438"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6936-4919"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5688-8438"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "43",
+          "journalIssueId": 2763371,
+          "dateOfPublication": "2019 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "FEMS Microbiol Rev",
+            "title": "FEMS microbiology reviews",
+            "essn": "1574-6976",
+            "issn": "0168-6445",
+            "isoabbreviation": "FEMS Microbiol Rev",
+            "nlmid": "8902526"
+          },
+          "printPublicationDate": "2019-01-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "1-18",
+        "abstractText": "Microbial communities inhabiting the human body, collectively called the microbiome, are critical modulators of immunity. This notion is underpinned by associations between changes in the microbiome and particular autoimmune disorders. Specifically, in rheumatoid arthritis, one of the most frequently occurring autoimmune disorders worldwide, changes in the oral and gut microbiomes have been implicated in the loss of tolerance against self-antigens and in increased inflammatory events promoting the damage of joints. In the present review, we highlight recently gained insights in the roles of microbes in the etiology of rheumatoid arthritis. In addition, we address important immunomodulatory processes, including biofilm formation and neutrophil function, which have been implicated in host-microbe interactions relevant for rheumatoid arthritis. Lastly, we present recent advances in the development and evaluation of emerging microbiome-based therapeutic approaches. Altogether, we conclude that the key to uncovering the etiopathogenesis of rheumatoid arthritis will lie in the immunomodulatory functions of the oral and gut microbiomes.",
+        "affiliation": "University of Groningen, University Medical Center Groningen, Department of Medical Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "University Medical Center Groningen",
+              "orderIn": 0
+            },
+            {
+              "agency": "University of Groningen",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Arthritis, Rheumatoid",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ET",
+                    "qualifierName": "etiology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Immunomodulation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gastrointestinal Microbiome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/femsre/fuy035"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 92,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-01-30",
+        "dateOfCreation": "2018-09-17",
+        "dateOfRevision": "2019-01-30",
+        "firstPublicationDate": "2019-01-01",
+        "firstIndexDate": "2018-09-17",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

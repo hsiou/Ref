@@ -1,0 +1,622 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/nature15367\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "26374999",
+        "source": "MED",
+        "pmid": "26374999",
+        "pmcid": "PMC4712631",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC4712631"
+          ]
+        },
+        "doi": "10.1038/nature15367",
+        "title": "Neutrophil ageing is regulated by the microbiome.",
+        "authorString": "Zhang D, Chen G, Manwani D, Mortha A, Xu C, Faith JJ, Burk RD, Kunisaki Y, Jang JE, Scheiermann C, Merad M, Frenette PS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zhang D",
+              "lastName": "Zhang",
+              "firstName": "Dachuan",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1746-275X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chen G",
+              "lastName": "Chen",
+              "firstName": "Grace",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Manwani D",
+              "lastName": "Manwani",
+              "firstName": "Deepa",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mortha A",
+              "lastName": "Mortha",
+              "firstName": "Arthur",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2673-0485"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncological Sciences, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  },
+                  {
+                    "affiliation": "The Immunology Institute, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xu C",
+              "lastName": "Xu",
+              "firstName": "Chunliang",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Faith JJ",
+              "lastName": "Faith",
+              "firstName": "Jeremiah J",
+              "initials": "JJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Immunology Institute, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  },
+                  {
+                    "affiliation": "The Institute for Genomics and Multiscale Biology, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Burk RD",
+              "lastName": "Burk",
+              "firstName": "Robert D",
+              "initials": "RD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kunisaki Y",
+              "lastName": "Kunisaki",
+              "firstName": "Yuya",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jang JE",
+              "lastName": "Jang",
+              "firstName": "Jung-Eun",
+              "initials": "JE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Scheiermann C",
+              "lastName": "Scheiermann",
+              "firstName": "Christoph",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9212-0995"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Merad M",
+              "lastName": "Merad",
+              "firstName": "Miriam",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncological Sciences, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  },
+                  {
+                    "affiliation": "The Immunology Institute, Mount Sinai School of Medicine, New York, New York 10029, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Frenette PS",
+              "lastName": "Frenette",
+              "firstName": "Paul S",
+              "initials": "PS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  },
+                  {
+                    "affiliation": "Department of Medicine, Albert Einstein College of Medicine, Bronx, New York 10461, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1746-275X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9212-0995"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2673-0485"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "recommended_reviews",
+            "related_data",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7570",
+          "volume": "525",
+          "journalIssueId": 2326284,
+          "dateOfPublication": "2015 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2015,
+          "journal": {
+            "medlineAbbreviation": "Nature",
+            "title": "Nature",
+            "essn": "1476-4687",
+            "issn": "0028-0836",
+            "isoabbreviation": "Nature",
+            "nlmid": "0410462"
+          },
+          "printPublicationDate": "2015-09-01"
+        },
+        "pubYear": "2015",
+        "pageInfo": "528-532",
+        "abstractText": "Blood polymorphonuclear neutrophils provide immune protection against pathogens, but may also promote tissue injury in inflammatory diseases. Although neutrophils are generally considered to be a relatively homogeneous population, evidence for heterogeneity is emerging. Under steady-state conditions, neutrophil heterogeneity may arise from ageing and replenishment by newly released neutrophils from the bone marrow. Aged neutrophils upregulate CXCR4, a receptor allowing their clearance in the bone marrow, with feedback inhibition of neutrophil production via the IL-17/G-CSF axis, and rhythmic modulation of the haematopoietic stem-cell niche. The aged subset also expresses low levels of L-selectin. Previous studies have suggested that in vitro-aged neutrophils exhibit impaired migration and reduced pro-inflammatory properties. Here, using in vivo ageing analyses in mice, we show that neutrophil pro-inflammatory activity correlates positively with their ageing whilst in circulation. Aged neutrophils represent an overly active subset exhibiting enhanced αMβ2 integrin activation and neutrophil extracellular trap formation under inflammatory conditions. Neutrophil ageing is driven by the microbiota via Toll-like receptor and myeloid differentiation factor 88-mediated signalling pathways. Depletion of the microbiota significantly reduces the number of circulating aged neutrophils and dramatically improves the pathogenesis and inflammation-related organ damage in models of sickle-cell disease or endotoxin-induced septic shock. These results identify a role for the microbiota in regulating a disease-promoting neutrophil subset.",
+        "affiliation": "Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "P30 DK041296",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL116340",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "R01 DK056638",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL069438",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA154947",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA173861",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA190400",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Erythrocytes, Abnormal",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Shock, Septic",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Anemia, Sickle Cell",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "BL",
+                    "qualifierName": "blood"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Macrophage-1 Antigen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Toll-Like Receptors",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Myeloid Differentiation Factor 88",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Microbiota",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cellular Senescence",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Toll-like receptors",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Macrophage-1 Antigen",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Myeloid differentiation factor 88",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Myd88 protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/nature15367"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4712631"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4712631?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "26471779",
+              "reference": "Nat Rev Immunol. 2015 Nov;15(11):665. doi: 10.1038/nri3924",
+              "type": "Comment in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 726,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "ARXPR",
+            "EMBL",
+            "OMIM"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS712215",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo"
+          ]
+        },
+        "dateOfCompletion": "2015-10-19",
+        "dateOfCreation": "2015-09-17",
+        "dateOfRevision": "2018-11-13",
+        "electronicPublicationDate": "2015-09-16",
+        "firstPublicationDate": "2015-09-16",
+        "firstIndexDate": "2015-09-17",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

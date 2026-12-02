@@ -1,0 +1,244 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1002/jnr.490180108\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "2890771",
+        "source": "MED",
+        "pmid": "2890771",
+        "doi": "10.1002/jnr.490180108",
+        "title": "Noradrenergic sympathetic innervation of the spleen: II. Tyrosine hydroxylase (TH)-positive nerve terminals form synapticlike contacts on lymphocytes in the splenic white pulp.",
+        "authorString": "Felten SY, Olschowka J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Felten SY",
+              "lastName": "Felten",
+              "firstName": "S Y",
+              "initials": "SY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Neurobiology and Anatomy, University of Rochester School of Medicine and Dentistry, New York 14642."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Olschowka J",
+              "lastName": "Olschowka",
+              "firstName": "J",
+              "initials": "J"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "18",
+          "journalIssueId": 869354,
+          "dateOfPublication": "1987 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 1987,
+          "journal": {
+            "medlineAbbreviation": "J Neurosci Res",
+            "title": "Journal of neuroscience research",
+            "essn": "1097-4547",
+            "issn": "0360-4012",
+            "nlmid": "7600111",
+            "isoabbreviation": "J Neurosci Res"
+          },
+          "printPublicationDate": "1987-01-01"
+        },
+        "pubYear": "1987",
+        "pageInfo": "37-48",
+        "abstractText": "Immunocytochemistry was used to demonstrate tyrosine hydroxylase (TH)-positive profiles in the spleen of the adult Fischer 344 rat. At the light microscopic level, numerous varicose nerve profiles were seen in the white pulp, particularly surrounding the central arteries and their arteriole branches. At the electron microscopic level, varicosities were seen in close proximity to smooth muscle cells of the arteries, and directly abutting lymphocytes (presumable T-lymphocytes) of the nearby periarteriolar lymphatic sheath. There were no intervening cell processes between the TH-positive terminals and the lymphocyte. The opposing membranes were smooth and evenly spaced approximately 6 nm apart. Additional TH-positive nerve profiles were seen in the inner marginal zone and within trabeculae. The correlation between this immunocytochemical staining and previously demonstrated histofluorescence for norepinephrine leads to the conclusion that lymphocytes in the splenic white pulp have direct associations with noradrenergic fibers of the sympathetic nervous system. This association provides a route by which the autonomic nervous system could directly influence specific immune system effector cells.",
+        "affiliation": "Department of Neurobiology and Anatomy, University of Rochester School of Medicine and Dentistry, New York 14642.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Nerve Fibers",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "EN",
+                    "qualifierName": "enzymology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "UL",
+                    "qualifierName": "ultrastructure"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Sympathetic Nervous System",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "AH",
+                    "qualifierName": "anatomy & histology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Spleen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "EN",
+                    "qualifierName": "enzymology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IR",
+                    "qualifierName": "innervation"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "UL",
+                    "qualifierName": "ultrastructure"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lymphocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "UL",
+                    "qualifierName": "ultrastructure"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Rats, Inbred Strains"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Rats, Inbred F344"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Rats"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tyrosine 3-Monooxygenase",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Microscopy, Electron"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Tyrosine 3-Monooxygenase",
+              "registryNumber": "EC 1.14.16.2"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/jnr.490180108"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 211,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "1988-01-19",
+        "dateOfCreation": "1987-01-01",
+        "dateOfRevision": "2006-11-15",
+        "firstPublicationDate": "1987-01-01",
+        "firstIndexDate": "2008-01-29",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

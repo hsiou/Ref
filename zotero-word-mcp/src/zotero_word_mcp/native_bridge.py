@@ -16,8 +16,12 @@ import argparse
 import ctypes
 import json
 import re
+import shutil
+import sqlite3
+import tempfile
 import time
 import uuid
+import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence
@@ -25,7 +29,7 @@ from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence
 import pythoncom
 import pywintypes
 
-from .config import discover_word_integration_dll
+from .config import discover_word_integration_dll, discover_zotero_data_dir, discover_zotero_sqlite
 from .word_bridge import (
     BridgeError,
     DEFAULT_STYLE_ID,
@@ -43,10 +47,10 @@ WORD_FIELD_QUOTE = 35
 NATIVE_FIELD_PREFIX = " ADDIN ZOTERO_"
 FIELD_PLACEHOLDER = "{Citation}"
 BIBL_PLACEHOLDER = "{Bibliography}"
-WORD_INTEGRATION_DLL = discover_word_integration_dll()
 RPC_E_CALL_REJECTED = -2147418111
 NUMBERED_CITATION_RE = re.compile(r"\[((?:\d+\s*(?:[-,，]\s*\d+\s*)*)+)\]")
 STATIC_REFERENCE_RE = re.compile(r"^\[(\d+)\]\s+")
+ITEM_URI_KEY_RE = re.compile(r"/items/([A-Z0-9]{8})(?:$|[/?#])", re.IGNORECASE)
 
 MACRO_MAP = {
     "refresh": "Project.Zotero.ZoteroRefresh",
@@ -54,6 +58,126 @@ MACRO_MAP = {
     "addEditCitation": "Project.Zotero.ZoteroAddEditCitation",
     "addEditBibliography": "Project.Zotero.ZoteroAddEditBibliography",
 }
+
+
+def citation_item_key(item: Mapping[str, Any]) -> Optional[str]:
+    key = str(item.get("key") or "").strip().upper()
+    if key:
+        return key
+    for uri in item.get("uris") or []:
+        match = ITEM_URI_KEY_RE.search(str(uri))
+        if match:
+            return match.group(1).upper()
+    return None
+
+
+def local_item_identities(sqlite_path: Path, keys: Iterable[str]) -> Dict[str, int]:
+    wanted = sorted({str(key).strip().upper() for key in keys if str(key).strip()})
+    if not wanted:
+        return {}
+    def query(conn: sqlite3.Connection) -> List[tuple]:
+        placeholders = ",".join("?" for _ in wanted)
+        return conn.execute(
+            f"""
+            SELECT upper(items.key) AS itemKey, items.libraryID AS libraryID
+            FROM items
+            LEFT JOIN deletedItems ON deletedItems.itemID = items.itemID
+            WHERE upper(items.key) IN ({placeholders})
+              AND deletedItems.itemID IS NULL
+            """,
+            wanted,
+        ).fetchall()
+
+    conn = sqlite3.connect(f"file:{sqlite_path.as_posix()}?mode=ro", uri=True, timeout=1.0)
+    try:
+        rows = query(conn)
+    except sqlite3.OperationalError as exc:
+        conn.close()
+        if "locked" not in str(exc).lower():
+            raise
+        with tempfile.TemporaryDirectory(prefix="zotero-word-mcp-sqlite-") as tmp:
+            snapshot = Path(tmp) / sqlite_path.name
+            shutil.copy2(sqlite_path, snapshot)
+            for suffix in ("-journal", "-wal", "-shm"):
+                sidecar = Path(str(sqlite_path) + suffix)
+                if sidecar.exists():
+                    shutil.copy2(sidecar, Path(str(snapshot) + suffix))
+            snapshot_conn = sqlite3.connect(snapshot, timeout=5.0)
+            try:
+                rows = query(snapshot_conn)
+            finally:
+                snapshot_conn.close()
+    else:
+        conn.close()
+
+    grouped: Dict[str, set[int]] = {}
+    for key, library_id in rows:
+        grouped.setdefault(str(key).upper(), set()).add(int(library_id))
+    missing = [key for key in wanted if key not in grouped]
+    ambiguous = {key: sorted(grouped[key]) for key in wanted if len(grouped.get(key, set())) > 1}
+    if missing:
+        raise BridgeError(f"本地 Zotero 文献库中找不到条目: {', '.join(missing)}")
+    if ambiguous:
+        raise BridgeError(f"本地 Zotero 中存在跨库同 key，无法自动判定: {ambiguous}")
+    return {key: next(iter(grouped[key])) for key in wanted}
+
+
+def repair_citation_code(code: str, identities: Mapping[str, int]) -> tuple[str, List[Dict[str, Any]]]:
+    start = code.find("{")
+    end = code.rfind("}")
+    if start == -1 or end < start:
+        raise BridgeError("Zotero 引文字段不含合法 JSON")
+    try:
+        payload = json.loads(code[start : end + 1])
+    except json.JSONDecodeError as exc:
+        raise BridgeError("Zotero 引文字段 JSON 无法解析") from exc
+
+    repairs: List[Dict[str, Any]] = []
+    for item in payload.get("citationItems") or []:
+        key = citation_item_key(item)
+        if not key:
+            raise BridgeError("Zotero 引文条目既没有 key，也没有可解析的 item URI")
+        if key not in identities:
+            raise BridgeError(f"未解析 Zotero 条目的本地库身份: {key}")
+        old_library_id = item.get("libraryID")
+        new_library_id = int(identities[key])
+        item["key"] = key
+        item["libraryID"] = new_library_id
+        if old_library_id != new_library_id:
+            repairs.append(
+                {
+                    "key": key,
+                    "oldLibraryID": old_library_id,
+                    "newLibraryID": new_library_id,
+                }
+            )
+    rebuilt = code[:start] + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + code[end + 1 :]
+    return rebuilt, repairs
+
+
+def installed_style_path(style_id: str, data_dir: Path) -> Optional[Path]:
+    styles_dir = data_dir / "styles"
+    if not styles_dir.exists():
+        return None
+    for path in styles_dir.glob("*.csl"):
+        try:
+            root = ET.parse(path).getroot()
+        except (ET.ParseError, OSError):
+            continue
+        for element in root.iter():
+            if element.tag.rsplit("}", 1)[-1] == "id" and (element.text or "").strip() == style_id:
+                return path
+    return None
+
+
+def compact_identity_report(identity: Mapping[str, Any], verbose: bool = False) -> Dict[str, Any]:
+    report = {
+        key: identity[key]
+        for key in ("citationFieldCount", "itemKeyCount", "identityRepairCount", "localLibraryIDs")
+    }
+    if verbose:
+        report["identityRepairs"] = identity.get("identityRepairs") or []
+    return report
 
 
 class NativeWordBridge(WordBridge):
@@ -248,6 +372,55 @@ class NativeWordBridge(WordBridge):
                 }
             )
         return fields
+
+    def repair_native_citation_identities(self, doc: Any, sqlite_path: Path) -> Dict[str, Any]:
+        planned: List[tuple[Any, str, List[str]]] = []
+        all_keys: List[str] = []
+        field_count = int(self._retry_word_call(lambda: doc.Fields.Count))
+        for idx in range(1, field_count + 1):
+            field = self._retry_word_call(lambda idx=idx: doc.Fields.Item(idx))
+            raw_code = str(self._retry_word_call(lambda field=field: field.Code.Text or ""))
+            code = self._strip_native_field_code(raw_code)
+            if code is None or code.startswith("BIBL"):
+                continue
+            start = code.find("{")
+            end = code.rfind("}")
+            if start == -1 or end < start:
+                raise BridgeError(f"第 {idx} 个 Zotero 引文字段不含合法 JSON")
+            try:
+                payload = json.loads(code[start : end + 1])
+            except json.JSONDecodeError as exc:
+                raise BridgeError(f"第 {idx} 个 Zotero 引文字段 JSON 无法解析") from exc
+            keys: List[str] = []
+            for item in payload.get("citationItems") or []:
+                key = citation_item_key(item)
+                if not key:
+                    raise BridgeError(f"第 {idx} 个 Zotero 引文包含无法识别的条目")
+                keys.append(key)
+                all_keys.append(key)
+            planned.append((field, code, keys))
+
+        identities = local_item_identities(sqlite_path, all_keys)
+        repairs: List[Dict[str, Any]] = []
+        for field_index, (field, code, _) in enumerate(planned, start=1):
+            repaired_code, field_repairs = repair_citation_code(code, identities)
+            if repaired_code != code:
+                self._retry_word_call(
+                    lambda field=field, repaired_code=repaired_code: setattr(
+                        field.Code, "Text", self._native_field_code(repaired_code)
+                    )
+                )
+            for repair in field_repairs:
+                repairs.append({"citationField": field_index, **repair})
+        if planned:
+            self.save_document(doc)
+        return {
+            "citationFieldCount": len(planned),
+            "itemKeyCount": len(set(all_keys)),
+            "identityRepairs": repairs,
+            "identityRepairCount": len(repairs),
+            "localLibraryIDs": sorted(set(identities.values())),
+        }
 
     def _field_result_signature(self, doc: Any) -> List[tuple]:
         return [
@@ -737,7 +910,8 @@ class NativeProbeResult:
 
 
 class WinWordIntegrationProbe:
-    def __init__(self, dll_path: Path = WORD_INTEGRATION_DLL) -> None:
+    def __init__(self, dll_path: Optional[Path] = None) -> None:
+        dll_path = dll_path or discover_word_integration_dll()
         if not dll_path.exists():
             raise BridgeError(f"找不到 Word 集成 DLL: {dll_path}")
         self.dll = ctypes.WinDLL(str(dll_path))
@@ -841,6 +1015,131 @@ def run_refresh_cycle(bridge: NativeWordBridge, doc: Any, wait_seconds: float) -
     }
 
 
+def run_doctor(args: argparse.Namespace) -> Dict[str, Any]:
+    source = Path(args.doc).expanduser().resolve()
+    output = Path(args.output_doc).expanduser().resolve()
+    if not source.exists():
+        raise BridgeError(f"找不到源文档: {source}")
+    if source == output:
+        raise BridgeError("doctor 必须写入副本；output-doc 不能与源文档相同")
+    if output.exists() and not args.overwrite:
+        raise BridgeError(f"输出文件已存在；如需覆盖请使用 --overwrite: {output}")
+
+    data_dir = discover_zotero_data_dir()
+    if data_dir is None:
+        raise BridgeError("未找到 Zotero 数据目录")
+    sqlite_path = discover_zotero_sqlite()
+    dll_path = discover_word_integration_dll()
+    style_path = installed_style_path(args.style_id, data_dir)
+    if style_path is None:
+        raise BridgeError(f"Zotero 未安装指定 CSL 样式: {args.style_id}")
+
+    output.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(source, output)
+    try:
+        with NativeWordBridge() as bridge:
+            doc = bridge.get_document(str(output))
+            bridge.activate_document(doc, make_visible=False)
+            bridge.update_native_document_style(doc, args.style_id, locale=args.locale)
+            identity = bridge.repair_native_citation_identities(doc, sqlite_path)
+            before = bridge._native_field_status(doc)
+            if before["total"] == 0:
+                raise BridgeError("文档中没有 Zotero 原生字段")
+            refresh = None
+            if not args.no_refresh:
+                refresh = run_refresh_cycle(bridge, doc, args.wait_seconds)
+                refresh_after = refresh.get("after") or {}
+                if not refresh_after.get("completed") or refresh_after.get("timedOut"):
+                    raise BridgeError(f"Zotero Refresh 未在时限内完成: {refresh_after}")
+            bridge.save_document(doc)
+
+        with NativeWordBridge() as bridge:
+            reopened = bridge.get_document(str(output))
+            bridge.activate_document(reopened, make_visible=False)
+            fields = bridge.list_native_fields(reopened)
+            field_status = bridge._native_field_status(reopened)
+            pages = int(bridge._retry_word_call(lambda: reopened.ComputeStatistics(2)))
+            probe = WinWordIntegrationProbe(dll_path).probe(str(output))
+            try:
+                doc_data = json.loads(probe.doc_data)
+            except json.JSONDecodeError as exc:
+                raise BridgeError("官方 Zotero Word DLL 返回了无效 documentData") from exc
+
+        recognized_count = len(probe.fields)
+        errors: List[str] = []
+        if not field_status.get("allResolved"):
+            errors.append("仍有未解析的 Zotero 占位字段")
+        if recognized_count != field_status.get("total"):
+            errors.append(
+                f"官方插件识别字段数 {recognized_count} 与 Word 字段数 {field_status.get('total')} 不一致"
+            )
+        actual_style = (doc_data.get("style") or {}).get("styleID")
+        if actual_style != args.style_id:
+            errors.append(f"文档样式不一致: {actual_style!r}")
+        zotero_version = str(doc_data.get("zoteroVersion") or "")
+        if not args.no_refresh and (not zotero_version or zotero_version.startswith("zotero-word-mcp")):
+            errors.append("文档首选项未被 Zotero 官方插件接管")
+        if errors:
+            raise BridgeError("doctor 验证失败: " + "; ".join(errors))
+
+        identity_report = compact_identity_report(identity, verbose=args.verbose)
+
+        refresh_report = None
+        if refresh is not None:
+            refresh_report = {
+                "macro": (refresh.get("refresh") or {}).get("macro"),
+                "sent": bool((refresh.get("refresh") or {}).get("sent")),
+                "waitSucceeded": refresh.get("waitSucceeded"),
+                "before": {
+                    key: (refresh.get("before") or {}).get(key)
+                    for key in ("total", "citationPlaceholders", "bibliographyPlaceholders", "allResolved")
+                },
+                "after": {
+                    key: (refresh.get("after") or {}).get(key)
+                    for key in (
+                        "total",
+                        "citationPlaceholders",
+                        "bibliographyPlaceholders",
+                        "allResolved",
+                        "completed",
+                        "timedOut",
+                        "saveError",
+                    )
+                },
+            }
+
+        return {
+            "success": True,
+            "source": str(source),
+            "output": str(output),
+            "preflight": {
+                "zoteroDataDir": str(data_dir),
+                "zoteroSQLite": str(sqlite_path),
+                "wordIntegrationDLL": str(dll_path),
+                "styleID": args.style_id,
+                "styleFile": str(style_path),
+            },
+            "identity": identity_report,
+            "refresh": refresh_report,
+            "verification": {
+                "fieldCount": field_status["total"],
+                "citationFieldCount": sum(1 for field in fields if field.get("kind") == "citation"),
+                "bibliographyFieldCount": sum(1 for field in fields if field.get("kind") == "bibliography"),
+                "citationPlaceholders": field_status["citationPlaceholders"],
+                "bibliographyPlaceholders": field_status["bibliographyPlaceholders"],
+                "officialRecognizedFieldCount": recognized_count,
+                "styleID": actual_style,
+                "zoteroVersion": zotero_version,
+                "pages": pages,
+                "reopened": True,
+            },
+        }
+    except Exception:
+        if output.exists() and not args.keep_failed:
+            output.unlink()
+        raise
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Native Word-Zotero bridge")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -878,11 +1177,25 @@ def parse_args() -> argparse.Namespace:
     p_list = subparsers.add_parser("list-fields", help="列出文档中的原生 Zotero 字段")
     p_list.add_argument("--doc", required=True, help="目标 Word 文档路径")
 
+    p_doctor = subparsers.add_parser("doctor", help="在副本中预检、修复、官方刷新并验证 Zotero 字段")
+    p_doctor.add_argument("--doc", required=True, help="源 Word 文档路径（不会修改）")
+    p_doctor.add_argument("--output-doc", required=True, help="修复副本路径")
+    p_doctor.add_argument("--style-id", default=DEFAULT_STYLE_ID, help="必须已安装的 Zotero CSL style ID")
+    p_doctor.add_argument("--locale", default="zh-CN", help="Zotero 文档语言")
+    p_doctor.add_argument("--wait-seconds", type=float, default=90.0, help="官方 Refresh 最长等待秒数")
+    p_doctor.add_argument("--no-refresh", action="store_true", help="仅预检和修复，不调用官方 Refresh")
+    p_doctor.add_argument("--overwrite", action="store_true", help="允许覆盖已有输出副本")
+    p_doctor.add_argument("--keep-failed", action="store_true", help="失败时保留输出副本以便诊断")
+    p_doctor.add_argument("--verbose", action="store_true", help="输出逐条身份修复明细")
+
     return parser.parse_args()
 
 
 def main() -> int:
     args = parse_args()
+    if args.command == "doctor":
+        print(json.dumps(run_doctor(args), ensure_ascii=False, indent=2))
+        return 0
     doc_path = normalize_path(args.doc)
 
     if args.command == "probe":

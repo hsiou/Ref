@@ -1,0 +1,605 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.immuni.2023.11.007\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38091995",
+        "source": "MED",
+        "pmid": "38091995",
+        "pmcid": "PMC10872880",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10872880"
+          ]
+        },
+        "doi": "10.1016/j.immuni.2023.11.007",
+        "title": "trans-Endothelial neutrophil migration activates bactericidal function via Piezo1 mechanosensing.",
+        "authorString": "Mukhopadhyay A, Tsukasaki Y, Chan WC, Le JP, Kwok ML, Zhou J, Natarajan V, Mostafazadeh N, Maienschein-Cline M, Papautsky I, Tiruppathi C, Peng Z, Rehman J, Ganesh B, Komarova Y, Malik AB.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Mukhopadhyay A",
+              "lastName": "Mukhopadhyay",
+              "firstName": "Amitabha",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1081-8941"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tsukasaki Y",
+              "lastName": "Tsukasaki",
+              "firstName": "Yoshikazu",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chan WC",
+              "lastName": "Chan",
+              "firstName": "Wan Ching",
+              "initials": "WC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Le JP",
+              "lastName": "Le",
+              "firstName": "Jonathan P",
+              "initials": "JP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kwok ML",
+              "lastName": "Kwok",
+              "firstName": "Man Long",
+              "initials": "ML",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9399-8820"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou J",
+              "lastName": "Zhou",
+              "firstName": "Jian",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Richard and Loan Hill Department of Biomedical Engineering, University of Illinois, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Natarajan V",
+              "lastName": "Natarajan",
+              "firstName": "Viswanathan",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA; Department of Medicine, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mostafazadeh N",
+              "lastName": "Mostafazadeh",
+              "firstName": "Nima",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8578-7129"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Richard and Loan Hill Department of Biomedical Engineering, University of Illinois, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maienschein-Cline M",
+              "lastName": "Maienschein-Cline",
+              "firstName": "Mark",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Informatics Core, Research Resources Center, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Papautsky I",
+              "lastName": "Papautsky",
+              "firstName": "Ian",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Richard and Loan Hill Department of Biomedical Engineering, University of Illinois, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tiruppathi C",
+              "lastName": "Tiruppathi",
+              "firstName": "Chinnaswamy",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peng Z",
+              "lastName": "Peng",
+              "firstName": "Zhangli",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1506-2365"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Richard and Loan Hill Department of Biomedical Engineering, University of Illinois, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rehman J",
+              "lastName": "Rehman",
+              "firstName": "Jalees",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2787-9292"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ganesh B",
+              "lastName": "Ganesh",
+              "firstName": "Balaji",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Flow Cytometry Core, Research Resources Center, University of Illinois College of Medicine, Chicago, IL 60612, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Komarova Y",
+              "lastName": "Komarova",
+              "firstName": "Yulia",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA. Electronic address: ykomarov@uic.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Malik AB",
+              "lastName": "Malik",
+              "firstName": "Asrar B",
+              "initials": "AB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA. Electronic address: abmalik@uic.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8578-7129"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1506-2365"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2787-9292"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9399-8820"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1081-8941"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "57",
+          "journalIssueId": 3694790,
+          "dateOfPublication": "2024 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Immunity",
+            "title": "Immunity",
+            "essn": "1097-4180",
+            "issn": "1074-7613",
+            "isoabbreviation": "Immunity",
+            "nlmid": "9432918"
+          },
+          "printPublicationDate": "2024-01-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "52-67.e10",
+        "abstractText": "The regulation of polymorphonuclear leukocyte (PMN) function by mechanical forces encountered during their migration across restrictive endothelial cell junctions is not well understood. Using genetic, imaging, microfluidic, and in vivo approaches, we demonstrated that the mechanosensor Piezo1 in PMN plasmalemma induced spike-like Ca<sup>2+</sup> signals during trans-endothelial migration. Mechanosensing increased the bactericidal function of PMN entering tissue. Mice in which Piezo1 in PMNs was genetically deleted were defective in clearing bacteria, and their lungs were predisposed to severe infection. Adoptive transfer of Piezo1-activated PMNs into the lungs of Pseudomonas aeruginosa-infected mice or exposing PMNs to defined mechanical forces in microfluidic systems improved bacterial clearance phenotype of PMNs. Piezo1 transduced the mechanical signals activated during transmigration to upregulate nicotinamide adenine dinucleotide phosphate (NADPH) oxidase 4, crucial for the increased PMN bactericidal activity. Thus, Piezo1 mechanosensing of increased PMN tension, while traversing the narrow endothelial adherens junctions, is a central mechanism activating the host-defense function of transmigrating PMNs.",
+        "affiliation": "Department of Pharmacology and Regenerative Medicine and The Center for Lung and Vascular Biology, University of Illinois College of Medicine, Chicago, IL 60612, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NCATS NIH HHS",
+              "acronym": "TR",
+              "grantId": "UL1 TR002003",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL045638",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "P01 HL160469",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R01 HL045638",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL152515",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL162308",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "T32 HL007829",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL149300",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL163978",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "P01 HL060678",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "P01 HL151327",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R01 HL149300",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Lung"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MI",
+                    "qualifierName": "microbiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Membrane"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ion Channels",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Mechanotransduction, Cellular",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Movement"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Blood Bactericidal Activity",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Phagocytosis",
+            "Pneumonia",
+            "Calcium signaling",
+            "neutrophil",
+            "Nox4",
+            "Mechanical Signaling",
+            "Piezo1"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Ion Channels",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Piezo1 protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.immuni.2023.11.007"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10872880"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10872880?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.immuni.2023.11.007"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "39142267",
+              "reference": "Immunity. 2024 Aug 13;57(8):1713-1715. doi: 10.1016/j.immuni.2024.07.008.",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "MED",
+              "id": "39142268",
+              "reference": "Immunity. 2024 Aug 13;57(8):1716-1718. doi: 10.1016/j.immuni.2024.07.012.",
+              "type": "Comment in",
+              "orderIn": 2
+            },
+            {
+              "source": "MED",
+              "id": "39142269",
+              "reference": "Immunity. 2024 Aug 13;57(8):1719-1720. doi: 10.1016/j.immuni.2024.07.015.",
+              "type": "Comment in",
+              "orderIn": 3
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 74,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS1952540",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo",
+            "gen"
+          ]
+        },
+        "dateOfCompletion": "2024-02-01",
+        "dateOfCreation": "2023-12-13",
+        "dateOfRevision": "2025-07-21",
+        "electronicPublicationDate": "2023-12-12",
+        "firstPublicationDate": "2023-12-12",
+        "firstIndexDate": "2023-12-22",
+        "fullTextReceivedDate": "2025-02-05",
+        "embargoDate": "2025-01-09",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

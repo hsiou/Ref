@@ -1,0 +1,255 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.bone.2024.117021\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38253189",
+        "source": "MED",
+        "pmid": "38253189",
+        "doi": "10.1016/j.bone.2024.117021",
+        "title": "Is there a role for N1-N2 neutrophil phenotypes in bone regeneration? A systematic review.",
+        "authorString": "Lu F, Verleg SMNE, Groven RVM, Poeze M, van Griensven M, Blokhuis TJ.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Lu F",
+              "lastName": "Lu",
+              "firstName": "Fangzhou",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0001-3496-4575"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Universiteitssingel 40, 6229 ER Maastricht, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: f.lu@maastrichtuniversity.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Verleg SMNE",
+              "lastName": "Verleg",
+              "firstName": "Samai M N E",
+              "initials": "SMNE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Universiteitssingel 40, 6229 ER Maastricht, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: s.verleg@student.maastrichtuniversity.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Groven RVM",
+              "lastName": "Groven",
+              "firstName": "Rald V M",
+              "initials": "RVM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Universiteitssingel 40, 6229 ER Maastricht, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: r.groven@maastrichtuniversity.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Poeze M",
+              "lastName": "Poeze",
+              "firstName": "Martijn",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: m.poeze@mumc.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Griensven M",
+              "lastName": "van Griensven",
+              "firstName": "Martijn",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5104-9881"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Universiteitssingel 40, 6229 ER Maastricht, the Netherlands. Electronic address: m.vangriensven@maastrichtuniversity.nl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Blokhuis TJ",
+              "lastName": "Blokhuis",
+              "firstName": "Taco J",
+              "initials": "TJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: taco.blokhuis@mumc.nl."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5104-9881"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0001-3496-4575"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "181",
+          "journalIssueId": 3733531,
+          "dateOfPublication": "2024 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Bone",
+            "title": "Bone",
+            "essn": "1873-2763",
+            "issn": "8756-3282",
+            "isoabbreviation": "Bone",
+            "nlmid": "8504048"
+          },
+          "printPublicationDate": "2024-04-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "117021",
+        "abstractText": "<h4>Purpose</h4>This review aims to provide an overview of the multiple functions of neutrophils, with the recognition of the inflammatory (N1) and regenerative (N2) phenotypes, in relation to fracture healing.<h4>Methods</h4>A literature search was performed using the PubMed database. The quality of the articles was evaluated using critical appraisal checklists.<h4>Results</h4>Thirty one studies were included in this review. These studies consistently support that neutrophils exert both beneficial and detrimental effects on bone regeneration, influenced by Tumor Necrosis Factor-α (TNF-α), Interleukin 8 (IL-8), mast cells, and macrophages. The N2 phenotype has recently emerged as one promoter of bone healing. The N1 phenotype has progressively been connected with inflammatory neutrophils during fracture healing.<h4>Conclusions</h4>This review has pinpointed various aspects and mechanisms of neutrophil influence on bone healing. The recognition of N1 and N2 neutrophil phenotypes potentially shed new light on the dynamic shifts taking place within the Fracture Hematoma (FH).",
+        "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Universiteitssingel 40, 6229 ER Maastricht, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, P. Debyelaan 25, 6229 HX Maastricht, the Netherlands. Electronic address: f.lu@maastrichtuniversity.nl.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Systematic Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Bone Regeneration"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Fracture Healing"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phenotype"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Fractures, Bone",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cytokines",
+            "Inflammation",
+            "Bone regeneration",
+            "N1",
+            "N2",
+            "Neutrophil Phenotypes",
+            "Fracture Healing Cascade"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.bone.2024.117021"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 20,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-03-05",
+        "dateOfCreation": "2024-01-22",
+        "dateOfRevision": "2025-07-23",
+        "electronicPublicationDate": "2024-01-20",
+        "firstPublicationDate": "2024-01-20",
+        "firstIndexDate": "2024-01-23",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

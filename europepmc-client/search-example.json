@@ -1,0 +1,466 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:41575444 AND SRC:MED",
+    "internalQuery": "EXT_ID:41575444 AND SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "*",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41575444",
+        "source": "MED",
+        "pmid": "41575444",
+        "pmcid": "PMC12856354",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12856354"
+          ]
+        },
+        "doi": "10.1167/tvst.15.1.29",
+        "title": "Neutrophil Extracellular Trap Components Are Present in the Aqueous Humor of Glaucoma Patients.",
+        "authorString": "Katz EA, Yang Y, Surenkhuu B, Dabre Z, Dammak A, Rao VR, Mun C, Pradeep A, Kim C, Aref AA, Bhat P, de la Cruz J, Kaja S, Jain S.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Katz EA",
+              "lastName": "Katz",
+              "firstName": "Eitan A",
+              "initials": "EA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yang Y",
+              "lastName": "Yang",
+              "firstName": "Yang",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Surenkhuu B",
+              "lastName": "Surenkhuu",
+              "firstName": "Bayasgalan",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dabre Z",
+              "lastName": "Dabre",
+              "firstName": "Zeenal",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dammak A",
+              "lastName": "Dammak",
+              "firstName": "Azza",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ocupharm Group Research, Faculty of Optic and Optometry, Universidad Complutense de Madrid, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Loyola University of Chicago, Department of Ophthalmology, Maywood, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rao VR",
+              "lastName": "Rao",
+              "firstName": "Vidhya R",
+              "initials": "VR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Loyola University of Chicago, Department of Ophthalmology, Maywood, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mun C",
+              "lastName": "Mun",
+              "firstName": "Christine",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pradeep A",
+              "lastName": "Pradeep",
+              "firstName": "Anubhav",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6444-2954"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim C",
+              "lastName": "Kim",
+              "firstName": "Christian",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aref AA",
+              "lastName": "Aref",
+              "firstName": "Ahmad A",
+              "initials": "AA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bhat P",
+              "lastName": "Bhat",
+              "firstName": "Pooja",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "de la Cruz J",
+              "lastName": "de la Cruz",
+              "firstName": "Jose",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaja S",
+              "lastName": "Kaja",
+              "firstName": "Simon",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Loyola University of Chicago, Department of Ophthalmology, Maywood, IL, USA."
+                  },
+                  {
+                    "affiliation": "Loyola University of Chicago, Department of Molecular Pharmacology and Neuroscience, Maywood, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jain S",
+              "lastName": "Jain",
+              "firstName": "Sandeep",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4597-7187"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4597-7187"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6444-2954"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "15",
+          "journalIssueId": 4089526,
+          "dateOfPublication": "2026 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Transl Vis Sci Technol",
+            "title": "Translational vision science & technology",
+            "essn": "2164-2591",
+            "issn": "2164-2591",
+            "isoabbreviation": "Transl Vis Sci Technol",
+            "nlmid": "101595919"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "29",
+        "abstractText": "<h4>Purpose</h4>The purpose of this study was to determine whether neutrophil extracellular trap (NET)-related markers are elevated in the aqueous humor of patients with glaucoma compared with healthy controls.<h4>Methods</h4>We performed a case-control study of patients scheduled to undergo cataract extraction and/or glaucoma surgery from 2020 to 2022.<h4>Results</h4>One hundred seventy-seven eyes were included: 127 were healthy controls, 43 were patients with glaucoma, and 7 were patients with uveitis. Pro-inflammatory markers were elevated in glaucomatous aqueous humor as compared with controls including: interleukin-1β (IL-1β; 1.31 pg/mL, interquartile range [IQR] = 1.87 vs. 1.12 pg/mL, IQR = 0.55, P < 0.0001), interferon gamma-inducible protein 10 (IP-10; 61.4 pg/mL, IQR = 106 vs. 25.9 pg/mL, IQR = 36.4, P = 0.0002), IL-8 (5.46 pg/mL, IQR = 5.10 vs. 2.52 pg/mL, IQR = 2.16, P < 0.0001), neutrophil gelatinase-associated lipocalin (NGAL; 2760 pg/mL, IQR = 4450 vs. 1690 pg/mL, IQR = 1370, P < 0.0001), and eDNA (0.0324 µg/mL, IQR = 0.0400 vs. 0.025 µg/mL, IQR = 0.0120, P < 0.0001). Furthermore, the glaucoma group had higher levels of IgG (3470 ng/mL, IQR = 4130 vs. 2370 ng/mL, IQR = 1800, P < 0.0001), IgA (188 ng/mL, IQR = 315 vs. 84.9 ng/mL, IQR = 198, P = 0.001), and IgM (3.45 ng/mL, IQR = 2.32 vs. 3.00 ng/mL, IQR = 0.880, P = 0.033) within the aqueous humor than the controls.<h4>Conclusions</h4>Multiple levels of the inflammatory pathway are implicated in glaucoma, including inflammatory cytokines (IL-1β), T-cell mediators (IP-10), neutrophil chemoattractant (IL-8), NET-associated molecules (NGAL and eDNA), and the adaptive immune response (immunoglobulins IgM, IgG, and IgA). Findings support further investigation of immunomodulatory approaches to treatment of glaucoma.<h4>Translational relevance</h4>This study looks at the basic inflammatory pathways and biomarkers relevant to glaucoma.",
+        "affiliation": "The University of Illinois at Chicago College of Medicine - Illinois Eye and Ear Infirmary, Chicago, IL, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NEI NIH HHS",
+              "acronym": "EY",
+              "grantId": "R24 EY032440",
+              "orderIn": 0
+            },
+            {
+              "agency": "NEI NIH HHS",
+              "acronym": "EY",
+              "grantId": "P30 EY001792",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Aqueous Humor",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Glaucoma",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Case-Control Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Intraocular Pressure",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Extracellular Traps",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Biomarkers",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Biomarkers",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1167/tvst.15.1.29"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12856354"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12856354?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-06-30",
+        "dateOfCreation": "2026-01-23",
+        "dateOfRevision": "2026-06-30",
+        "firstPublicationDate": "2026-01-01",
+        "firstIndexDate": "2026-01-24",
+        "fullTextReceivedDate": "2026-01-31",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

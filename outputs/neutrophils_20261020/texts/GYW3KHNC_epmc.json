@@ -1,0 +1,265 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1007/s00005-017-0476-4\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "28560557",
+        "source": "MED",
+        "pmid": "28560557",
+        "pmcid": "PMC5767199",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5767199"
+          ]
+        },
+        "doi": "10.1007/s00005-017-0476-4",
+        "title": "Heterogeneity Among Neutrophils.",
+        "authorString": "Garley M, Jabłońska E.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Garley M",
+              "lastName": "Garley",
+              "firstName": "Marzena",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6727-3850"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, Medical University of Bialystok, J. Waszyngtona 15A, 15-269, Białystok, Poland. marzena.garley@umb.edu.pl."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jabłońska E",
+              "lastName": "Jabłońska",
+              "firstName": "Ewa",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7899-7830"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, Medical University of Bialystok, J. Waszyngtona 15A, 15-269, Białystok, Poland."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7899-7830"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6727-3850"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "66",
+          "journalIssueId": 2640812,
+          "dateOfPublication": "2018 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Arch Immunol Ther Exp (Warsz)",
+            "title": "Archivum immunologiae et therapiae experimentalis",
+            "essn": "1661-4917",
+            "issn": "0004-069X",
+            "isoabbreviation": "Arch Immunol Ther Exp (Warsz)",
+            "nlmid": "0114365"
+          },
+          "printPublicationDate": "2018-02-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "21-30",
+        "abstractText": "Neutrophils (PMNs) play a key role in innate defence mechanisms. Generally, PMNs were considered to have a homogeneous population of mature and diversified cells. It seems, however, that their pleiotropic action results from the existence of different subpopulations in this group of cells. There are data that confirm the involvement of PMNs in the direct activation of other cells in non-specific response, as well as specialised cells in specific response. For example, there have been observations of PMNs with different levels of activity in relation to lymphocytes, and a population was identified which had characteristics similar to those of cells which are capable of presenting antigens. There are also reports of PMNs which demonstrate different survival time or capacity for chemotaxis. Other studies suggest that the neutrophil response to Staphylococcus aureus is diverse (not identical among all neutrophil). There are also reports of PMNs with varying activity during inflammation, which might explain many as yet unknown pathophysiological aspects of their hyperreactivity. The functional dualism of PMNs in the course of neoplastic disorders raises a lot of controversy. This paper presents the current state of knowledge of the heterogeneity of PMNs and their potential roles in different stages of disease.",
+        "affiliation": "Department of Immunology, Medical University of Bialystok, J. Waszyngtona 15A, 15-269, Białystok, Poland. marzena.garley@umb.edu.pl.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Staphylococcus aureus",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Staphylococcal Infections",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Biodiversity"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chemotaxis"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Neutrophils",
+            "Heterogeneity",
+            "Populations",
+            "Subpopulations",
+            "Pmns"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1007/s00005-017-0476-4"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5767199"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5767199?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 58,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2018-08-20",
+        "dateOfCreation": "2017-06-01",
+        "dateOfRevision": "2018-11-13",
+        "electronicPublicationDate": "2017-05-30",
+        "firstPublicationDate": "2017-05-30",
+        "firstIndexDate": "2017-05-31",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

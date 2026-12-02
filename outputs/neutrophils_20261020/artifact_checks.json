@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "all_source_items_screened": true,
+    "unique_verified_dois": true,
+    "selection_counts": true,
+    "selection_matches_write_plan": true,
+    "access_limitations_explicit": true,
+    "report_keys_exist_in_source": true,
+    "report_dois_verified": true,
+    "verified_first_authors": true,
+    "intracellular_and_state_boundaries_present": true,
+    "no_unfilled_placeholders": true,
+    "markdown_tables_consistent": true,
+    "fulltext_sources_exist": true
+  },
+  "passed": true,
+  "screened": 45,
+  "included": 22,
+  "included_fulltext": 19,
+  "abstract_only_keys": [
+    "3EIDRXHE",
+    "NT86RKHG",
+    "RXL3UV4I"
+  ],
+  "report_cited_keys": [
+    "2QEGG633",
+    "3EIDRXHE",
+    "5CW49QD8",
+    "8GWB3M4Z",
+    "BJBE5IP4",
+    "CVRG4AIK",
+    "FNXQXQR6",
+    "IVWK5PJB",
+    "J295YGMR",
+    "N3X43ZQ7",
+    "NT86RKHG",
+    "RXL3UV4I",
+    "U4AFT5EN",
+    "WT22K8V2",
+    "WXVQY7GY",
+    "X4XYIFCU"
+  ],
+  "report_cited_dois": 11
+}

@@ -1,0 +1,203 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/biology9020034\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32085405",
+        "source": "MED",
+        "pmid": "32085405",
+        "pmcid": "PMC7168307",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7168307"
+          ]
+        },
+        "doi": "10.3390/biology9020034",
+        "title": "Extracellular Traps: An Ancient Weapon of Multiple Kingdoms.",
+        "authorString": "Neumann A, Brogden G, von Köckritz-Blickwede M.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Neumann A",
+              "lastName": "Neumann",
+              "firstName": "Ariane",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8636-730X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Sciences, Division of Infection Medicine, Lund University, Baravägen 27, 22184 Lund, Sweden."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brogden G",
+              "lastName": "Brogden",
+              "firstName": "Graham",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2306-7932"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Physiological Chemistry, University of Veterinary Medicine Hannover, Buenteweg 17, 30559 Hannover, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "von Köckritz-Blickwede M",
+              "lastName": "von Köckritz-Blickwede",
+              "firstName": "Maren",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Physiological Chemistry, University of Veterinary Medicine Hannover, Buenteweg 17, 30559 Hannover, Germany."
+                  },
+                  {
+                    "affiliation": "Research Center for Emerging Infections and Zoonoses (RIZ), University of Veterinary Medicine Hannover, Bünteweg 17, 30559 Hannover, Germany."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2306-7932"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8636-730X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "9",
+          "journalIssueId": 2909830,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Biology (Basel)",
+            "title": "Biology",
+            "essn": "2079-7737",
+            "issn": "2079-7737",
+            "nlmid": "101587988",
+            "isoabbreviation": "Biology (Basel)"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E34",
+        "abstractText": "The discovery, in 2004, of extracellular traps released by neutrophils has extended our understanding of the mode of action of various innate immune cells. This fascinating discovery demonstrated the extracellular trapping and killing of various pathogens by neutrophils. During the last decade, evidence has accumulated showing that extracellular traps play a crucial role in the defence mechanisms of various cell types present in vertebrates, invertebrates, and plants. The aim of this review is to summarise the relevant literature on the evolutionary history of extracellular traps used as a weapon in various kingdoms of life.",
+        "affiliation": "Department of Clinical Sciences, Division of Infection Medicine, Lund University, Baravägen 27, 22184 Lund, Sweden.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "innate immunity",
+            "Tree of Life",
+            "Neutrophil Extracellular Traps (Nets)",
+            "Defence Mechanism",
+            "Conserved Mechanisms"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.mdpi.com/2079-7737/9/2/34/pdf?version=1582817182"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/biology9020034"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7168307"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7168307?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 40,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2020-02-23",
+        "dateOfRevision": "2020-09-28",
+        "electronicPublicationDate": "2020-02-18",
+        "firstPublicationDate": "2020-02-18",
+        "firstIndexDate": "2020-02-23",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1490 @@
+Talk to your gut: the oral-gut microbiome axis and its
+immunomodulatory role in the etiology of rheumatoid arthritis
+Marines du Teil Espina1,*, Giorgio Gabarrini1,2,*, Hermie J.M. Harmsen1, Johanna Westra3,
+Arie Jan van Winkelhoff1,2, and Jan Maarten van Dijl1,#
+1University of Groningen, University Medical Center Groningen, Department of Medical
+Microbiology, Hanzeplein 1, 9700 RB Groningen, the Netherlands
+2University of Groningen, University Medical Center Groningen, Center for Dentistry and Oral
+Hygiene, Antonius Deusinglaan 1, 9713 AV, Groningen, the Netherlands
+3University of Groningen, University Medical Center Groningen, Department of
+Rheumatology and Clinical Immunology, Hanzeplein 1, 9700 RB Groningen, the
+Netherlands;
+*Both authors contributed equally to this work
+One sentence summary: The microbiome as a driver in rheumatoid arthritis
+Keywords: rheumatoid arthritis, microbiome, autoimmunity, Porphyromonas gingivalis,
+PPAD, neutrophils
+Abstract
+Microbial communities inhabiting the human body, collectively called the microbiome, are
+critical modulators of immunity. This notion is underpinned by associations between changes
+in the microbiome and particular autoimmune disorders. Specifically, in rheumatoid arthritis,
+one of the most frequently occurring autoimmune disorders worldwide, changes in the oral
+#Corresponding author: J.M. van Dijl, Department of Medical Microbiology, University of Groningen, University Medical Center Groningen, Hanzeplein 1, P.O. box 30001, 9700 RB Groningen, the Netherlands, tel. +31-50-3615187, E-mail: j.m.van.dijl01@umcg.nl
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+and gut microbiomes have been implicated in the loss of tolerance against self-antigens and
+in increased inflammatory events promoting the damage of joints. In the present review, we
+highlight recently gained insights in the roles of microbes in the etiology of rheumatoid
+arthritis. In addition, we address important immunomodulatory processes, including biofilm
+formation and neutrophil function, which have been implicated in host-microbe interactions
+relevant for rheumatoid arthritis. Lastly, we present recent advances in the development and
+evaluation of emerging microbiome-based therapeutic approaches. Altogether, we conclude
+that the key to uncovering the etiopathogenesis of rheumatoid arthritis will lie in the
+immunomodulatory functions of the oral and gut microbiomes.
+Introduction
+The many trillions of microbes we harbor in our bodies are not pure spectators. Indeed, they
+play a fundamental role in shaping our immune system and metabolism as has become
+increasingly evident in recent years (Cho & Blaser, 2012; Belkaid & Hand, 2014; Muszer et
+al., 2015; Lynch & Pedersen, 2016; Levy et al., 2017). These microbes, which altogether
+constitute our microbiome, are located in the gastrointestinal tract, the nose, the oral cavity,
+the skin, the vagina, and, to a lesser extent, the lungs (Cho & Blaser, 2012; Muszer et al.,
+2015). Interestingly, compositional changes of the microbiome, altogether categorized as
+dysbiosis (Cho & Blaser, 2012), have been associated with a broad range of diseases
+including metabolic and autoimmune disorders (Cho & Blaser, 2012; Muszer et al., 2015;
+Levy et al., 2017). Since then, efforts have been made to define a “healthy microbiome”, but
+only as of late, with the use of sophisticated sequencing technologies and computational
+methods for data analysis, bountiful progress has been made in this field (Manor et al., 2014;
+Wang et al., 2015). One important example of this progress is the Human Microbiome
+Project (Turnbaugh et al., 2007; Human Microbiome Project Consortium, 2012; Lloyd-Price
+et al., 2017), implemented by the US National Institutes of Health. The large-scale high
+throughput analyses performed in this project yielded over 350 papers providing important
+clues on how the microbiome and its expressed genes play a role in health and disease
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+(Muszer et al., 2015). Dysbiotic conditions have therefore been the subject of critical studies,
+especially to uncover factors leading to this unbalance of the complex status quo in which
+microbial communities interact within and with the human body. Factors altering microbial
+homeostasis include the use of antibiotics and other drugs, changes in diet patterns,
+elimination of constitutive nematodes, the introduction of a new microbial actor, and ageing
+(Cho & Blaser, 2012; Belkaid & Hand, 2014; Lynch & Pedersen, 2016; Levy et al., 2017;
+Buford, 2017; Imhann et al., 2017; Maier et al., 2018).
+Intriguingly, despite the associations between microbiome and autoimmunity, the tissue
+targeted by autoimmune disorders is often not the same tissue where the microbiome is
+thought to exert its pathogenic role (Brusca et al., 2014; Chen et al., 2017). This is clearly
+exemplified by rheumatoid arthritis (RA), one of the most prevalent autoimmune diseases,
+affecting approximately 1% of the human population (Potempa et al., 2017). RA thus
+contributes significantly to the global morbidity and mortality and, according to the
+allegations of its increasingly higher incidence among the elderly population (Tutuncu &
+Kavanaugh, 2007; Kato et al., 2017), it is a major threat to healthy ageing (Janssen et al.,
+2013; van Onna & Boonen, 2016). RA is characterized by a persistent synovial inflammation,
+which ultimately results in articular cartilage and bone damage (McInnes & Schett, 2011).
+Recent models have implicated the involvement of loss of tolerance toward citrullinated
+proteins in RA development (de Smit et al., 2011; Quirke et al., 2014; Darrah & Andrade,
+2017). Citrullination is a post-translational protein modification involving the transformation of
+a positively charged arginine residue into a neutral citrulline residue (de Smit et al., 2011).
+This reaction is catalyzed by peptidylarginine deiminase (PAD) enzymes, which are
+extremely well conserved among mammals (Gabarrini et al., 2015). Of note, human PAD
+enzymes regulate, in a variety of cells and tissues, important processes such as apoptosis,
+inflammatory immune responses, and the formation of rigid structures like skin or myelin
+sheaths (Mangat et al., 2010; Wegner et al., 2010; Witalison et al., 2015). Consistent with
+RA etiological models, in the majority of predisposed subjects, the presence of citrullinated
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+proteins gives rise to specific autoantibodies called anti-citrullinated protein antibodies
+(ACPAs) (Pischon et al., 2008; Detert et al., 2010; Quirke et al., 2014). Remarkably, ACPAs
+have a specificity of 95% and are 68% sensitive for RA (Avouac et al., 2006; Nishimura et
+al., 2007). These auto-antibodies can be detected years before the appearance of clinical
+symptoms (Arkema et al., 2013). Moreover, their serum levels strongly correlate with
+disease severity, hinting at a possible role in the progression of the disease (Koziel et al.,
+2014).
+The etiology of RA is still not fully understood but, among its potential causes, certain
+genetic factors were shown to strongly correlate with the disease. Particularly, the major
+histocompatibility complex (HLA)-DRB1 locus is one of the most well-established genetic risk
+factors associated with RA and ACPAs (McInnes & Schett, 2011). Specifically, alleles coding
+for a five amino acid sequence called shared epitope, which is present in the HLA-DRB1
+region, are carried by 80% of ACPA+ RA patients (Huizinga et al., 2005) and correlate with
+disease activity and mortality (Farragher et al., 2008; Nagafuchi et al., 2016) (Fig. 1). The
+shared epitope appears to favor the binding of citrulline-containing peptides during HLA
+presentation when compared to their non-citrullinated counterparts, although this hypothesis
+seems to be applicable only to certain shared epitope alleles such as HLA-DRB1*04:01,
+*04:04 and *04:05 (Kampstra et al., 2016; Scally et al., 2017). Nevertheless, it appears that
+the genetic component is only one of the many RA-contributing factors. Specifically,
+environmental ones have always attracted great attention for multiple reasons. In particular,
+it is noteworthy that the genetic component is not sufficient to explain the recent increase in
+RA prevalence among the population (Myasoedova et al., 2010). An additional, more
+intuitive, reason is that not every individual carrying the alleles implicated in RA susceptibility
+develops RA (Holoshitz, 2013). Important clues for the identification of environmental
+triggers of RA were provided in the beginning of the 20th century, when treatment of
+periodontal infections were proven to ameliorate symptoms of patients with rheumatoid
+arthritis (Sturridge, 1918). Since then, it has become increasingly more evident that oral
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+health and especially the oral microbiome significantly influence the progression of RA
+(Diamanti et al., 2016; Potempa et al., 2017). Studies consistent with this line of thought
+revealed another, less apparent, actor playing a role in the pathogenesis of RA: the gut
+microbiome (Scher et al., 2016a) (Fig. 1). Indeed, Zhang et al. recently analyzed the
+microbiome composition of fecal, dental, and salivary samples of RA patients, showing that
+both the oral and gut microbiomes were dysbiotic compared to the ones of healthy
+individuals (Zhang et al., 2015). Strikingly, the dysbiotic characteristics were shown to be
+partially resolved after RA treatment, which implied an interplay between RA and the oral-gut
+axis (Zhang et al., 2015). Understanding the role of the microbiome in RA is therefore
+essential to fully understand the etiopathological landscape of RA. Additionally, this insight
+might also be useful in understanding similar, related, autoimmune diseases such as
+systemic lupus erythematosus (SLE) (de Oliveira et al., 2017). In this review, we discuss the
+most relevant findings on how the interplay of both the oral and gut microbiomes with the
+host mediate RA onset, focusing on recently proposed factors such as biofilms and
+neutrophil function. Lastly, we will address how this information could eventually lead to the
+identification of potentially druggable targets for a microbiome-based therapeutic
+management of RA and other autoimmune diseases.
+Oral microbiome, periodontitis and RA
+Oral health has been clinically associated with autoimmune diseases in a number of
+epidemiological studies (Mercado et al., 2000; Pischon et al., 2008; de Pablo et al., 2008; de
+Smit et al., 2012; Correa et al., 2017; Rusthen et al., 2017) (Tables 1 and 2). An important
+example of this is the correlation between RA and periodontitis, which is a chronic
+inflammatory disorder affecting the periodontium, the tissue supporting the teeth (Mercado et
+al., 2000). Periodontitis is a major cause of tooth-loss and one of the most widespread
+diseases in the world, with an incidence of roughly 11% in the human population (Potempa
+et al., 2017), although the disease affects between 10 to 57% of different populations
+worldwide, depending on severity, socio-economic status, and oral hygiene (Rylev & Kilian,
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+2008). As mentioned, a recent cause of concern for this disease is its long-known correlation
+with RA (Pischon et al., 2008; de Pablo et al., 2008). It has been reported, in fact, that
+periodontitis patients have twice the chance of contracting rheumatoid arthritis and RA
+patients are twice as likely to become edentulous (Kasser et al., 1997; Mercado et al., 2000;
+Mercado et al., 2001; Pischon et al., 2008; Dissick et al., 2010). Additionally, treatment of
+periodontitis has been shown to ameliorate symptoms of rheumatoid arthritis and vice versa
+(Ribeiro et al., 2005; Al-Katma et al., 2007; Pers et al., 2008; Ortiz et al., 2009), and the
+citrullinome of periodontopathic conditions mirrors the one of the arthritic inflamed joint
+(Konig et al., 2016). However, the molecular mechanism behind this association has not yet
+been elucidated. Nevertheless, strong evidence suggests that RA autoimmunity is triggered
+or enhanced by specific oral bacteria that are causatives of periodontal disease (Wegner et
+al., 2010; Hitchon & El-Gabalawy, 2011; de Smit et al., 2012; Maresz et al., 2013; Konig et
+al., 2016). The Gram-negative bacterium Porphyromonas gingivalis is the main suspect in
+the association between periodontitis and RA (Janssen et al., 2013). This was firstly due to
+the fact that antibody responses against P. gingivalis and specific P. gingivalis virulence
+factors appeared to correlate with RA severity and ACPA levels (Tolo & Jorkjend, 1990;
+Hitchon et al., 2010; Kharlamova et al., 2016), even more strongly than with smoking, a well
+known RA risk factor (Kharlamova et al., 2016). Secondly, in more recent times, a peculiar
+P. gingivalis enzyme has been hailed as the lynchpin of the link between periodontitis and
+RA (Rosenstein et al., 2004). This protein is the PAD enzyme of P. gingivalis (PPAD), the
+only thus far reported PAD enzyme produced by a human pathogen (Gabarrini et al., 2015;
+Gabarrini et al., 2018a; Gabarrini et al., 2018b). Antibodies against PPAD, in fact, have been
+shown to correlate with RA in several studies (Quirke et al., 2014; Shimada et al., 2016).
+Albeit contradicting observations have been made (Konig et al., 2015; Zhang et al., 2015),
+PPAD involvement in RA development was implied by experimental studies in RA murine
+models (Maresz et al., 2013; Gully et al., 2014). In these studies, either genetically
+engineered PPAD-deficient P. gingivalis mutants or the wild-type strains were used to infect
+mice in which arthritis was experimentally induced. A higher autoantibody production as well
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+as higher joint damage were observed in mice infected with the wild-type strain compared to
+the ones infected with PPAD-deficient mutants, suggesting a role for PPAD in the
+exacerbation of RA. This bacterial enzyme is evolutionary unrelated to mammalian PADs,
+but it nonetheless shares with this group of eukaryotic enzymes the catalytic function (Koziel
+et al., 2014). Of note, PPAD is purported to play a role in RA etiology with two potential
+mechanisms. The first one requires the proteolytic activity of a specific class of highly
+efficient proteases secreted by P. gingivalis, named arginine-gingipains, which were shown
+to be necessary for α-enolase citrullination (Wegner et al., 2010). In vitro experiments
+showed that cleavage of host proteins by gingipains, in fact, exposes carboxyl-terminal
+arginine residues, which are the preferential targets of PPAD (McGraw et al., 1999; Wegner
+et al., 2010). This unique mode of citrullination of cleaved peptides may be the basis of the
+generation of so-called neo-epitopes at sites where PPAD activity has been suggested, such
+as the sites of infection or even distant periodontal tissues (Laugisch et al., 2016). Neo
+epitopes are epitopes to which immune tolerance has not yet been developed, consequently
+triggering an autoimmune response (Wegner et al., 2010) (Fig. 2). The second mechanism
+involves molecular mimicry (Fig. 2). It has been shown, in fact, that autoantibodies directed
+against the immunodominant epitope of human citrullinated α-enolase cross-react with P.
+gingivalis citrullinated α-enolase (Lundberg et al., 2008). These observations were further
+confirmed by Li et al., who additionally identified six P. gingivalis citrullinated peptides
+recognized by RA-derived ACPAs (Li et al., 2016). Besides the hypotheses proposing a
+causative relationship between PPAD production and RA autoimmunity, however, other oral
+microbiome-driven mechanisms mediating loss of tolerance against citrullinated proteins
+have been proposed. The first is enhanced human PAD-mediated citrullination (Maresz et
+al., 2013). Inflammatory processes that can be triggered by microbial events, in fact, have
+been known to involve PAD-mediated citrullination. In the case of chronic inflammations,
+such as periodontitis, continuous PAD activation might lead to an enhanced citrullination
+burden and, potentially, autoimmunity (Nesse et al., 2012; Valesini et al., 2015) (Fig. 2).
+Dysbiosis is therefore considered to be a critical driver for the perpetuation of inflammatory
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+statuses and break in tolerance against citrullinated proteins (Darveau et al., 2012; Holers,
+2013). Interestingly, P. gingivalis, albeit underrepresented in the periodontal oral
+microbiome, appears to be capable of causing inflammatory responses by orchestrating oral
+dysbiosis (Hajishengallis et al., 2012; Maekawa et al., 2014). This peculiar feat, which placed
+P. gingivalis in the limelight as a “keystone pathogen”, creates a suitable environment for
+dysbiotic bacteria to persist, aggravating the loop between oral dysbiosis and inflammation
+(Hajishengallis et al., 2012) (Fig. 2).
+Besides a direct or indirect modulation of citrullination, the oral microbiome influences other
+processes, mainly involving the T cell-mediated adaptive immunity, that have been
+correlated with chronic inflammation and bone damage in the RA joints (Noack & Miossec,
+2014; de Vries et al., 2017). Specifically, T helper 17 (Th17) cells, a subset of CD4+ T cells
+normally produced against bacterial or fungal infections, have been associated with joint
+damage via mechanisms such as overproduction of the proinflammatory cytokines IL-17A,
+IL-17F, and IL-22, cross-reactivity with joint-derived antigens, or migration to the joints,
+where increased osteoclast activation mediates bone resorption (Sato et al., 2006; Hot et al.,
+2011; Zhao et al., 2013; Rogier et al., 2015). These pathological Th17 cells can be produced
+in the oral cavity in response to certain periodontal pathogens (Moutsopoulos et al., 2012; de
+Aquino et al., 2014; Tsukasaki et al., 2018). Accordingly, Th17 cells and Th17-related
+cytokines are often observed in ex vivo gingival tissue samples of periodontitis patients
+(Moutsopoulos et al., 2012). Additionally, a recent study using a periodontitis mouse model
+was characterized by accumulation of, among CD4+ T cell subsets, only Th17 cells. This
+accumulation was reverted after administration of antibiotics, corroborating the hypothesized
+role of the oral microbiome in the production of Th17 cells and their ensuing responses
+(Tsukasaki et al., 2018). Accordingly, P. gingivalis was shown to specifically induce the
+production of Th17-related cytokines in vitro, a mechanism that involved gingipain
+degradation of specific cytokine mediators that favored Th17 responses (Moutsopoulos et
+al., 2012). Moreover, it was later confirmed in collagen-induced arthritis (CIA) mice, that
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+induction of periodontitis by P. gingivalis and another Gram-negative bacterium, Prevotella
+nigrescens, resulted in increased presence of Th17 cells in lymph nodes draining arthritic
+joints, and in aggravation of arthritic symptoms (de Aquino et al., 2014). The mechanisms by
+which Th17 responses are enhanced by these two oral pathogens involved IL-1 activity and
+the activation of antigen-presenting cells via Toll Like Receptor 2 (de Aquino et al., 2014).
+Additional, less explored, mechanisms underlying the interplay of P. gingivalis and RA
+etiology are further detailed in particular dedicated sections of this review.
+In recent years, studies investigating RA pathogenesis have implicated other periodontal
+pathogens aside from P. gingivalis in this disease. Schwenzer et al. demonstrated that the
+serological response against Prevotella intermedia in RA patients was associated with a
+novel ACPA directed against cCK13‐1, a newly discovered citrullinated peptide of
+cytokeratin 13, found in the periodontium (Schwenzer et al., 2017). Interestingly, unlike other
+ACPAs, this autoantibody did not correlate with a serological response against P. gingivalis,
+suggesting that ACPAs with different specificities might arise from responses to different oral
+periodontal pathogens (Schwenzer et al., 2017).
+Another study, has recently implicated the Gram-negative bacterium Aggregatibacter
+actinomycetemcomitans in the etiology of RA through the enhancement of citrullination
+(Konig et al., 2016). The mechanism behind this purported association appears to depend
+on the pore-forming leukotoxin of A. actinomycetemcomitans, LtxA. Upon a lytic stimulus
+from this toxin, destruction of the neutrophil membrane occurs, thus releasing human PADs
+and leading to hypercitrullination (Hajishengallis et al., 2012) (Fig. 2). A correlation between
+LtxA and RA was further demonstrated, as anti-LtxA antibodies were associated with ACPA
+serum titers in RA patients. The biomolecular rationale behind this mechanism is further
+explained in the “Neutrophils and RA pathogenesis” section below.
+Aside from the aforementioned studies, which have investigated the involvement of specific
+oral species in RA etiopathogenesis, efforts have been made to analyze the oral microbiome
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+composition in RA patients. Scher et al. 2012 analyzed the microbial composition of
+rheumatoid arthritis and control patients with and without periodontitis. New-onset RA
+patients (NORA), chronic RA (CRA) patients, and healthy control volunteers were included in
+this study, in order to pinpoint specific bacteria that are associated with different stages of
+RA progression. Among all groups analyzed, NORA patients exhibited high incidence of
+advanced periodontal disease. Intriguingly, the microbial richness and composition did not
+show a significant variation among all groups with a similar periodontitis status (Scher et al.,
+2012). However, two taxa of Gram-negative bacteria were exclusively found in NORA
+patients irrespective of periodontal disease, namely Prevotella spp. and Leptotrichia spp.
+(Scher et al., 2012). Moreover, ACPA levels were positively associated with the presence
+and abundance of yet another Gram-negative bacterium, Anaeroglobus geminatus,
+indicating a possible role of this bacterium in RA initiation. An unexpected finding was that
+presence and abundance of P. gingivalis was not positively associated with RA or with
+ACPA serum titers, but only with periodontitis severity (Scher et al., 2012).
+Zhang et al. 2015, on the other hand, analyzed fecal, dental and salivary samples of RA
+patients observing a dysbiotic gut and oral microbiota compared to healthy individuals.
+Particular attention was given to Gram-negative bacterial Haemophilus species, which were
+underrepresented in the oral and gut compartments of RA patients and which negatively
+correlated with autoantibodies related to RA (Zhang et al., 2015). In contrast, the Gram
+positive Lactobacillus salivarus was overrepresented in all body sites tested of RA patients
+and positively correlated with disease activity (Zhang et al., 2015). Lopez-Oliva et al. also
+analyzed the oral microbiome composition in periodontally healthy individuals with or without
+RA. Similarly to Zhang et al., the study showed that the microbiome of RA patients is
+enriched for certain Gram-negative species with proinflammatory capacity including
+Prevotella spp. and, similarly to Scher et al., Leptotrichia spp., suggesting a possible role for
+these two bacteria in the initiation of RA (Scher et al., 2012; Lopez-Oliva et al., 2018).
+Additionally, the Gram-positive Cryptobacterium curtum was identified as the predominant
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+species in the microbiome of RA patients (Lopez-Oliva et al., 2018). This is of interest
+particularly due to C. curtum‟s capability of citrullinating free arginine through the arginine
+deiminase pathway, albeit ACPAs target citrullinated proteins and not free citrulline.
+Another recent study (Mikuls et al., 2018) investigated the subgingival microbiome of RA
+patients using as control the microbiome of osteoarthritis (OA) patients, in order to pinpoint
+specific correlations with the autoimmune side of rheumatoid arthritis. Interestingly, after
+taking the periodontal status into account, no robust microbial fingerprint was found for RA
+when compared to OA (Mikuls et al., 2018). Remarkably, in contrast with previous studies,
+no correlation was observed between serum ACPA levels and abundance of bacteria that
+have been associated with RA, such as P. gingivalis, A. germinatus, Haemophilus, or
+Aggregatibacter (Mikuls et al., 2018). Additionally, an under-representation of
+Peptostreptococcus, Porphyromonas, Prevotella and Treponema species was observed in
+RA patients with periodontitis compared to OA patients with periodontitis. Of note, early RA
+patients also presented an under-representation of Prevotella and Porphyromonas species
+in the microbiome of their lung, which has recently emerged as another important extra
+articular site where RA autoimmunity may develop (Scher et al., 2016b). It must be noted
+that all the aforementioned metagenomic studies are correlational and therefore do not
+necessarily imply involvement of specific bacteria in the causation of a disease. Moreover,
+abundance of a microbe does not always correlate with the serological host response (de
+Smit et al., 2012), a factor known to have implications in ACPA formation and RA (de Smit et
+al., 2012; Li et al., 2016; Schwenzer et al., 2017). The results of these studies, however,
+albeit not giving insights into the mechanisms behind the pathogenesis of RA, might lead to
+advancements in diagnosis and prognosis of this disease.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Oral biofilms and their role in inflammatory responses
+One of the factors leading to chronic inflammation in periodontitis is the dental biofilm, which
+consists of highly complex, organized, and dynamic microbial communities that acquire in
+this way resistance to environmental stresses, including antibiotics (Zijnge et al., 2010;
+Kostakioti et al., 2013; Sintim & Gursoy, 2016) (Fig. 3). For this reason, biofilms have been
+studied thoroughly by the medical community. However, direct correlations between biofilms
+and autoimmune disorders have not yet been examined extensively. Nevertheless, in recent
+years, studies showed the immuno-modulating properties of specific biofilm mediators
+responsible for biofilm formation. Some of such mediators are called autoinducers, the most
+conserved signaling molecules that allow “communication” among bacteria in an
+interconnecting process known as quorum sensing (Kostakioti et al., 2013). Specifically, the
+quorum sensing molecule autoinducer 2 (AI-2), which can be secreted and sensed by both
+Gram-positive and Gram-negative bacteria, has been shown to mediate the virulence and
+biofilm formation of periodontal pathogens (Kolenbrander et al., 2010). Moreover, the
+involvement of AI-2 in inflammation processes was recently demonstrated by Zargar et al.,
+who analyzed the transcriptome of human intestinal epithelial cells (IECs) when exposed to
+proteins secreted by two strains of non-pathogenic Escherichia coli that differ mainly in their
+production of AI-2. The differential inflammatory response of the IECs prompted the authors
+to study the specific role of AI-2 by stimulating these cells with synthetic AI-2 (Zargar et al.,
+2015). Their results suggest that IECs are able to alter the transcription of immune
+mediators, such as the neutrophil-recruiting interleukin 8 (IL-8), when faced with quorum
+sensing molecules. Moreover, in the case of RA and its alleged relationship with
+periodontitis, AI-2 molecules have been demonstrated to mediate oral biofilm formation
+(Sintim & Gursoy, 2016). Furthermore, AI-2 molecules were found to be expressed by
+periodontal pathogens, such as P. gingivalis (Chung et al., 2001; Fong et al., 2001),
+belonging to one of the nine taxa composing the main core of dental biofilms, termed
+hedgehog structure (Kriebel et al., 2018). Of note, this bacterium has been found capable of
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+inducing secretion of IL-8 in oral epithelial cells (Yee et al., 2014). This observation is
+apparently supported by the finding that addition to oral bacteria of the “red complex”, a
+group of bacteria comprising P. gingivalis, Tannerella forsythia, and Treponema denticola,
+can increase the IL-8 production in oral epithelial cells (Belibasakis et al., 2013; Zargar et al.,
+2015). Taken together, these results suggest that quorum sensing signaling molecules
+released by P. gingivalis might lead to an inflammatory response in the oral cavity, as
+schematically represented in Figure 2. As biofilms have been proven to represent
+inflammation-causing etiological factors of periodontitis, studies delving deeper into this topic
+might also help widening our understanding of the periodontal field and potentially
+inflammation-driven autoimmunity.
+Neutrophils and RA pathogenesis
+Another suggested oral microbiome-mediated mechanism potentially contributing to
+autoimmunity involves neutrophils. Neutrophils act as a first line of defense in periodontal
+diseases and are important regulators of both innate and adaptive immunity. Aberrant
+neutrophil functions have recently emerged as actors in the initiation and pathogenesis of
+autoimmune diseases, such as SLE and RA (Nemeth & Mocsai, 2012; Wright et al., 2014).
+In SLE, neutrophils exhibit impaired phagocytosis, have a tendency to form aggregates,
+display an elevated apoptotic behavior and an increased activation state mediated by
+nucleosomes (Abramson et al., 1983; Wu et al., 2013). Similarly, in RA, an increased
+recruitment and activation of neutrophils in synovial fluid can be observed in the early stages
+of the disease (Kaplan, 2013). A similar neutrophil phenotype is present in periodontitis
+where it has been suggested that neutrophils are key players in the initiation and
+perpetuation of the inflammation of gingival tissue (Lakschevitz et al., 2013). Interestingly,
+one important neutrophilic mechanism, which was recently strongly correlated with
+autoimmunity in SLE and RA, is the production of neutrophil extracellular traps (NETs), a
+process also known as NETosis. The NETosis mechanism involves the release, after the
+lysis of a neutrophil, of decondensed chromatin with, bound to it, a variety of proteins such
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+as histones and antimicrobial peptides, forming traps for targeted microorganisms (Wright et
+al., 2014). One essential step in NETosis is the citrullination of nuclear proteins such as
+histones (specifically H2A, H3, and H4) by the PAD4 enzyme, which is abundantly
+expressed in neutrophils (Nakashima et al., 2002) (Fig. 4). Notably, in healthy individuals,
+NETs are cleared after they have performed their extracellular killing function. The clearance
+of NETs is known to be performed by extracellular DNAse I and by macrophages, which can
+engulf and digest NETs (Hakkim et al., 2010; Farrera & Fadeel, 2013). This function might
+be fundamental, considering that release into the extracellular environment of NET
+components, such as citrullinated proteins and DNA, might create a potential new source of
+autoantigens in genetically susceptible hosts, thereby potentially contributing to autoimmune
+diseases (Khandpur et al., 2013) (Fig. 2). In fact, autoantibodies against citrullinated histone
+H4, H2A and H2B are commonly found in RA patients (Pratesi et al., 2014; Corsiero et al.,
+2016). Moreover, incomplete clearance of NETs, coupled with chronic inflammation, has
+already been correlated with initiation and/or development of autoimmune responses toward
+DNA and citrullinated proteins (Hakkim et al., 2010; Radic, 2014). Additionally, aside from an
+incomplete clearance of NETs, another reported factor leading to the production of
+autoantibodies against intracellular antigens is enhanced NETosis (Khandpur et al., 2013).
+Examples of the effects of these two aberrant NETosis events may be encountered in SLE
+and RA. In SLE, incomplete clearance of NETs has been observed, potentially due to the
+presence of DNAse I inhibitors or anti-NET antibodies that prevent DNAse I to break down
+NETs (Hakkim et al., 2010). In contrast, enhanced NETosis was observed in the synovial
+fluid of RA patients (Khandpur et al., 2013). Both events are likely to result in a constant
+stimulation of the immune system leading to autoantibody production (Wright et al., 2014).
+While these findings suggest that neutrophils are essential players in the pathogenesis of
+periodontitis and RA, several studies investigated the relation of these cells to the oral
+microbiome (Uriarte et al., 2016). This was especially due to the fact that specific members
+of this microbiota, such as A. actinomycetemcomitans and P. gingivalis, are able to mediate
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+immune mechanisms relevant for RA (Konig et al., 2016). One of such mechanisms is the
+aforementioned hypercitrullination (Romero et al., 2013). This relates to the fact that human
+PADs require calcium cations to perform their citrullinating function (Darrah & Andrade,
+2017). Consequently, when human PADs are released into the calcium-rich extracellular
+space after a NETosis event, they will tend to exert an increased and aberrant citrullinating
+function (Romero et al., 2013; Darrah & Andrade, 2017). A particular mechanism for the
+release of PADs in the Ca2+-rich extracellular milieu is observed in a study of A.
+actinomycetemcomitans, in which the bacterial toxin LtxA was shown to cause membrane
+lysis, potentially leading to the hypercitrullination scenario observed during NETosis (Konig
+et al., 2016) (Fig. 2). P. gingivalis lipopolysaccharide, on the other hand, was shown to inhibit
+apoptosis of neutrophils (Murray & Wilton, 2003) and increase epithelial secretion of IL-8
+(Yee et al., 2014), an act that stimulates neutrophil migration towards the periodontal tissue
+and into the gingival crevice (Fig. 2). These events are of particular interest, since lifespan
+prolongation and increased migratory behavior of neutrophils can lead to an augmented and
+persistent immune response, which is the ideal condition for the onset of an autoimmune
+reaction. An additional piece of evidence for the relation between oral microbiome,
+neutrophils, and RA is given by several observations showing that neutrophils, in periodontal
+pockets, employ mainly NETosis as a defense mechanism against periodontal pathogens
+(Delbosc et al., 2011; Kaplan, 2013; White et al., 2016). Clearly, since the molecular
+background of NET formation is still largely unknown, many possible hypotheses on the
+roles of this process remain to be evaluated, especially in vivo where the interplay between
+multi-species biofilms and the host can lead to the biological outcomes observed in
+autoinflammatory diseases.
+Microbial translocation to the joints
+The oral cavity is not the only location where oral bacteria, and especially P. gingivalis, have
+been thought to exert a pathogenic activity. Translocation of oral bacteria to other body
+compartments has been evidenced as well (Aagaard et al., 2014; Blanc et al., 2015; Gao et
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+al., 2016; Mougeot et al., 2017). While the mechanisms used by these bacteria, or their
+components, to reach distant locations in the body have not been completely elucidated,
+several hypotheses have been postulated. For instance, a direct entry of oral bacteria into
+the bloodstream has been proven during common dental practices, such as teeth brushing,
+flushing, and mastication (Li et al., 2000; Parahitiyawa et al., 2009). This entry mechanism
+seems to be enhanced under inflammatory conditions, such as periodontitis, due to higher
+proliferation and dilation of the periodontal vasculature. A recent study showed that oral
+bacteria could be found in the liver and spleen of mice with experimentally induced
+periodontitis. Notably, this bacterial translocation stopped after tooth removal and healing of
+gingival tissues, suggesting that periodontal bacteria can disseminate during breakdown of
+the oral barrier (Tsukasaki et al., 2018). Another proposed mechanism of bacterial
+translocation is the use of host cells as a „Trojan horse‟ (Hajishengallis, 2015). P. gingivalis,
+in fact, is known to survive intracellularly within several cell types, such as macrophages and
+dendritic cells, both of which can subsequently enter the blood stream and have the potential
+to disseminate bacteria throughout the body (Singh et al., 2011; Carrion et al., 2012).
+Microbial translocation is of interest in the context of RA, due to the fact that immune
+activation mechanisms and local inflammation could occur in response to the presence of
+oral bacteria or their components in the synovial joints (Farquharson et al., 2012;
+Chukkapalli et al., 2016) (Fig. 1). Corroborating this hypothesis, several studies have
+demonstrated the presence of P. gingivalis, P. intermedia and F. nucleatum DNA in the
+synovial fluid of RA patients with periodontitis (Martinez-Martinez et al., 2009; Temoin et al.,
+2012; Totaro et al., 2013). P. gingivalis DNA has also been found in the joints of a murine
+collagen-induced arthritis model infected with “red complex” bacteria. Perhaps more
+remarkably, the presence of DNA of oral bacteria in the synovial joints was found to
+associate with arthritis exacerbation (Chukkapalli et al., 2016). Although translocation of
+viable oral bacterial cells to the joint compartment of RA patients appears to be plausible, as
+shown for atherosclerotic plaques (Kozarov et al., 2005), transport of bacterial components
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+is a more supported hypothesis to explain the presence of genetic material of P. gingivalis
+and other oral bacteria in the joints of RA patients (Martinez-Martinez et al., 2009).
+The influence of the oral microbiome on the gut in the context of RA
+Albeit infrequently, oral bacteria have been implicated in non-oral infections, among them
+intra-abdominal and intra-cranial sites, the appendix, and the lungs (van Winkelhoff & Slots,
+1999). In particular, mobilization of bacteria from the oral compartment to distant
+physiological sites may involve the gastrointestinal tract, as humans continuously swallow
+oral bacteria (Arimatsu et al., 2014; Nakajima et al., 2015; Flynn et al., 2016). This view is
+supported by the incidental detection of oral bacterial DNA in human feces samples
+(Harmsen HMJ, unpublished observations). In recent years, the impact of the oral
+microbiome on the gut microbial composition has been investigated in several disease
+scenarios. Intriguingly, oral bacteria, including P. gingivalis, A. actinomycetemcomitans, and
+Fusobacterium spp. have been implicated in several gastrointestinal diseases including
+pancreatic and colorectal cancer (CRC) (Klimesova et al., 2018). Moreover, Atarashi et al.,
+showed in germ-free mice that oral bacteria are capable of colonizing the gut, causing
+chronic inflammatory reactions in predisposed hosts (Atarashi et al., 2017). In the case of P.
+gingivalis, however, Geva-Zatorsky et al. recently suggested that this bacterium is not
+capable of colonizing the gut of germ-free mice since it could not be cultured from the feces
+of these mice (Geva-Zatorsky et al., 2017). Nonetheless, there is a possibility that this
+bacterium could remain viable during its passage through the acidic environment of the
+stomach due to its strong resistance to acid (Sato et al., 2017) and therefore, under proper
+conditions, potentially establishes a foothold in the human intestine. Interestingly, oral
+administration of P. gingivalis had significant repercussions on the bacterial composition of
+the gut, specifically decreasing the proportion of Bacteroidetes and increasing the proportion
+of Firmicutes (Sato et al., 2017). This, together with the fact that P. gingivalis was found to
+lower the complexity of gut bacterial communities, suggests a role for this bacterium in
+modulating the gut microbiome (Kramer et al., 2017). Similarly, oral administration of A.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+actinomycetemcomitans was shown to modulate the gut microbiome of mice, a process that
+was correlated with metabolic and immunological changes involved in non-alcoholic fatty
+liver disease (Komazaki et al., 2017). The implications of the above-mentioned observations
+are highly relevant, considering that shifts in the gut microbial composition have been shown
+to have a significant impact on autoimmune disorders such as RA (Wu & Wu, 2012). In a
+murine collagen-induced arthritis model, in fact, P. gingivalis administration significantly
+changed the gut microbiome, while it simultaneously increased Th17 responses and
+aggravated arthritis (Sato et al., 2017). An association between the oral and gut
+microbiomes was, instead, recently described for RA patients in one of the aforementioned
+studies (Zhang et al., 2015). These individuals presented simultaneously dysbiotic oral and
+gut microbiomes, with decreased oral levels of Haemophilus spp. and increased levels of
+Lactobacillus salivarius in the gut, both of which were partially resolved after RA treatment
+(Zhang et al., 2015). Taken together, these findings suggest that bacteria belonging to the
+oral microbiome are capable of disrupting the eubiotic state of the gut microbiome, an act
+that can lead to chronic inflammation and trigger or enhance RA (Fig. 1).
+Gut microbiome and RA
+Mucosal sites are constantly exposed to microbial challenge and are considered of great
+importance in the initiation and modulation of microbiome-induced inflammatory responses.
+Among these sites, the gut is the one that has attracted most attention in the modulation of
+the host metabolism and immunity, due to its massive colonization by microorganisms
+(Belkaid & Hand, 2014). Dysbiosis of the gut microbiome has been shown to be related to
+RA pathogenesis by several studies (Scher et al., 2016a). Recently, Dorozynska et al.
+demonstrated that a partial depletion of the natural gut microbiota due to antibiotics
+aggravated arthritis symptoms in an RA murine model (Dorozynska et al., 2014). As for the
+previously observed correlation between oral microbiome and RA, the gut microbiome is
+also linked to RA through T cell mediated immunity. In healthy individuals, a CD4+ T cell
+subtype known as regulatory T cells (Tregs) is in balance with Th17 cells, and has an anti
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+inflammatory role that prevents the onset of autoimmune responses (Noack & Miossec,
+2014) (Fig. 5A). Interestingly, a recent study detected decreased levels of Tregs and
+elevated levels of Th17 cells in the peripheral blood of RA patients, hinting at a Th17/Treg
+imbalance in these patients (Wang et al., 2012). Notably, this balance can be altered by the
+gut microbiome, considering that production/reduction of either Th17 cells or Tregs can be
+orchestrated by the gut microbiota via Toll-like receptor 2 (TLR2) (Nyirenda et al., 2011).
+Indeed, Tregs expressing the transcription factor Foxp3 (also called Foxp3+ Tregs) are
+known to promote homeostasis and were found to have an increase in population size
+dictated by TLR2 sensing of the polysaccharide A (PSA) of Bacteroides fragilis, a human
+symbiont (Round & Mazmanian, 2010) (Fig. 5B). Moreover, Tregs expressing the hormone
+receptor “retinoic acid receptor-related orphan receptor γt” (RORγt) were found to play an
+important role in regulating inflammatory responses in the intestine (Ohnmacht et al., 2015;
+Sefik et al., 2015; Tanoue et al., 2016). On the other hand, gut bacteria capable of causing
+inflammatory effects can also be present. This is exemplified by segmented filamentous
+bacteria (SFB), commensal murine gut microbes that have been strongly correlated with an
+upregulated Th17 response in the small intestine (Wu et al., 2010) (Fig. 5). In humans, an
+analogous process appears to be mediated by Bifidobacterium adolescentis, as this
+bacterium was shown to be capable of inducing, alone, Th17 cell production in the small
+intestine of mice (Tan et al., 2016) (Fig. 5B). Another important example comes from the
+bacterial genus Prevotella. A relative increase of Prevotella species in the gut microbiota has
+been correlated with the reduction of the Bacteroides populations (Scher et al., 2013).
+Accordingly, Prevotella species potentially suppress the anti-inflammatory effect of
+Bacteroides species such as B. fragilis. Prevotella copri, in fact, has been linked to an
+inflammatory response via Th17 cells in the context of RA (Maeda et al., 2016). Firstly, its
+prevalence in the gut microbiome of new-onset untreated RA patients was reported to be
+significantly more abundant, when compared to healthy individuals (Scher et al., 2013).
+Secondly, P. copri has been proven to produce Pc-p27, a protein that induces reactivity of T
+helper 1 (Th1) cells, another RA-correlated proinflammatory T cell subset (Chen et al.,
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+2017), in 42% of new-onset RA patients (Pianta et al., 2017) (Fig. 5B). Lastly, antibodies
+against P. copri were found to be extremely specific for rheumatoid arthritis, suggesting a
+role for this gut bacterium in the pathogenesis of RA (Pianta et al., 2017). On the other hand,
+another member of the same genus, Prevotella histicola, has been found to suppress the
+inflammation in a collagen-induced murine arthritis model (Marietta et al., 2016), suggesting
+that different Prevotella species may have different effects on the pathogenesis of RA.
+Remarkably, gut bacteria are also capable of forming biofilms, another phenomenon capable
+of altering the Th17/Tregs equilibrium. Specific biofilm components, such as amyloid fibrils
+(Taglialegna et al., 2016) and DNA, which serve as building blocks in the biofilm formation,
+have been implicated in autoimmunity via TLR recognition and subsequent Th17 activation
+(Dalpke et al., 2006; Schlafer et al., 2017). Indeed, the study of Gallo et al. demonstrated
+that a specific type of amyloid fibrils, the curli, when irreversibly associated with bacterial
+DNA, triggered the production of autoantibodies in a murine lupus model, suggesting a role
+for chronic biofilm-producing enteric infections in the pathogenesis of SLE and other
+autoimmune diseases (Gallo et al., 2015). Beside directly inducing autoantibody production,
+curli produced by enteric bacteria also activate the so-called NLRP3 inflammasome in
+murine macrophages, leading to production of inflammatory interleukin IL-1β (Rapsinski et
+al., 2015). This cytokine has been implicated in the differentiation of Th17 cells (Wang et al.,
+2012; Noack & Miossec, 2014) (Fig. 5B). Additionally, another study showed that upon entry
+of the enteric pathogen Salmonella enterica in the intestines of a colitis mouse model, the
+produced curli activated TLR2 responses, contributing to Th1 and Th17 activation, thereby
+promoting gut inflammation (Nishimori et al., 2012). Nevertheless, a recent study using a
+mouse model of colitis also revealed that epithelial barrier integrity, which is essential for gut
+homeostasis, is promoted by recognition of enteric bacterial curli by TLR2 (Oppong et al.,
+2015). Therefore, whether bacterial curli exert a protective or pathogenic role must depend
+on other factors, such as the phagocytic capacity of macrophages to digest and clear these
+biofilm components (Oppong et al., 2015). In this respect, our understanding of bacterial
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+amyloids and their roles in the gut microbiome and the pathogenesis of autoimmune
+diseases needs to be expanded. Remarkably, however, bacteria are not exclusive when it
+comes to amyloid production. Human amyloids have been extensively studied in relation to
+several neurodegenerative diseases, such as Alzheimer‟s and Parkinson‟s disease
+(Westermark et al., 2015). Similarly to the study of Gallo et al., other studies showed that
+nucleic acid-containing amyloid fibrils from human origin were also implicated in SLE
+pathogenesis (Di Domizio et al., 2012). In this context, it is particularly noteworthy that the
+microbiome was recently purported to play a potential role in the production of amyloids by
+human epithelial cells, specifically the acute phase protein serum amyloid A (SAA), which
+was shown to modulate neutrophil migratory behaviors and to induce Th17 responses in the
+gut (Kanther et al., 2014; Sano et al., 2015). Altogether, pathogenic and commensal
+members of the gut microbiome have been shown to produce amyloid fibrils in biofilms,
+while at the same time they are capable of stimulating SAA production by human intestinal
+cells, promoting a proinflammatory state (Fig. 5B).
+Microbiome-based therapeutic management of RA
+Despite the exponentially growing number of discoveries in the field of microbiomes, limited
+applications for new therapeutic avenues in the treatment of RA have been reported.
+However, pharmaceutical companies are expressing an increased interest in how to
+manipulate the microbiome to achieve positive health changes. With the understanding of
+the exact mechanisms by which specific microbes interact with one another and with the
+human host, future therapeutic strategies could aim at delivering specific bacteria to restore
+eubiosis, or ameliorate the effects of a dysbiotic microbiome. The microorganisms capable of
+conferring beneficial aspects to the host, when administered in adequate amounts, are
+termed probiotics (Bedaiwi & Inman, 2014; de Oliveira et al., 2017). An interesting example
+of this is the aforementioned case of P. histicola. This probiotic might prove itself a potential
+therapy for RA, as it was shown to suppress arthritis in humanized mice via mucosal
+regulation, more specifically the generation of Treg cells (Marietta et al., 2016). Recently, the
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+probiotics Lactobacillus paracasei and Lactobacillus casei have garnered special attention
+since they were shown to decrease inflammatory events by selectively degrading
+proinflammatory cytokines through their protease, lactoceptin (von Schillde et al., 2012). In
+the case of RA, it was reported that oral administration of L. casei resulted in decreased Th1
+effector functions in a murine collagen-induced arthritis model (So et al., 2008). Similar
+observations were made in humans, where L. casei was given to RA patients who
+subsequently showed a significant decrease in proinflammatory cytokines, resulting in a
+lower disease score compared to untreated patients (Vaghef-Mehrabany et al., 2014).
+Another meaningful contribution to this field is the study of Vong et al., in which it was
+demonstrated that the probiotic bacterium Lactobacillus rhamnosus inhibited formation of
+pathogen-induced NETs (Vong et al., 2014). Vong et al. also demonstrated the differential
+capacity of different gut microbiome subsets to elicit neutrophil activation and NETosis (Vong
+et al., 2015). Even though beneficial characteristics have been associated with the use of
+probiotic bacteria, a full-fledged status as adjunctive therapy remains to be fully
+substantiated (Pineda Mde et al., 2011; Mohammed et al., 2017). Only few studies, in fact,
+investigated the possibility of translating the beneficial effects that probiotics have on RA
+animal models to humans (Schorpion & Kolasinski, 2017; Horta-Baas et al., 2017).
+Considering the importance of a healthy gut microbiome in relation to autoimmune diseases,
+fecal microbial transplantation (FMT) has also been considered as a potential therapy for
+RA. However, while FMT proved highly effective for certain diseases, such as infectious
+colitis (van Nood et al., 2013), it still presents several challenges, especially in not yet
+established therapeutic applications. The positive results obtained by studies investigating
+the effects of FMT in autoimmune diseases such as irritable bowel disease, however,
+suggest a potential future for this technique in the therapeutic landscape of RA (Colman &
+Rubin, 2014; Scher et al., 2016a; El-Salhy & Mazzawi, 2018). Taken together, these results
+indicate that mechanistic studies on diverse commensal bacteria will very likely lead us to
+the discovery of new species involved in tissue homeostasis and these, in turn, might
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+possibly be used as a prevention treatment for autoimmune diseases such as RA.
+Nonetheless, since the gut microbiota is greatly influenced by multiple factors, the
+identification of microbiome-based approaches that can be used universally to treat or
+prevent a disease still remains a challenge. In particular, genomic makeup and diet can
+profoundly influence the microbiome composition, making them potential obstacles when
+devising a universal probiotic therapy. This sparks the need for more personalized
+approaches (Goodrich et al., 2014; Valdes et al., 2018). On the other hand, the possibility
+that a given microorganism might not be capable of surviving its passage throughout the
+stomach acids, or of effectively colonizing a target niche that is already occupied by an
+endogenous microbial population, poses a potentially greater challenge (Mimee et al., 2016;
+Dodoo et al., 2017). To overcome these hurdles, particular chassis bacteria may have to be
+chosen after extensive research on the microbial ecology of the target niche, or be re
+engineered to better suit the therapeutic needs (Mimee et al., 2016). For example, recent
+studies in mice have shown that bacterial strains engineered to metabolize a peculiar dietary
+component are capable of engrafting themselves into the already established gut microbial
+community when administered in concomitance with the respective dietary component
+(Kearney et al., 2018; Shepherd et al., 2018). Another factor that should be accounted for
+when devising a microbiome-based therapy is the variation in host responses elicited by
+different strains of the same species. This is underscored by studies of Geva-Zatorsky et al.,
+who demonstrated that certain Bacteroides species display strain-specific differential
+immunomodulatory capacities (Geva-Zatorsky et al., 2017). Considering these challenges,
+the use of small molecules mimicking the interaction between beneficial bacteria and the
+host could represent a better alternative for therapy (Garber, 2015). In this respect, an
+identified bacterial molecule of interest is the aforementioned PSA from B. fragilis, which was
+shown to induce the maturation of the host immune system and to elicit protective effects
+against colitis by promoting the production of Foxp3+ Treg cells (Mazmanian et al., 2005;
+Round & Mazmanian, 2010). Based on these findings, a PSA-based oral therapy was
+created to treat autoimmune, inflammatory, and allergic diseases (Garber, 2015).
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+An alternative potential microbiome-based therapy for RA targets the pathogens implicated
+in the etiology of this disease, such as P. gingivalis. For example, a recent study in mice with
+experimental arthritis showed amelioration of the symptoms of both periodontitis and
+collagen-induced arthritis upon treatment with a FimA antibody (Jeong et al., 2018). This
+antibody, targeting the major fimbrillin protein of P. gingivalis, appeared to attenuate
+bacterial attachment and aggregation on the tested murine fibroblasts (Jeong et al., 2018).
+An additional potential avenue for therapy concerns the formation of biofilm by oral bacteria.
+New compounds capable of inhibiting quorum sensing molecules, such as AI-2, have been
+recently tested both in vivo and in vitro. Perhaps due to the novelty of this field, few studies
+have investigated the beneficial effects of quorum sensing inhibitors (Cho et al., 2016; Park
+et al., 2017). However, the potential therapeutic effect they demonstrated in periodontitis,
+which is mainly due to their capability to limit biofilm formation, shows some promise for
+eventual future applications in the treatment of RA. Nevertheless, with the important and
+very rapid advances in the “omics” field and the development of massive computational
+approaches, the translational potential of emerging therapeutic agents has become
+increasingly more evident. To support this, in the case of RA, Tieri et al. developed a multi
+omic map to estimate the outcomes of novel therapies focusing on several aspects of RA,
+including immune responses mediated by the gut microbiome, leading to potential targets for
+RA treatment (Tieri et al., 2014). Overall, as the scientific community continues to elucidate
+the complex relationships between the microbiome and human health, numerous therapeutic
+targets are being identified which, in turn, may be efficiently tested in silico to predict, to
+some extents, the outcome of future clinical trials. Hopefully, advances as summarized
+above will bring us one step closer to the discovery of a „universal‟ therapy to prevent or treat
+RA and other autoimmune diseases.
+Concluding Remarks
+Over the past decade, the field of microbiome research was exponentially expanded by
+more and more studies demonstrating the profound impact of the microbiome on human
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+health and disease. Moreover, important technological approaches have advanced our
+understanding of how the microbiome and the host interact to maintain tissue homeostasis.
+Yet, major knowledge gaps still exist. For instance, the functional consequences of microbial
+biofilm formation need to be evaluated in more detail, because recent studies have provided
+evidence that biofilm-related phenomena and components influence the immune system. A
+second important area that needs to be explored more in depth concerns the microbial
+modulation of neutrophil activity, especially since neutrophils could represent a key source of
+autoantigens in RA patients. In particular, recent observations imply that the oral microbiome
+influences NETosis. However, further insight is needed to pinpoint the microbial populations
+responsible for altering neutrophil activities, potentially leading to the development of
+microbial therapies that restore neutrophil homeostasis. Luckily, novel „omics‟-based
+technologies to study the microbiome and its interactions with the host have recently been
+developed. These can now be exploited to overcome the limitations of classical biochemical
+and immunological approaches. Moreover, innovative computational tools will allow us to
+predict and verify the outcomes of potential therapies. As a consequence, we will surely
+experience, in the near future, a boost of preventive and therapeutic approaches to promote,
+balance, or restore the beneficial interactions between the microbiome and the human body.
+Ethics approval
+Figure 4 was recorded in the context of a previous study that received Institutional Review
+Board approval from the Medical Ethics Committee of the University Medical Center
+Groningen (METc UMCG 2007.195). This study was performed in accordance with the
+guidelines of the Declaration of Helsinki and the institutional regulations, and all samples
+were anonymized.
+Availability of data and materials
+Not applicable
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Competing interests
+The authors declare that they have no financial and non-financial competing interests in
+relation to the documented research.
+Funding
+This work was supported by the Graduate School of Medical Sciences of the University of
+Groningen [to M.d.T. and G.G] and the Center for Dentistry and Oral Hygiene of the
+University Medical Center Groningen [to G.G., A.J.v.W.].
+Authors’ contribution
+M. du Teil Espina and G. Gabarrini drafted the manuscript. H.J.M. Harmsen provided Figure
+3 and J. Westra provided Figure 4. A.J. van Winkelhoff and J.M. van Dijl supervised the
+project. All authors, critically revised the manuscript, gave final approval and agree to be
+accountable for all aspects of the review.
+Acknowledgements
+We thank Vincent Zijnge for providing the image in Figure 3, and Menke de Smit, Tim
+Stobernack, Elisabeth Brouwer, Arjan Vissink, Peter Heeringa, and Sasha Zhernakova for
+stimulating discussions.
+References
+Aagaard K, Ma J, Antony KM, Ganu R, Petrosino J & Versalovic J (2014) The placenta
+harbors a unique microbiome Sci Transl Med 6: 237ra65.
+Abramson SB, Given WP, Edelson HS & Weissmann G (1983) Neutrophil aggregation
+induced by sera from patients with active systemic lupus erythematosus Arthritis Rheum 26:
+630-636.
+Al-Katma MK, Bissada NF, Bordeaux JM, Sue J & Askari AD (2007) Control of periodontal
+infection reduces the severity of active rheumatoid arthritis J Clin Rheumatol 13: 134-137.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Arimatsu K, Yamada H, Miyazawa H et al. (2014) Oral pathobiont induces systemic
+inflammation and metabolic changes associated with alteration of gut microbiota Sci Rep 4:
+4828.
+Arkema EV, Goldstein BL, Robinson W, Sokolove J, Wagner CA, Malspeis S, Rosner B,
+Grodstein F, Karlson EW & Costenbader KH (2013) Anti-citrullinated peptide autoantibodies,
+human leukocyte antigen shared epitope and risk of future rheumatoid arthritis: a nested
+case-control study Arthritis Res Ther 15: R159.
+Atarashi K, Suda W, Luo C et al. (2017) Ectopic colonization of oral bacteria in the intestine
+drives TH1 cell induction and inflammation Science 358: 359-365.
+Avouac J, Gossec L & Dougados M (2006) Diagnostic and predictive value of anti-cyclic
+citrullinated protein antibodies in rheumatoid arthritis: a systematic literature review Ann
+Rheum Dis 65: 845-851.
+Bedaiwi MK & Inman RD (2014) Microbiome and probiotics: link to arthritis Curr Opin
+Rheumatol 26: 410-415.
+Belibasakis GN, Thurnheer T & Bostanci N (2013) Interleukin-8 responses of multi-layer
+gingival epithelia to subgingival biofilms: role of the "red complex" species PLoS One 8:
+e81581.
+Belkaid Y & Hand TW (2014) Role of the microbiota in immunity and inflammation Cell 157:
+121-141.
+Blanc V, O'Valle F, Pozo E, Puertas A, Leon R & Mesa F (2015) Oral bacteria in placental
+tissues: increased molecular detection in pregnant periodontitis patients Oral Dis 21: 905
+912.
+Brusca SB, Abramson SB & Scher JU (2014) Microbiome and mucosal inflammation as
+extra-articular triggers for rheumatoid arthritis and autoimmunity Curr Opin Rheumatol 26:
+101-107.
+Buford TW (2017) (Dis)Trust your gut: the gut microbiome in age-related inflammation,
+health, and disease Microbiome 5: 80.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Carrion J, Scisci E, Miles B, Sabino GJ, Zeituni AE, Gu Y, Bear A, Genco CA, Brown DL &
+Cutler CW (2012) Microbial carriage state of peripheral blood dendritic cells (DCs) in chronic
+periodontitis influences DC differentiation, atherogenic potential J Immunol 189: 3178-3187.
+Chen B, Sun L & Zhang X (2017) Integration of microbiome and epigenome to decipher the
+pathogenesis of autoimmune diseases J Autoimmun 83: 31-42.
+Cho I & Blaser MJ (2012) The human microbiome: at the interface of health and disease Nat
+Rev Genet 13: 260-270.
+Cho YJ, Song HY, Ben Amara H et al. (2016) In Vivo Inhibition of Porphyromonas gingivalis
+Growth and Prevention of Periodontitis With Quorum-Sensing Inhibitors J Periodontol 87:
+1075-1082.
+Chukkapalli S, Rivera-Kweh M, Gehlot P, Velsko I, Bhattacharyya I, Calise SJ, Satoh M,
+Chan EK, Holoshitz J & Kesavalu L (2016) Periodontal bacterial colonization in synovial
+tissues exacerbates collagen-induced arthritis in B10.RIII mice Arthritis Res Ther 18: 161.
+Chung WO, Park Y, Lamont RJ, McNab R, Barbieri B & Demuth DR (2001) Signaling system
+in Porphyromonas gingivalis based on a LuxS protein J Bacteriol 183: 3903-3909.
+Colman RJ & Rubin DT (2014) Fecal microbiota transplantation as therapy for inflammatory
+bowel disease: a systematic review and meta-analysis J Crohns Colitis 8: 1569-1581.
+Correa JD, Calderaro DC, Ferreira GA, Mendonca SM, Fernandes GR, Xiao E, Teixeira AL,
+Leys EJ, Graves DT & Silva TA (2017) Subgingival microbiota dysbiosis in systemic lupus
+erythematosus: association with periodontal status Microbiome 5: 34.
+Corsiero E, Bombardieri M, Carlotti E, Pratesi F, Robinson W, Migliorini P & Pitzalis C (2016)
+Single cell cloning and recombinant monoclonal antibodies generation from RA synovial B
+cells reveal frequent targeting of citrullinated histones of NETs Ann Rheum Dis 75: 1866
+1875.
+Dalpke A, Frank J, Peter M & Heeg K (2006) Activation of toll-like receptor 9 by DNA from
+different bacterial species Infect Immun 74: 940-946.
+Darrah E & Andrade F (2017) Rheumatoid arthritis and citrullination Curr Opin Rheumatol.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Darveau RP, Hajishengallis G & Curtis MA (2012) Porphyromonas gingivalis as a potential
+community activist for disease J Dent Res 91: 816-820.
+de Aquino SG, Abdollahi-Roodsaz S, Koenders MI et al. (2014) Periodontal pathogens
+directly promote autoimmune experimental arthritis by inducing a TLR2- and IL-1-driven
+Th17 response J Immunol 192: 4103-4111.
+de Oliveira GLV, Leite AZ, Higuchi BS, Gonzaga MI & Mariano VS (2017) Intestinal
+dysbiosis and probiotic applications in autoimmune diseases Immunology 152: 1-12.
+de Pablo P, Dietrich T & McAlindon TE (2008) Association of periodontal disease and tooth
+loss with rheumatoid arthritis in the US population J Rheumatol 35: 70-76.
+de Smit M, Westra J, Vissink A, Doornbos-van der Meer B, Brouwer E & van Winkelhoff AJ
+(2012) Periodontitis in established rheumatoid arthritis patients: a cross-sectional clinical,
+microbiological and serological study Arthritis Res Ther 14: R222.
+de Smit MJ, Brouwer E, Vissink A & van Winkelhoff AJ (2011) Rheumatoid arthritis and
+periodontitis; a possible link via citrullination Anaerobe 17: 196-200.
+de Vries TJ, Andreotta S, Loos BG & Nicu EA (2017) Genes Critical for Developing
+Periodontitis: Lessons from Mouse Models Front Immunol 8: 1395.
+Delbosc S, Alsac JM, Journe C et al. (2011) Porphyromonas gingivalis participates in
+pathogenesis of human abdominal aortic aneurysm by neutrophil activation. Proof of concept
+in rats PLoS One 6: e18679.
+Detert J, Pischon N, Burmester GR & Buttgereit F (2010) The association between
+rheumatoid arthritis and periodontal disease Arthritis Res Ther 12: 218.
+Di Domizio J, Dorta-Estremera S, Gagea M et al. (2012) Nucleic acid-containing amyloid
+fibrils potently induce type I interferon and stimulate systemic autoimmunity Proc Natl Acad
+Sci U S A 109: 14550-14555.
+Diamanti AP, Manuela Rosado M, Lagana B & D'Amelio R (2016) Microbiota and chronic
+inflammatory arthritis: an interwoven link J Transl Med 14: 233.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Dissick A, Redman RS, Jones M, Rangan BV, Reimold A, Griffiths GR, Mikuls TR, Amdur
+RL, Richards JS & Kerr GS (2010) Association of periodontitis with rheumatoid arthritis: a
+pilot study J Periodontol 81: 223-230.
+Dodoo CC, Wang J, Basit AW, Stapleton P & Gaisford S (2017) Targeted delivery of
+probiotics to enhance gastrointestinal stability and intestinal colonisation Int J Pharm 530:
+224-229.
+Dorozynska I, Majewska-Szczepanik M, Marcinska K & Szczepanik M (2014) Partial
+depletion of natural gut flora by antibiotic aggravates collagen induced arthritis (CIA) in mice
+Pharmacol Rep 66: 250-255.
+El-Salhy M & Mazzawi T (2018) Fecal microbiota transplantation for managing irritable bowel
+syndrome Expert Rev Gastroenterol Hepatol 12: 439-445.
+Farquharson D, Butcher JP & Culshaw S (2012) Periodontitis, Porphyromonas, and the
+pathogenesis of rheumatoid arthritis Mucosal Immunol 5: 112-120.
+Farragher TM, Goodson NJ, Naseem H, Silman AJ, Thomson W, Symmons D & Barton A
+(2008) Association of the HLA-DRB1 gene with premature death, particularly from
+cardiovascular disease, in patients with rheumatoid arthritis and inflammatory polyarthritis
+Arthritis Rheum 58: 359-369.
+Farrera C & Fadeel B (2013) Macrophage clearance of neutrophil extracellular traps is a
+silent process J Immunol 191: 2647-2656.
+Flynn KJ, Baxter NT & Schloss PD (2016) Metabolic and Community Synergy of Oral
+Bacteria in Colorectal Cancer mSphere 1: pii: e00102-16.
+Fong KP, Chung WO, Lamont RJ & Demuth DR (2001) Intra- and interspecies regulation of
+gene expression by Actinobacillus actinomycetemcomitans LuxS Infect Immun 69: 7625
+7634.
+Gabarrini G, Chlebowicz MA, Vega Quiroz ME, Veloo ACM, Rossen JWA, Harmsen HJM,
+Laine ML, van Dijl JM & van Winkelhoff AJ (2018a) Conserved Citrullinating Exoenzymes in
+Porphyromonas Species J Dent Res 97: 556-562.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Gabarrini G, Palma Medina LM, Stobernack T, Prins RC, du Teil Espina M, Kuipers J,
+Chlebowicz MA, Rossen JWA, van Winkelhoff AJ & van Dijl JM (2018b) There's no place like
+OM: Vesicular sorting and secretion of the peptidylarginine deiminase of Porphyromonas
+gingivalis Virulence 9: 456-464.
+Gabarrini G, de Smit M, Westra J, Brouwer E, Vissink A, Zhou K, Rossen JW, Stobernack T,
+van Dijl JM & van Winkelhoff AJ (2015) The peptidylarginine deiminase gene is a conserved
+feature of Porphyromonas gingivalis Sci Rep 5: 13936.
+Gallo PM, Rapsinski GJ, Wilson RP, Oppong GO, Sriram U, Goulian M, Buttaro B, Caricchio
+R, Gallucci S & Tukel C (2015) Amyloid-DNA Composites of Bacterial Biofilms Stimulate
+Autoimmunity Immunity 42: 1171-1184.
+Gao S, Li S, Ma Z et al. (2016) Presence of Porphyromonas gingivalis in esophagus and its
+association with the clinicopathological characteristics and survival in patients with
+esophageal cancer Infect Agent Cancer 11: 3.
+Garber K (2015) Drugging the gut microbiome Nat Biotechnol 33: 228-231.
+Geva-Zatorsky N, Sefik E, Kua L et al. (2017) Mining the Human Gut Microbiota for
+Immunomodulatory Organisms Cell 168: 928-943.
+Goodrich JK, Waters JL, Poole AC et al. (2014) Human genetics shape the gut microbiome
+Cell 159: 789-799.
+Gully N, Bright R, Marino V, Marchant C, Cantley M, Haynes D, Butler C, Dashper S,
+Reynolds E & Bartold M (2014) Porphyromonas gingivalis peptidylarginine deiminase, a key
+contributor in the pathogenesis of experimental periodontal disease and experimental
+arthritis PLoS One 9: e100838.
+Hajishengallis G (2015) Periodontitis: from microbial immune subversion to systemic
+inflammation Nat Rev Immunol 15: 30-44.
+Hajishengallis G, Darveau RP & Curtis MA (2012) The keystone-pathogen hypothesis Nat
+Rev Microbiol 10: 717-725.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Hakkim A, Furnrohr BG, Amann K, Laube B, Abed UA, Brinkmann V, Herrmann M, Voll RE
+& Zychlinsky A (2010) Impairment of neutrophil extracellular trap degradation is associated
+with lupus nephritis Proc Natl Acad Sci U S A 107: 9813-9818.
+Hitchon CA & El-Gabalawy HS (2011) Infection and rheumatoid arthritis: still an open
+question Curr Opin Rheumatol 23: 352-357.
+Hitchon CA, Chandad F, Ferucci ED et al. (2010) Antibodies to Porphyromonas gingivalis
+are associated with anticitrullinated protein antibodies in patients with rheumatoid arthritis
+and their relatives J Rheumatol 37: 1105-1112.
+Holers VM (2013) Autoimmunity to citrullinated proteins and the initiation of rheumatoid
+arthritis Curr Opin Immunol 25: 728-735.
+Holoshitz J (2013) The quest for better understanding of HLA-disease association: scenes
+from a road less travelled by Discov Med 16: 93-101.
+Horta-Baas G, Romero-Figueroa MDS, Montiel-Jarquin AJ, Pizano-Zarate ML, Garcia-Mena
+J & Ramirez-Duran N (2017) Intestinal Dysbiosis and Rheumatoid Arthritis: A Link between
+Gut Microbiota and the Pathogenesis of Rheumatoid Arthritis J Immunol Res 2017:
+4835189.
+Hot A, Zrioual S, Toh ML, Lenief V & Miossec P (2011) IL-17A- versus IL-17F-induced
+intracellular signal transduction pathways and modulation by IL-17RA and IL-17RC RNA
+interference in rheumatoid synoviocytes Ann Rheum Dis 70: 341-348.
+Huizinga TW, Amos CI, van der Helm-van Mil AH et al. (2005) Refining the complex
+rheumatoid arthritis phenotype based on specificity of the HLA-DRB1 shared epitope for
+antibodies to citrullinated proteins Arthritis Rheum 52: 3433-3438.
+Human Microbiome Project Consortium (2012) Structure, function and diversity of the
+healthy human microbiome Nature 486: 207-214.
+Imhann F, Vich Vila A, Bonder MJ, Lopez Manosalva AG, Koonen DPY, Fu J, Wijmenga C,
+Zhernakova A & Weersma RK (2017) The influence of proton pump inhibitors and other
+commonly used medication on the gut microbiota Gut Microbes 8: 351-358.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Janssen KM, Vissink A, de Smit MJ, Westra J & Brouwer E (2013) Lessons to be learned
+from periodontitis Curr Opin Rheumatol 25: 241-247.
+Jeong SH, Nam Y, Jung H et al. (2018) Interrupting oral infection of Porphyromonas
+gingivalis with anti-FimA antibody attenuates bacterial dissemination to the arthritic joint and
+improves experimental arthritis Exp Mol Med 50: e460.
+Kampstra AS, van Heemst J, Moustakas AK, Papadopoulos GK, Huizinga TW & Toes RE
+(2016) The increased ability to present citrullinated peptides is not unique to HLA-SE
+molecules: arginine-to-citrulline conversion also enhances peptide affinity for HLA-DQ
+molecules Arthritis Res Ther 18: 254.
+Kanther M, Tomkovich S, Xiaolun S, Grosser MR, Koo J, Flynn EJ,3rd, Jobin C & Rawls JF
+(2014) Commensal microbiota stimulate systemic neutrophil migration through induction of
+serum amyloid A Cell Microbiol 16: 1053-1067.
+Kaplan MJ (2013) Role of neutrophils in systemic autoimmune diseases Arthritis Res Ther
+15: 219.
+Kasser UR, Gleissner C, Dehne F, Michel A, Willershausen-Zonnchen B & Bolten WW
+(1997) Risk for periodontal disease in patients with longstanding rheumatoid arthritis Arthritis
+Rheum 40: 2248-2251.
+Kato E, Sawada T, Tahara K, Hayashi H, Tago M, Mori H, Nishino J, Matsui T & Tohma S
+(2017) The age at onset of rheumatoid arthritis is increasing in Japan: a nationwide
+database study Int J Rheum Dis 20: 839-845.
+Kearney SM, Gibbons SM, Erdman SE & Alm EJ (2018) Orthogonal Dietary Niche Enables
+Reversible Engraftment of a Gut Bacterial Commensal Cell Rep 24: 1842-1851.
+Khandpur R, Carmona-Rivera C, Vivekanandan-Giri A et al. (2013) NETs are a source of
+citrullinated autoantigens and stimulate inflammatory responses in rheumatoid arthritis Sci
+Transl Med 5: 178ra40.
+Kharlamova N, Jiang X, Sherina N et al. (2016) Antibodies to Porphyromonas gingivalis
+Indicate Interaction Between Oral Infection, Smoking, and Risk Genes in Rheumatoid
+Arthritis Etiology Arthritis Rheumatol 68: 604-613.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Klimesova K, Jiraskova Zakostelska Z & Tlaskalova-Hogenova H (2018) Oral Bacterial and
+Fungal Microbiome Impacts Colorectal Carcinogenesis Front Microbiol 9: 774.
+Kolenbrander PE, Palmer RJ,Jr, Periasamy S & Jakubovics NS (2010) Oral multispecies
+biofilm development and the key role of cell-cell distance Nat Rev Microbiol 8: 471-480.
+Komazaki R, Katagiri S, Takahashi H et al. (2017) Periodontal pathogenic bacteria,
+Aggregatibacter actinomycetemcomitans affect non-alcoholic fatty liver disease by altering
+gut microbiota and glucose metabolism Sci Rep 7: 13950.
+Konig MF, Bingham CO,3rd & Andrade F (2015) PPAD is not targeted as a citrullinated
+protein in rheumatoid arthritis, but remains a candidate for inducing autoimmunity Ann
+Rheum Dis 74: e8-2014-206681.
+Konig MF, Abusleme L, Reinholdt J et al. (2016) Aggregatibacter actinomycetemcomitans
+induced hypercitrullination links periodontal infection to autoimmunity in rheumatoid arthritis
+Sci Transl Med 8: 369ra176.
+Kostakioti M, Hadjifrangiskou M & Hultgren SJ (2013) Bacterial biofilms: development,
+dispersal, and therapeutic strategies in the dawn of the postantibiotic era Cold Spring Harb
+Perspect Med 3: a010306.
+Kozarov EV, Dorn BR, Shelburne CE, Dunn WA,Jr & Progulske-Fox A (2005) Human
+atherosclerotic plaque contains viable invasive Actinobacillus actinomycetemcomitans and
+Porphyromonas gingivalis Arterioscler Thromb Vasc Biol 25: e17-8.
+Koziel J, Mydel P & Potempa J (2014) The link between periodontal disease and rheumatoid
+arthritis: an updated review Curr Rheumatol Rep 16: 408.
+Kramer CD, Simas AM, He X, Ingalls RR, Weinberg EO & Genco CA (2017) Distinct roles
+for dietary lipids and Porphyromonas gingivalis infection on atherosclerosis progression and
+the gut microbiota Anaerobe 45: 19-30.
+Kriebel K, Hieke C, Muller-Hilke B, Nakata M & Kreikemeyer B (2018) Oral Biofilms from
+Symbiotic to Pathogenic Interactions and Associated Disease -Connection of Periodontitis
+and Rheumatic Arthritis by Peptidylarginine Deiminase Front Microbiol 9: 53.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Lakschevitz FS, Aboodi GM & Glogauer M (2013) Oral neutrophil transcriptome changes
+result in a pro-survival phenotype in periodontal diseases PLoS One 8: e68983.
+Laugisch O, Wong A, Sroka A et al. (2016) Citrullination in the periodontium--a possible link
+between periodontitis and rheumatoid arthritis Clin Oral Investig 20: 675-683.
+Levy M, Kolodziejczyk AA, Thaiss CA & Elinav E (2017) Dysbiosis and the immune system
+Nat Rev Immunol 17: 219-232.
+Li S, Yu Y, Yue Y et al. (2016) Autoantibodies From Single Circulating Plasmablasts React
+With Citrullinated Antigens and Porphyromonas gingivalis in Rheumatoid Arthritis Arthritis
+Rheumatol 68: 614-626.
+Li X, Kolltveit KM, Tronstad L & Olsen I (2000) Systemic diseases caused by oral infection
+Clin Microbiol Rev 13: 547-558.
+Lloyd-Price J, Mahurkar A, Rahnavard G et al. (2017) Strains, functions and dynamics in the
+expanded Human Microbiome Project Nature 550: 61-66.
+Lopez-Oliva I, Paropkari AD, Saraswat S et al. (2018) Dysbiotic Subgingival Microbial
+Communities in Periodontally Healthy Patients With Rheumatoid Arthritis Arthritis
+Rheumatol. 70: 1008-1013.
+Lundberg K, Kinloch A, Fisher BA, Wegner N, Wait R, Charles P, Mikuls TR & Venables PJ
+(2008) Antibodies to citrullinated alpha-enolase peptide 1 are specific for rheumatoid arthritis
+and cross-react with bacterial enolase Arthritis Rheum 58: 3009-3019.
+Lynch SV & Pedersen O (2016) The Human Intestinal Microbiome in Health and Disease N
+Engl J Med 375: 2369-2379.
+Maeda Y, Kurakawa T, Umemoto E et al. (2016) Dysbiosis Contributes to Arthritis
+Development via Activation of Autoreactive T Cells in the Intestine Arthritis Rheumatol 68:
+2646-2661.
+Maekawa T, Krauss JL, Abe T et al. (2014) Porphyromonas gingivalis manipulates
+complement and TLR signaling to uncouple bacterial clearance from inflammation and
+promote dysbiosis Cell Host Microbe 15: 768-778.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Maier L, Pruteanu M, Kuhn M et al. (2018) Extensive impact of non-antibiotic drugs on
+human gut bacteria Nature 555: 623-628.
+Mangat P, Wegner N, Venables PJ & Potempa J (2010) Bacterial and human
+peptidylarginine deiminases: targets for inhibiting the autoimmune response in rheumatoid
+arthritis? Arthritis Res Ther 12: 209.
+Manor O, Levy R & Borenstein E (2014) Mapping the inner workings of the microbiome:
+genomic- and metagenomic-based study of metabolism and metabolic interactions in the
+human microbiome Cell Metab 20: 742-752.
+Maresz KJ, Hellvard A, Sroka A et al. (2013) Porphyromonas gingivalis facilitates the
+development and progression of destructive arthritis through its unique bacterial
+peptidylarginine deiminase (PAD) PLoS Pathog 9: e1003627.
+Marietta EV, Murray JA, Luckey DH, Jeraldo PR, Lamba A, Patel R, Luthra HS, Mangalam A
+& Taneja V (2016) Suppression of Inflammatory Arthritis by Human Gut-Derived Prevotella
+histicola in Humanized Mice Arthritis Rheumatol 68: 2878-2888.
+Martinez-Martinez RE, Abud-Mendoza C, Patino-Marin N, Rizo-Rodriguez JC, Little JW &
+Loyola-Rodriguez JP (2009) Detection of periodontal bacterial DNA in serum and synovial
+fluid in refractory rheumatoid arthritis patients J Clin Periodontol 36: 1004-1010.
+Mazmanian SK, Liu CH, Tzianabos AO & Kasper DL (2005) An immunomodulatory molecule
+of symbiotic bacteria directs maturation of the host immune system Cell 122: 107-118.
+McGraw WT, Potempa J, Farley D & Travis J (1999) Purification, characterization, and
+sequence analysis of a potential virulence factor from Porphyromonas gingivalis,
+peptidylarginine deiminase Infect Immun 67: 3248-3256.
+McInnes IB & Schett G (2011) The pathogenesis of rheumatoid arthritis N Engl J Med 365:
+2205-2219.
+Mercado F, Marshall RI, Klestov AC & Bartold PM (2000) Is there a relationship between
+rheumatoid arthritis and periodontal disease? J Clin Periodontol 27: 267-272.
+Mercado FB, Marshall RI, Klestov AC & Bartold PM (2001) Relationship between rheumatoid
+arthritis and periodontitis J Periodontol 72: 779-787.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Mikuls TR, Walker C, Qiu F et al. (2018) The subgingival microbiome in patients with
+established rheumatoid arthritis Rheumatology (Oxford).
+Mimee M, Citorik RJ & Lu TK (2016) Microbiome therapeutics - Advances and challenges
+Adv Drug Deliv Rev 105: 44-54.
+Mohammed AT, Khattab M, Ahmed AM, Turk T, Sakr N, M Khalil A, Abdelhalim M, Sawaf B,
+Hirayama K & Huy NT (2017) The therapeutic effect of probiotics on rheumatoid arthritis: a
+systematic review and meta-analysis of randomized control trials Clin Rheumatol. 36: 2697
+2707.
+Mougeot JC, Stevens CB, Paster BJ, Brennan MT, Lockhart PB & Mougeot FK (2017)
+Porphyromonas gingivalis is the most abundant species detected in coronary and femoral
+arteries J Oral Microbiol 9: 1281562.
+Moutsopoulos NM, Kling HM, Angelov N, Jin W, Palmer RJ, Nares S, Osorio M & Wahl SM
+(2012) Porphyromonas gingivalis promotes Th17 inducing pathways in chronic periodontitis
+J Autoimmun 39: 294-303.
+Murray DA & Wilton JM (2003) Lipopolysaccharide from the periodontal pathogen
+Porphyromonas gingivalis prevents apoptosis of HL60-derived neutrophils in vitro Infect
+Immun 71: 7232-7235.
+Muszer M, Noszczynska M, Kasperkiewicz K & Skurnik M (2015) Human Microbiome: When
+a Friend Becomes an Enemy Arch Immunol Ther Exp (Warsz) 63: 287-298.
+Myasoedova E, Crowson CS, Kremers HM, Therneau TM & Gabriel SE (2010) Is the
+incidence of rheumatoid arthritis rising?: results from Olmsted County, Minnesota, 1955
+2007 Arthritis Rheum 62: 1576-1582.
+Nagafuchi Y, Shoda H, Sumitomo S et al. (2016) Immunophenotyping of rheumatoid arthritis
+reveals a linkage between HLA-DRB1 genotype, CXCR4 expression on memory CD4(+) T
+cells, and disease activity Sci Rep 6: 29338.
+Nakajima M, Arimatsu K, Kato T, Matsuda Y, Minagawa T, Takahashi N, Ohno H &
+Yamazaki K (2015) Oral Administration of P. gingivalis Induces Dysbiosis of Gut Microbiota
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+and Impaired Barrier Function Leading to Dissemination of Enterobacteria to the Liver PLoS
+One 10: e0134234.
+Nakashima K, Hagiwara T & Yamada M (2002) Nuclear localization of peptidylarginine
+deiminase V and histone deimination in granulocytes J Biol Chem 277: 49562-49568.
+Nemeth T & Mocsai A (2012) The role of neutrophils in autoimmune diseases Immunol Lett
+143: 9-19.
+Nesse W, Westra J, van der Wal JE, Abbas F, Nicholas AP, Vissink A & Brouwer E (2012)
+The periodontium of periodontitis patients contains citrullinated proteins which may play a
+role in ACPA (anti-citrullinated protein antibody) formation J Clin Periodontol 39: 599-607.
+Nishimori JH, Newman TN, Oppong GO et al. (2012) Microbial amyloids induce interleukin
+17A (IL-17A) and IL-22 responses via Toll-like receptor 2 activation in the intestinal mucosa
+Infect Immun 80: 4398-4408.
+Nishimura K, Sugiyama D, Kogata Y et al. (2007) Meta-analysis: diagnostic accuracy of anti
+cyclic citrullinated peptide antibody and rheumatoid factor for rheumatoid arthritis Ann Intern
+Med 146: 797-808.
+Noack M & Miossec P (2014) Th17 and regulatory T cell balance in autoimmune and
+inflammatory diseases Autoimmun Rev 13: 668-677.
+Nyirenda MH, Sanvito L, Darlington PJ, O'Brien K, Zhang GX, Constantinescu CS, Bar-Or A
+& Gran B (2011) TLR2 stimulation drives human naive and effector regulatory T cells into a
+Th17-like phenotype with reduced suppressive function J Immunol 187: 2278-2290.
+Ohnmacht C, Park JH, Cording S et al. (2015) MUCOSAL IMMUNOLOGY. The microbiota
+regulates type 2 immunity through RORgammat(+) T cells Science 349: 989-993.
+Oppong GO, Rapsinski GJ, Tursi SA, Biesecker SG, Klein-Szanto AJ, Goulian M, McCauley
+C, Healy C, Wilson RP & Tukel C (2015) Biofilm-associated bacterial amyloids dampen
+inflammation in the gut: oral treatment with curli fibres reduces the severity of hapten
+induced colitis in mice NPJ Biofilms Microbiomes 1: 15019.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Ortiz P, Bissada NF, Palomo L, Han YW, Al-Zahrani MS, Panneerselvam A & Askari A
+(2009) Periodontal therapy reduces the severity of active rheumatoid arthritis in patients
+treated with or without tumor necrosis factor inhibitors J Periodontol 80: 535-540.
+Parahitiyawa NB, Jin LJ, Leung WK, Yam WC & Samaranayake LP (2009) Microbiology of
+odontogenic bacteremia: beyond endocarditis Clin Microbiol Rev 22: 46-64.
+Park JS, Ryu EJ, Li L, Choi BK & Kim BM (2017) New bicyclic brominated furanones as
+potent autoinducer-2 quorum-sensing inhibitors against bacterial biofilm formation Eur J Med
+Chem 137: 76-87.
+Pers JO, Saraux A, Pierre R & Youinou P (2008) Anti-TNF-alpha immunotherapy is
+associated with increased gingival inflammation without clinical attachment loss in subjects
+with rheumatoid arthritis J Periodontol 79: 1645-1651.
+Pianta A, Arvikar S, Strle K, Drouin EE, Wang Q, Costello CE & Steere AC (2017) Evidence
+of the Immune Relevance of Prevotella copri, a Gut Microbe, in Patients With Rheumatoid
+Arthritis Arthritis Rheumatol 69: 964-975.
+Pineda Mde L, Thompson SF, Summers K, de Leon F, Pope J & Reid G (2011) A
+randomized, double-blinded, placebo-controlled pilot study of probiotics in active rheumatoid
+arthritis Med Sci Monit 17: CR347-54.
+Pischon N, Pischon T, Kroger J et al. (2008) Association among rheumatoid arthritis, oral
+hygiene, and periodontitis J Periodontol 79: 979-986.
+Potempa J, Mydel P & Koziel J (2017) The case for periodontitis in the pathogenesis of
+rheumatoid arthritis Nat Rev Rheumatol 13: 606-620.
+Pratesi F, Dioni I, Tommasi C et al. (2014) Antibodies from patients with rheumatoid arthritis
+target citrullinated histone 4 contained in neutrophils extracellular traps Ann Rheum Dis 73:
+1414-1422.
+Quirke AM, Lugli EB, Wegner N et al. (2014) Heightened immune response to
+autocitrullinated Porphyromonas gingivalis peptidylarginine deiminase: a potential
+mechanism for breaching immunologic tolerance in rheumatoid arthritis Ann Rheum Dis 73:
+263-269.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Radic M (2014) Clearance of Apoptotic Bodies, NETs, and Biofilm DNA: Implications for
+Autoimmunity Front Immunol 5: 365.
+Rapsinski GJ, Wynosky-Dolfi MA, Oppong GO, Tursi SA, Wilson RP, Brodsky IE & Tukel C
+(2015) Toll-like receptor 2 and NLRP3 cooperate to recognize a functional bacterial amyloid,
+curli Infect Immun 83: 693-701.
+Ribeiro J, Leao A & Novaes AB (2005) Periodontal infection as a possible severity factor for
+rheumatoid arthritis J Clin Periodontol 32: 412-416.
+Rogier R, Koenders MI & Abdollahi-Roodsaz S (2015) Toll-like receptor mediated
+modulation of T cell response by commensal intestinal microbiota as a trigger for
+autoimmune arthritis J Immunol Res 2015: 527696.
+Romero V, Fert-Bober J, Nigrovic PA, Darrah E, Haque UJ, Lee DM, van Eyk J, Rosen A &
+Andrade F (2013) Immune-mediated pore-forming pathways induce cellular
+hypercitrullination and generate citrullinated autoantigens in rheumatoid arthritis Sci Transl
+Med 5: 209ra150.
+Rosenstein ED, Greenwald RA, Kushner LJ & Weissmann G (2004) Hypothesis: the
+humoral immune response to oral bacteria provides a stimulus for the development of
+rheumatoid arthritis Inflammation 28: 311-318.
+Round JL & Mazmanian SK (2010) Inducible Foxp3+ regulatory T-cell development by a
+commensal bacterium of the intestinal microbiota Proc Natl Acad Sci U S A 107: 12204
+12209.
+Rusthen S, Young A, Herlofson BB, Aqrawi LA, Rykke M, Hove LH, Palm O, Jensen JL &
+Singh PB (2017) Oral disorders, saliva secretion, and oral health-related quality of life in
+patients with primary Sjogren's syndrome Eur J Oral Sci 125: 265-271.
+Rylev M & Kilian M (2008) Prevalence and distribution of principal periodontal pathogens
+worldwide J Clin Periodontol 35: 346-361.
+Sano T, Huang W, Hall JA et al. (2015) An IL-23R/IL-22 Circuit Regulates Epithelial Serum
+Amyloid A to Promote Local Effector Th17 Responses Cell 163: 381-393.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Sato K, Suematsu A, Okamoto K et al. (2006) Th17 functions as an osteoclastogenic helper
+T cell subset that links T cell activation and bone destruction J Exp Med 203: 2673-2682.
+Sato K, Takahashi N, Kato T et al. (2017) Aggravation of collagen-induced arthritis by orally
+administered Porphyromonas gingivalis through modulation of the gut microbiota and gut
+immune system Sci Rep 7: 6955.
+Scally SW, Law SC, Ting YT et al. (2017) Molecular basis for increased susceptibility of
+Indigenous North Americans to seropositive rheumatoid arthritis Ann Rheum Dis 76: 1915
+1923.
+Scher JU, Littman DR & Abramson SB (2016a) Microbiome in Inflammatory Arthritis and
+Human Rheumatic Diseases Arthritis Rheumatol 68: 35-45.
+Scher JU, Sczesnak A, Longman RS et al. (2013) Expansion of intestinal Prevotella copri
+correlates with enhanced susceptibility to arthritis Elife 2: e01202.
+Scher JU, Joshua V, Artacho A et al. (2016b) The lung microbiota in early rheumatoid
+arthritis and autoimmunity Microbiome 4: 60.
+Scher JU, Ubeda C, Equinda M et al. (2012) Periodontal disease and the oral microbiota in
+new-onset rheumatoid arthritis Arthritis Rheum 64: 3083-3094.
+Schlafer S, Meyer RL, Dige I & Regina VR (2017) Extracellular DNA Contributes to Dental
+Biofilm Stability Caries Res 51: 436-442.
+Schorpion A & Kolasinski SL (2017) Can Probiotic Supplements Improve Outcomes in
+Rheumatoid Arthritis? Curr Rheumatol Rep 19: 73.
+Schwenzer A, Quirke AM, Marzeda AM et al. (2017) Association of Distinct Fine Specificities
+of Anti-Citrullinated Peptide Antibodies With Elevated Immune Responses to Prevotella
+intermedia in a Subgroup of Patients With Rheumatoid Arthritis and Periodontitis Arthritis
+Rheumatol 69: 2303-2313.
+Sefik E, Geva-Zatorsky N, Oh S et al. (2015) MUCOSAL IMMUNOLOGY. Individual
+intestinal symbionts induce a distinct population of RORgamma(+) regulatory T cells Science
+349: 993-997.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Shepherd ES, DeLoache WC, Pruss KM, Whitaker WR & Sonnenburg JL (2018) An
+exclusive metabolic niche enables strain engraftment in the gut microbiota Nature 557: 434
+438.
+Shimada A, Kobayashi T, Ito S, Okada M, Murasawa A, Nakazono K & Yoshie H (2016)
+Expression of anti-Porphyromonas gingivalis peptidylarginine deiminase immunoglobulin G
+and peptidylarginine deiminase-4 in patients with rheumatoid arthritis and periodontitis J
+Periodontal Res 51: 103-111.
+Singh A, Wyant T, Anaya-Bergman C, Aduse-Opoku J, Brunner J, Laine ML, Curtis MA &
+Lewis JP (2011) The capsule of Porphyromonas gingivalis leads to a reduction in the host
+inflammatory response, evasion of phagocytosis, and increase in virulence Infect Immun 79:
+4533-4542.
+Sintim HO & Gursoy UK (2016) Biofilms as "Connectors" for Oral and Systems Medicine: A
+New Opportunity for Biomarkers, Molecular Targets, and Bacterial Eradication OMICS 20: 3
+11.
+So JS, Kwon HK, Lee CG, Yi HJ, Park JA, Lim SY, Hwang KC, Jeon YH & Im SH (2008)
+Lactobacillus casei suppresses experimental arthritis by down-regulating T helper 1 effector
+functions Mol Immunol 45: 2690-2699.
+Sturridge E (1918) Case of Rheumatoid Arthritis treated by Ionization of Periodontal
+Membrane Proc R Soc Med 11: 112-114.
+Taglialegna A, Lasa I & Valle J (2016) Amyloid Structures as Biofilm Matrix Scaffolds J
+Bacteriol 198: 2579-2588.
+Tan TG, Sefik E, Geva-Zatorsky N et al. (2016) Identifying species of symbiont bacteria from
+the human gut that, alone, can induce intestinal Th17 cells in mice Proc Natl Acad Sci U S A
+113: E8141-E8150.
+Tanoue T, Atarashi K & Honda K (2016) Development and maintenance of intestinal
+regulatory T cells Nat Rev Immunol 16: 295-309.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Temoin S, Chakaki A, Askari A, El-Halaby A, Fitzgerald S, Marcus RE, Han YW & Bissada
+NF (2012) Identification of oral bacterial DNA in synovial fluid of patients with arthritis with
+native and failed prosthetic joints J Clin Rheumatol 18: 117-121.
+Tieri P, Zhou X, Zhu L & Nardini C (2014) Multi-omic landscape of rheumatoid arthritis: re
+evaluation of drug adverse effects Front Cell Dev Biol 2: 59.
+Tolo K & Jorkjend L (1990) Serum antibodies and loss of periodontal bone in patients with
+rheumatoid arthritis J Clin Periodontol 17: 288-291.
+Totaro MC, Cattani P, Ria F et al. (2013) Porphyromonas gingivalis and the pathogenesis of
+rheumatoid arthritis: analysis of various compartments including the synovial tissue Arthritis
+Res Ther 15: R66.
+Tsukasaki M, Komatsu N, Nagashima K, Nitta T, Pluemsakunthai W, Shukunami C, Iwakura
+Y, Nakashima T, Okamoto K & Takayanagi H (2018) Host defense against oral microbiota
+by bone-damaging T cells Nat Commun 9: 701.
+Turnbaugh PJ, Ley RE, Hamady M, Fraser-Liggett CM, Knight R & Gordon JI (2007) The
+human microbiome project Nature 449: 804-810.
+Tutuncu Z & Kavanaugh A (2007) Rheumatic disease in the elderly: rheumatoid arthritis
+Rheum Dis Clin North Am 33: 57-70.
+Uriarte SM, Edmisson JS & Jimenez-Flores E (2016) Human neutrophils and oral
+microbiota: a constant tug-of-war between a harmonious and a discordant coexistence
+Immunol Rev 273: 282-298.
+Vaghef-Mehrabany E, Alipour B, Homayouni-Rad A, Sharif SK, Asghari-Jafarabadi M &
+Zavvari S (2014) Probiotic supplementation improves inflammatory status in patients with
+rheumatoid arthritis Nutrition 30: 430-435.
+Valdes AM, Walter J, Segal E & Spector TD (2018) Role of the gut microbiota in nutrition
+and health BMJ 361: k2179.
+Valesini G, Gerardi MC, Iannuccelli C, Pacucci VA, Pendolino M & Shoenfeld Y (2015)
+Citrullination and autoimmunity Autoimmun Rev 14: 490-497.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+van Nood E, Vrieze A, Nieuwdorp M et al. (2013) Duodenal infusion of donor feces for
+recurrent Clostridium difficile N Engl J Med 368: 407-415.
+van Onna M & Boonen A (2016) The challenging interplay between rheumatoid arthritis,
+ageing and comorbidities BMC Musculoskelet Disord 17: 184.
+van Winkelhoff AJ & Slots J (1999) Actinobacillus actinomycetemcomitans and
+Porphyromonas gingivalis in nonoral infections Periodontol 2000 20: 122-135.
+von Schillde MA, Hormannsperger G, Weiher M et al. (2012) Lactocepin secreted by
+Lactobacillus exerts anti-inflammatory effects by selectively degrading proinflammatory
+chemokines Cell Host Microbe 11: 387-396.
+Vong L, Lorentz RJ, Assa A, Glogauer M & Sherman PM (2014) Probiotic Lactobacillus
+rhamnosus inhibits the formation of neutrophil extracellular traps J Immunol 192: 1870-1877.
+Vong L, Pinnell LJ, Maattanen P, Yeung CW, Lurz E & Sherman PM (2015) Selective
+enrichment of commensal gut bacteria protects against Citrobacter rodentium-induced colitis
+Am J Physiol Gastrointest Liver Physiol 309: G181-92.
+Wang W, Shao S, Jiao Z, Guo M, Xu H & Wang S (2012) The Th17/Treg imbalance and
+cytokine environment in peripheral blood of patients with rheumatoid arthritis Rheumatol Int
+32: 887-893.
+Wang WL, Xu SY, Ren ZG, Tao L, Jiang JW & Zheng SS (2015) Application of
+metagenomics in the human gut microbiome World J Gastroenterol 21: 803-814.
+Wegner N, Wait R, Sroka A, Eick S, Nguyen KA, Lundberg K, Kinloch A, Culshaw S,
+Potempa J & Venables PJ (2010) Peptidylarginine deiminase from Porphyromonas gingivalis
+citrullinates human fibrinogen and alpha-enolase: implications for autoimmunity in
+rheumatoid arthritis Arthritis Rheum 62: 2662-2672.
+Westermark GT, Fandrich M & Westermark P (2015) AA amyloidosis: pathogenesis and
+targeted therapy Annu Rev Pathol 10: 321-344.
+White PC, Chicca IJ, Cooper PR, Milward MR & Chapple IL (2016) Neutrophil Extracellular
+Traps in Periodontitis: A Web of Intrigue J Dent Res 95: 26-34.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Witalison EE, Thompson PR & Hofseth LJ (2015) Protein Arginine Deiminases and
+Associated Citrullination: Physiological Functions and Diseases Associated with
+Dysregulation Curr Drug Targets 16: 700-710.
+Wright HL, Moots RJ & Edwards SW (2014) The multifactorial role of neutrophils in
+rheumatoid arthritis Nat Rev Rheumatol 10: 593-601.
+Wu HJ & Wu E (2012) The role of gut microbiota in immune homeostasis and autoimmunity
+Gut Microbes 3: 4-14.
+Wu HJ, Ivanov II, Darce J, Hattori K, Shima T, Umesaki Y, Littman DR, Benoist C & Mathis
+D (2010) Gut-residing segmented filamentous bacteria drive autoimmune arthritis via T
+helper 17 cells Immunity 32: 815-827.
+Wu SA, Yeh KW, Lee WI, Yao TC, Kuo ML, Huang B & Huang JL (2013) Impaired
+phagocytosis and susceptibility to infection in pediatric-onset systemic lupus erythematosus
+Lupus 22: 279-288.
+Yee M, Kim S, Sethi P, Duzgunes N & Konopka K (2014) Porphyromonas gingivalis
+stimulates IL-6 and IL-8 secretion in GMSM-K, HSC-3 and H413 oral epithelial cells
+Anaerobe 28: 62-67.
+Zargar A, Quan DN, Carter KK, Guo M, Sintim HO, Payne GF & Bentley WE (2015)
+Bacterial secretions of nonpathogenic Escherichia coli elicit inflammatory pathways: a closer
+investigation of interkingdom signaling MBio 6: e00025-15.
+Zhang X, Zhang D, Jia H et al. (2015) The oral and gut microbiomes are perturbed in
+rheumatoid arthritis and partly normalized after treatment Nat Med 21: 895-905.
+Zhao L, Jiang Z, Jiang Y, Ma N, Zhang Y, Feng L & Wang K (2013) IL-22+ CD4+ T cells in
+patients with rheumatoid arthritis Int J Rheum Dis 16: 518-526.
+Zijnge V, van Leeuwen MB, Degener JE, Abbas F, Thurnheer T, Gmur R & Harmsen HJ
+(2010) Oral biofilm architecture on natural teeth PLoS One 5: e9321.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Figure 1. Model of the influence of oral and gut microbiomes on RA
+Dysbiosis of the oral microbiome is mediated by the keystone pathogen Porphyromonas gingivalis. This bacterium, through direct and indirect increase of the citrullination burden, may mediate ACPA production in the oral cavity. Additionally, P. gingivalis may be involved in gut dysbiosis due to its purported translocation to the gut. Gut dysbiosis, in turn, leads to the production of Th1, Th17 cells, and pro inflammatory cytokines, all of which can enter the blood stream and localize in lymphoid tissues. In here, they can activate autoreactive B cells, which produce ACPAs. ACPAs produced both in the oral cavity and in the lymphoid tissues can migrate to the joints and potentially contribute to RA onset. Two other related sources of damage in the joints are IL-17-induced osteoclastogenesis and aberrant concentration of citrullinated proteins. Osteoclastogenesis can be directly mediated by IL-17 produced by Th17 cells, which can migrate from the gut to the joints. Moreover, in case of an inflammatory status of the joints due to the potential translocation of P. gingivalis components, high levels of citrullinated peptides are produced. When these peptides are targeted by ACPAs in individuals with a genetic predisposition, RA can develop.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Figure 2. Oral microbiome-driven mechanisms that potentially contribute to RA
+Members of the oral microbiome, such as Porphyromonas gingivalis and Aggregatibacter actinomycetemcomitans, are actors in the complex interplay of mechanisms leading to the production of ACPAs. P. gingivalis can mediate the creation of citrullinated proteins through secretion of gingipains and PPAD. In turn, bacterial citrullinated proteins might elicit ACPA formation in genetically predisposed subjects via molecular mimicry. Additionally, P. gingivalis can indirectly contribute to citrullination by mediating proinflammatory events. Indeed, through secretion of quorum sensing molecules, such as AI-2, and through gingipains and lipopolysaccharide, P. gingivalis is able to promote inflammation and dysbiosis. Dysbiosis in turn triggers inflammation, which is favorable for the persistence of dysbiotic bacteria, creating a positive feedback loop between the two phenomena. In this scenario, epithelial cells secrete the proinflammatory cytokine IL-8, which recruits and activates neutrophils, promoting enhanced NETosis. Consequently, intracellular citrullinated antigens, such as citrullinated histones, are exposed and released in the extracellular milieu. This release of citrullinated epitopes might be an additional driver for the rise of ACPAs in genetically predisposed individuals. Moreover, the human PAD enzyme PAD4 is simultaneously released in the extracellular environment upon the neutrophil lytic event. The calcium-rich conditions of the extracellular milieu might lead PAD4 to hypercitrullinate human proteins, thus increasing the overall citrullination burden and potentially resulting in ACPA formation. A. actinomycetemcomitans may also break the tolerance against citrullinated antigens, driving ACPA production by B cells in genetically predisposed individuals with its enzyme LtxA. This protein, in fact, is responsible for permeabilizing the neutrophil membrane, allowing the release of PAD4.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Figure 3. Visualization of Porphyromonas gingivalis in the oral biofilm
+Fluorescent in situ hybridization (FISH) analysis of an in vivo grown oral biofilm shows microcolonies of P. gingivalis, stained in green, that are localized in the top layer of the biofilm. P. gingivalis was visualized using the FISH probe PG477FITC, and additional eubacteria in the biofilm (red background staining) were visualized with the FISH probe EUB338Cy3 as described in Zijnge et al. (2010).
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Figure 4. Neutrophil recruitment in periodontitis
+PAD4 staining shows the enhanced recruitment of neutrophils in the periodontal tissue of a periodontitis patient. Presence of PAD4 (in brown) is indicative of neutrophil localization.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Figure 5. Alterations of the gut microbiome composition lead to an immune imbalance
+(A) In healthy individuals, the gut microbiome is in a eubiotic state. Antigen presenting cells, including T cells, sense microbial components via Toll-like receptor (TLR) recognition, triggering production of balanced levels of proinflammatory and anti-inflammatory mediators. (B) Environmental, microbial and genetic factors influence the composition of the gut microbiome, leading to dysbiosis. Overgrowth of certain bacterial species, such as Prevotella copri, stimulates Th1 cell responses, and simultaneously inhibits the growth of Bacteroides fragilis, which is responsible for Treg stimulation through secretion of polysaccharide A (PSA). Moreover, bacterial curli in biofilms are sensed by TLR in macrophages, which respond by secreting IL1-β, a Th17-activating cytokine. In mice, segmented filamentous bacteria (SFB) also induce Th17 differentiation by stimulating gut epithelial cells to produce serum amyloid A (SAA). Proinflammatory cytokines and T helper cells can disseminate throughout the body via the blood stream and can, therefore, promote inflammation and autoimmunity in genetically predisposed individuals.
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Table 1. List of oral bacteria associated with RA pathogenesis, and related mechanisms.
+Bacteria implicated
+Mechanisti c
+insight linking the oral microbiom e to RA
+Methodology Study findings Study
+P. gingivalis
+
+Correlation of antibody responses against P. gingivalis and/or P. gingivalis proteins, determined by ELISA, with RA.
+Anti-P. gingivalis levels
+higher in patients with RA vs non-RA controls.
+(Tolo et al. 1990)
+Significantly elevated AntiRgpB antibodies in PD vs non-PD, RA vs non-RA and ACPA+ RA vs ACPA- RA groups. Significant correlation between antiRgpB antibodies and RA even more than with smoking.
+(Kharlamova et al. 2016)
+Anti-P. gingivalis levels
+higher in patients with RA vs non-RA, and in ACPA+ RA vs ACPA- RA groups.
+(Hitchon et al. 2010)
+Significant association between anti-PPAD antibodies and ACPAs.
+(Shimada et al. 2016)
+Anti-PPAD response elevated in RA vs non-RA and PD vs non-PD groups.
+(Quirke et al. 2014)
+Anti-PPAD response does not correlate with ACPAs and disease activity in RA. AntiPPAD antibody levels are significantly lower in PD+ RA patients compared PD- RA.
+(Konig et al. 2014)
+Molecular mimicry
+Cross reactivity of human citrullinated
+Antibodies against an immunodominant epitope in citrullinated human alpha enolase cross-reacted with
+(Lundberg et al. 2008)
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+proteins with bacterial citrullinated proteins determined by ELISA, immunoblottin g and/or mass spectrometry.
+citrullinated P. gingivalis enolase.
+ACPAs cross-reacted with outer membrane antigens and citrullinated P. gingivalis enolase.
+(Li et al. 2016)
+Induction of Th17
+responses
+Th17 representation in ex vivo periodontal tissues of PD patients.
+In vitro cytokine production by cells exposed to P.
+gingivalis.
+Large number of Th17 and enhanced IL-17 production in PD tissues compared to controls. Production of Th17 related cytokines induced by P. gingivalis, a mechanism favored by P. gingivalis proteases.
+(Moutsopoulos et al. 2012)
+Induction of periodontitis in mice and subsequent Th17 detection in selected tissues.
+Accumulation of Th17 in the oral mucosa and draining lymph nodes induced by oral microbiota.
+(Tsukasaki et al. 2018)
+Induction of periodontitis in experimental arthritis mice model with in vitro exposure of lymph node cells to both bacteria.
+Periodontitis induced by both bacteria significantly aggravated arthritis, which was characterized by predominant Th17 cell responses in draining lymph nodes. Th17 induction by P. gingivalis and P. nigrescens was strongly dependent on the activation of antigen presenting cells via TLR2 and was enhanced by the production of IL-1 by these cells.
+(de Aquino et al. 2014)
+PPAD citrullination
+Infection with PPADproficient or deficient P. gingivalis of an experimental arthritisinduced mice model.
+P. gingivalis infection aggravated arthritic symptoms in a PPADmediated manner.
+Significantly higher levels of autoantibodies and citrullinated proteins observed in mice infected with PPAD-proficient P.
+(Maresz et al. 2013)
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+gingivalis.
+Increased arthritic symptoms and ACPA levels observed in mice infected with PPADproficient P. gingivalis.
+(Gully et al. 2014)
+Microbial translocatio n
+Oral infection with “red complex” bacteria prior to induction of arthritis in mice.
+Detection of bacteria in remote tissues by PCR and FISH.
+Presence of periodontal bacteria in synovial joints correlated with arthritis severity. Presence of P. gingivalis in the perinuclear area of cells in joint tissues.
+(Chukkapalli et al. 2016)
+Detection of bacterial DNA by PCR in subgingival dental plaque, synovial fluid, and serum of RA patients with PD.
+P. gingivalis and P.
+intermedia were the species more often found in the subgingival dental plaque and synovial fluid of RA patients with PD.
+(Martinez-Martinez et al. 2009)
+Synovial fluid and tissues of RA patients were examined for the presence of P. gingivalis DNA determined by PCR.
+Higher levels of P. gingivalis DNA found in synovial tissues of RA patients compared to control.
+(Totaro et al. 2013)
+Modulation of the gut microbiome
+Oral infection with P.
+gingivalis or P. intermedia with subsequent arthritis induction. Determination of changes in gut immune system and gut microbiome composition.
+P. gingivalis significantly aggravated arthritis, increased Th17 proportions and IL-17 production, and changed the gut microbiome composition.
+(Sato et al. 2017)
+A.actinomy cetemcomit
+Hypercitrulli nation
+Mass spectrometry
+RA joint citrullinome mirrors the one in the PD oral
+(Konig et al. 2016)
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+ans
+(Aa)
+induced by LtxA of Aa
+of gingival crevicular fluid.
+In vitro
+challenge of human neutrophils.
+Correlation between antiAa responses and RA and ACPAs, by ELISA.
+environment. Hypercitrullination in human neutrophils induced by the pore-forming toxin LtxA of Aa. Neutrophil challenge with LtxA generated citrullinated RA autoantigens. Anti-LtxA and anti- Aa responses correlated with ACPAs and RA.
+Prevotella
+intermedia 
+Mass spectrometry of gingival crevicular fluid.
+ELISA of selected citrullinated peptides performed on RA serum.
+Antibody responses against a novel citrullinated peptide cCK13‐1 were elevated in RA patients. Anti–cCK13‐1 and anti‐cTNC5 were associated with anti-P. intermedia responses.
+(Schwenzer et al. 2017)
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018
+
+
+Table 2. List of microbiomes associated with RA pathogenesis, and related mechanisms.
+Microbiome
+implicated Methodology Study findings Study
+Oral
+16S rRNA
+gene sequencing of
+subgingival plaque samples
+Higher abundance of Gram-negative inflamophilic bacteria, including Prevotella
+spp.and Leptotrichia spp. in RA patients, compared to non-RA controls.
+Cryptobacterium curtum as a discriminant between RA and non-RA patients
+(Lopez-Oliva et al. 2018)
+Oral
+16S rRNA
+gene sequencing of
+subgingival plaque samples.
+ELISA
+Lower abundance of A. germinatus, Haemophilus spp., Aggregatibacter spp., Porphyromonas spp., Prevotella spp., Treponema spp. in RA patients compared to OA controls.
+(Mikuls et al. 2018)
+Oral
+Pyrosequencing of
+subgingival plaque samples
+ELISA
+Higher abundance of Prevotella spp. and Leptotrichia spp. in newonset RA patients. ACPA correlated with A. germinatus. Similar exposure to P. gingivalis among groups.
+(Scher et al. 2012)
+Oral and gut
+Metagenomic shotgun
+sequencing of fecal, dental and salivary samples
+Lower abundance of Haemophilus spp. and higher abundance of
+Lactobacillus salivarius in RA patients vs non-RA controls.
+(Zhang et al. 2015)
+Downloaded from https://academic.oup.com/femsre/advance-article-abstract/doi/10.1093/femsre/fuy035/5097781 by Georgetown University Library user on 17 September 2018

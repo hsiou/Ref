@@ -1,0 +1,2 @@
+pyeuropepmc==3.1.0
+pypdf==6.21.1

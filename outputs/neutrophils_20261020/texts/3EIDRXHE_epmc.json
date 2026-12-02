@@ -1,0 +1,324 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.biomaterials.2026.124028\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41628533",
+        "source": "MED",
+        "pmid": "41628533",
+        "doi": "10.1016/j.biomaterials.2026.124028",
+        "title": "The increasing N2/N1 neutrophil ratio over time in human fracture hematoma indicates a transition from inflammation to regeneration.",
+        "authorString": "Lu F, Groven RVM, Lodewijks AJL, Poeze M, van Griensven M, Blokhuis TJ.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Lu F",
+              "lastName": "Lu",
+              "firstName": "Fangzhou",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Maastricht, 6229 ER, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands. Electronic address: fangzhoulu35@163.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Groven RVM",
+              "lastName": "Groven",
+              "firstName": "Rald V M",
+              "initials": "RVM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Maastricht, 6229 ER, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lodewijks AJL",
+              "lastName": "Lodewijks",
+              "firstName": "Anna J L",
+              "initials": "AJL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands; NUTRIM, Institute of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Poeze M",
+              "lastName": "Poeze",
+              "firstName": "Martijn",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands; NUTRIM, Institute of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Griensven M",
+              "lastName": "van Griensven",
+              "firstName": "Martijn",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5104-9881"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Maastricht, 6229 ER, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Blokhuis TJ",
+              "lastName": "Blokhuis",
+              "firstName": "Taco J",
+              "initials": "TJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands; NUTRIM, Institute of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, the Netherlands."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5104-9881"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "330",
+          "journalIssueId": 4142851,
+          "dateOfPublication": "2026 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Biomaterials",
+            "title": "Biomaterials",
+            "essn": "1878-5905",
+            "issn": "0142-9612",
+            "isoabbreviation": "Biomaterials",
+            "nlmid": "8100316"
+          },
+          "printPublicationDate": "2026-07-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "124028",
+        "abstractText": "<h4>Objectives</h4>Fracture hematoma (FH) initiates fracture healing and is key in the inflammatory phase. Neutrophils, the first infiltrating cells, play a dual role in this process. The discovery of pro-inflammatory N1 and regenerative N2 neutrophil phenotypes provides new insights into their functions. This study aims to investigate the presence, dynamics, and osteogenic effects of N1 and N2 neutrophils in human FH.<h4>Methods</h4>Human neutrophils were polarized into N1 and N2 phenotypes in vitro. CD15 and CD16 served as general markers, while CD54, CD95, and CD182 expression and TNF-α, IL-8, MCP-1, and SDF-1α secretion characterized N1/N2 polarization. After validation, 15 FH samples (4-14 days post-trauma) were analyzed by flow cytometry and immunofluorescence to determine the N2/N1 ratio and its temporal trend. Functional assays assessed their influence on human BMSC osteogenesis in co-culture.<h4>Results</h4>In vitro, N1 neutrophils expressed high CD54 and CD95 and secreted elevated TNF-α, IL-8, MCP-1, and SDF-1α, whereas N2 cells showed increased CD182 and SDF-1α. Both phenotypes were detected in human FH, with a rising N2/N1 ratio over time, indicating a shift from inflammation to regeneration. Functionally, N1 neutrophils counteracted N0-induced inhibition of early osteogenesis but reduced cell metabolism, while N2 neutrophils alleviated N0-mediated suppression of late mineralization.<h4>Conclusions</h4>Our findings provide the first evidence of the coexistence and temporal evolution of N1 and N2 neutrophils within human fracture hematoma, consistent with their polarization characteristics observed in vitro. Moreover, these phenotypes exert distinct effects on osteogenesis, in alignment with the progressive increase of the N2/N1 ratio in vivo, supporting the gradual transition from inflammation to regeneration during the human fracture-healing cascade. Collectively, this study advances the understanding of neutrophil heterogeneity in bone regeneration and bridges fundamental immunobiological mechanisms with potential clinical translation.",
+        "affiliation": "Department of Cell Biology-Inspired Tissue Engineering, MERLN Institute for Technology-Inspired Regenerative Medicine, Maastricht University, Maastricht, 6229 ER, the Netherlands; Division of Trauma Surgery, Department of Surgery, Maastricht University Medical Center, Maastricht, 6229 HX, the Netherlands. Electronic address: fangzhoulu35@163.com.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mesenchymal Stem Cells",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Hematoma",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Bone Regeneration"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Fracture Healing"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Osteogenesis"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Fractures, Bone",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CO",
+                    "qualifierName": "complications"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Bone regeneration",
+            "bone marrow mesenchymal stem cell",
+            "Fracture Healing",
+            "Fracture Hematoma",
+            "N1 And N2 Neutrophil Phenotypes"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.biomaterials.2026.124028"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-07-06",
+        "dateOfCreation": "2026-02-02",
+        "dateOfRevision": "2026-07-06",
+        "electronicPublicationDate": "2026-01-30",
+        "firstPublicationDate": "2026-01-30",
+        "firstIndexDate": "2026-02-06",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

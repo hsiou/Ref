@@ -1,0 +1,5434 @@
+[
+  {
+    "key": "PKBA3DSC",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/PKBA3DSC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/PKBA3DSC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/BUB6K4Y4",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2686853
+      }
+    },
+    "meta": {
+      "creatorSummary": "Xu 等",
+      "parsedDate": "2018",
+      "numChildren": 5
+    },
+    "data": {
+      "key": "PKBA3DSC",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Gr-1+ Cells Other Than Ly6G+ Neutrophils Limit Virus Replication and Promote Myocardial Inflammation and Fibrosis Following Coxsackievirus B3 Infection of Mice",
+      "abstractNote": "Coxsackievirus B3 (CVB3) is the primary cause of viral myocarditis. An early and abundant neutrophil accumulation in the myocardium is a hallmark of early CVB3 infection. Yet the relative contribution of neutrophils to host susceptibility to CVB3 myocarditis remains largely unknown. Herein, peripheral neutrophil depletion was implemented in a BALB/c mouse model of acute CVB3 myocarditis using the specific 1A-8 (anti-Ly6G) or a RB6-8C5 (anti-Gr-1) mAb covering a wide range. Anti-Ly6G treatment led to systemic neutropenia throughout the disease, but did not alter virus replication, disease susceptibility and histopathological changes in the heart and pancreas of mice. In contrast, depletion of both neutrophils and monocytes/macrophages by anti-Gr-1 mAb prior to and after infection significantly promoted susceptibility of mice to CVB3 infection which was associated with exacerbated cardiac and pancreatic viral load. However, depletion of Gr1+ cells significantly suppressed acute myocarditis and pancreatic acini destruction at day 7 post infection via reducing Ly6C(high) monocyte population in the circulation. Additionally, cardiac interstitial fibrosis was not affected by neutrophil depletion, whereas Gr-1+ cells other than neutrophils increased cardiac fibrosis at day 21 p.i. by increasing cardiac expression of profibrotic cytokine TNF-alpha and TGF-beta. Thus, Neutrophil function is most likely not essential for CVB3 control and peripheral neutrophils play dispensable role in the pathogenesis of acute myocarditis and pancreatitis during CVB3 infection. Whereas Gr-1+ cells other than neutrophils play a major role in limiting viral replication while promoting myocardial and pancreatic inflammatory injury and fibrosis.",
+      "date": "2018",
+      "volume": "8",
+      "pages": "157",
+      "publicationTitle": "Front Cell Infect Microbiol",
+      "DOI": "10.3389/fcimb.2018.00157",
+      "citationKey": "xuGr1+CellsOther2018",
+      "ISSN": "2235-2988 (Electronic) 2235-2988 (Linking)",
+      "PMCID": "PMC5962688",
+      "creators": [
+        {
+          "firstName": "D.",
+          "lastName": "Xu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P.",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Yang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Q.",
+          "lastName": "Qian",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Wei",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W.",
+          "lastName": "Xu",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Coxsackievirus B3"
+        },
+        {
+          "tag": "fibrosis"
+        },
+        {
+          "tag": "monocyte"
+        },
+        {
+          "tag": "neutrophil"
+        },
+        {
+          "tag": "viral myocarditis"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:46Z",
+      "dateModified": "2026-10-20T03:29:46Z"
+    }
+  },
+  {
+    "key": "5CW49QD8",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/5CW49QD8",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/5CW49QD8",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/LPGLWQUV",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 6200905
+      }
+    },
+    "meta": {
+      "creatorSummary": "Zhang 等",
+      "parsedDate": "2015",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "5CW49QD8",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophil ageing is regulated by the microbiome",
+      "date": "2015",
+      "volume": "525",
+      "pages": "528-532",
+      "publicationTitle": "Nature",
+      "DOI": "10.1038/nature15367",
+      "citationKey": "zhangNeutrophilAgeingRegulated2015",
+      "issue": "7570",
+      "journalAbbreviation": "Nature",
+      "ISSN": "0028-0836 1476-4687",
+      "creators": [
+        {
+          "firstName": "Dachuan",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Grace",
+          "lastName": "Chen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Deepa",
+          "lastName": "Manwani",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Arthur",
+          "lastName": "Mortha",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Chunliang",
+          "lastName": "Xu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jeremiah J.",
+          "lastName": "Faith",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Robert D.",
+          "lastName": "Burk",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yuya",
+          "lastName": "Kunisaki",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jung-Eun",
+          "lastName": "Jang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Christoph",
+          "lastName": "Scheiermann",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Miriam",
+          "lastName": "Merad",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Paul S.",
+          "lastName": "Frenette",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:45Z",
+      "dateModified": "2026-10-20T03:29:45Z"
+    }
+  },
+  {
+    "key": "S787JF2Z",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/S787JF2Z",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/S787JF2Z",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/8HMIRC9N",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 239354
+      }
+    },
+    "meta": {
+      "creatorSummary": "Aratani",
+      "parsedDate": "2018-02-15",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "S787JF2Z",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Myeloperoxidase: Its role for host defense, inflammation, and neutrophil function",
+      "abstractNote": "Myeloperoxidase (MPO) is a heme-containing peroxidase expressed mainly in neutrophils and to a lesser degree in monocytes. In the presence of hydrogen peroxide and halides, MPO catalyzes the formation of reactive oxygen intermediates, including hypochlorous acid (HOCl). The MPO/HOCl system plays an important role in microbial killing by neutrophils. In addition, MPO has been demonstrated to be a local mediator of tissue damage and the resulting inflammation in various inflammatory diseases. These findings have implicated MPO as an important therapeutic target in the treatment of inflammatory conditions. In contrast to its injurious effects at sites of inflammation, recent studies using animal models of various inflammatory diseases have demonstrated that MPO deficiency results in the exaggeration of inflammatory response, and that it affects neutrophil functions including cytokine production. Given these diverse effects, a growing interest has emerged in the role of this well-studied enzyme in health and disease.",
+      "date": "Feb 15 2018",
+      "volume": "640",
+      "pages": "47-52",
+      "publicationTitle": "Arch Biochem Biophys",
+      "DOI": "10.1016/j.abb.2018.01.004",
+      "citationKey": "arataniMyeloperoxidaseItsRole2018",
+      "ISSN": "1096-0384 (Electronic) 0003-9861 (Linking)",
+      "creators": [
+        {
+          "firstName": "Y.",
+          "lastName": "Aratani",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Cytokine"
+        },
+        {
+          "tag": "*Host defense"
+        },
+        {
+          "tag": "*Inflammation"
+        },
+        {
+          "tag": "*Myeloperoxidase"
+        },
+        {
+          "tag": "*Neutrophil"
+        },
+        {
+          "tag": "*Reactive oxygen species"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Inflammation/*enzymology"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "Mice, Knockout"
+        },
+        {
+          "tag": "Neutrophils/*immunology"
+        },
+        {
+          "tag": "Peroxidase/genetics/*metabolism"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:44Z",
+      "dateModified": "2026-10-20T03:29:44Z"
+    }
+  },
+  {
+    "key": "LBEQWIY5",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/LBEQWIY5",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/LBEQWIY5",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/4P4T4CFM",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 3861707
+      }
+    },
+    "meta": {
+      "creatorSummary": "Gavin 等",
+      "parsedDate": "2018-09",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "LBEQWIY5",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "PLD3 and PLD4 are single-stranded acid exonucleases that regulate endosomal nucleic-acid sensing",
+      "abstractNote": "The sensing of microbial genetic material by leukocytes often elicits beneficial pro-inflammatory cytokines, but dysregulated responses can cause severe pathogenesis. Genome-wide association studies have linked the gene encoding phospholipase D3 (PLD3) to Alzheimer's disease and have linked PLD4 to rheumatoid arthritis and systemic sclerosis. PLD3 and PLD4 are endolysosomal proteins whose functions are obscure. Here, PLD4-deficient mice were found to have an inflammatory disease, marked by elevated levels of interferon-gamma (IFN-gamma) and splenomegaly. These phenotypes were traced to altered responsiveness of PLD4-deficient dendritic cells to ligands of the single-stranded DNA sensor TLR9. Macrophages from PLD3-deficient mice also had exaggerated TLR9 responses. Although PLD4 and PLD3 were presumed to be phospholipases, we found that they are 5' exonucleases, probably identical to spleen phosphodiesterase, that break down TLR9 ligands. Mice deficient in both PLD3 and PLD4 developed lethal liver inflammation in early life, which indicates that both enzymes are needed to regulate inflammatory cytokine responses via the degradation of nucleic acids.",
+      "date": "Sep 2018",
+      "volume": "19",
+      "pages": "942-953",
+      "publicationTitle": "Nat Immunol",
+      "DOI": "10.1038/s41590-018-0179-y",
+      "citationKey": "gavinPLD3PLD4Are2018",
+      "issue": "9",
+      "ISSN": "1529-2916 (Electronic) 1529-2908 (Linking)",
+      "creators": [
+        {
+          "firstName": "A. L.",
+          "lastName": "Gavin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Huang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Huber",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Martensson",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "V.",
+          "lastName": "Tardif",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P. D.",
+          "lastName": "Skog",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. R.",
+          "lastName": "Blane",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. C.",
+          "lastName": "Thinnes",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K.",
+          "lastName": "Osborn",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. S.",
+          "lastName": "Chong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "F.",
+          "lastName": "Kargaran",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P.",
+          "lastName": "Kimm",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Zeitjian",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R. L.",
+          "lastName": "Sielski",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Briggs",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S. R.",
+          "lastName": "Schulz",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Zarpellon",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "B.",
+          "lastName": "Cravatt",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "E. S.",
+          "lastName": "Pang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Teijaro",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. C.",
+          "lastName": "de la Torre",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "O'Keeffe",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Hochrein",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Damme",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Teyton",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "B. R.",
+          "lastName": "Lawson",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Nemazee",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:42Z",
+      "dateModified": "2026-10-20T03:29:42Z"
+    }
+  },
+  {
+    "key": "GYW3KHNC",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/GYW3KHNC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/GYW3KHNC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/2PYDIUSU",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 519245
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Garley⁩和⁨Jablonska⁩",
+      "parsedDate": "2018-02",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "GYW3KHNC",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Heterogeneity Among Neutrophils",
+      "abstractNote": "Neutrophils (PMNs) play a key role in innate defence mechanisms. Generally, PMNs were considered to have a homogeneous population of mature and diversified cells. It seems, however, that their pleiotropic action results from the existence of different subpopulations in this group of cells. There are data that confirm the involvement of PMNs in the direct activation of other cells in non-specific response, as well as specialised cells in specific response. For example, there have been observations of PMNs with different levels of activity in relation to lymphocytes, and a population was identified which had characteristics similar to those of cells which are capable of presenting antigens. There are also reports of PMNs which demonstrate different survival time or capacity for chemotaxis. Other studies suggest that the neutrophil response to Staphylococcus aureus is diverse (not identical among all neutrophil). There are also reports of PMNs with varying activity during inflammation, which might explain many as yet unknown pathophysiological aspects of their hyperreactivity. The functional dualism of PMNs in the course of neoplastic disorders raises a lot of controversy. This paper presents the current state of knowledge of the heterogeneity of PMNs and their potential roles in different stages of disease.",
+      "date": "Feb 2018",
+      "volume": "66",
+      "pages": "21-30",
+      "publicationTitle": "Arch Immunol Ther Exp (Warsz)",
+      "DOI": "10.1007/s00005-017-0476-4",
+      "citationKey": "garleyHeterogeneityNeutrophils2018",
+      "issue": "1",
+      "ISSN": "1661-4917 (Electronic) 0004-069X (Linking)",
+      "PMCID": "PMC5767199",
+      "creators": [
+        {
+          "firstName": "M.",
+          "lastName": "Garley",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "E.",
+          "lastName": "Jablonska",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Biodiversity"
+        },
+        {
+          "tag": "Chemotaxis"
+        },
+        {
+          "tag": "Heterogeneity"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Inflammation"
+        },
+        {
+          "tag": "Neoplasms/*immunology"
+        },
+        {
+          "tag": "Neutrophils"
+        },
+        {
+          "tag": "Neutrophils/*physiology"
+        },
+        {
+          "tag": "PMNs"
+        },
+        {
+          "tag": "Populations"
+        },
+        {
+          "tag": "Staphylococcal Infections/*immunology"
+        },
+        {
+          "tag": "Staphylococcus aureus/*immunology"
+        },
+        {
+          "tag": "Subpopulations"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:41Z",
+      "dateModified": "2026-10-20T03:29:41Z"
+    }
+  },
+  {
+    "key": "VAPP4KEC",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/VAPP4KEC",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/VAPP4KEC",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/4BY4LWWF",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1215404
+      }
+    },
+    "meta": {
+      "creatorSummary": "Minasyan",
+      "parsedDate": "2018-04",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "VAPP4KEC",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Phagocytosis and oxycytosis: two arms of human innate immunity",
+      "abstractNote": "Human innate immunity operates in two compartments: extravascular (the tissues) and intravascular (the bloodstream). Physical conditions (fluid dynamics) in the compartments are different and, as a result, bactericidal mechanisms and involved cells are different as well. In relatively static media (the tissues, lymph nodes), bacteria are killed by phagocytes; in dynamic media (the bloodstream), bacteria are killed by erythrocytes. In the tissues and lymph nodes, resident macrophages and transmigrated from blood leukocytes (neutrophils and monocytes) recognize, engulf, kill, and digest bacteria; the clearance of the bloodstream from bacteria is performed by oxycytosis: erythrocytes catch bacteria by electric charge attraction and kill them by the oxygen released from oxyhemoglobin. Killed by erythrocytes, bacteria are decomposed and digested in the liver and the spleen. Phagocytosis by leukocytes in the tissues and oxycytosis by erythrocytes in the bloodstream are the main bactericidal mechanisms of human innate immunity.",
+      "date": "Apr 2018",
+      "volume": "66",
+      "pages": "271-280",
+      "publicationTitle": "Immunol Res",
+      "DOI": "10.1007/s12026-018-8988-5",
+      "citationKey": "minasyanPhagocytosisOxycytosisTwo2018",
+      "issue": "2",
+      "ISSN": "1559-0755 (Electronic) 0257-277X (Linking)",
+      "creators": [
+        {
+          "firstName": "H.",
+          "lastName": "Minasyan",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Bacteremia"
+        },
+        {
+          "tag": "*Innate immunity"
+        },
+        {
+          "tag": "*Oxycytosis"
+        },
+        {
+          "tag": "*Phagocytosis"
+        },
+        {
+          "tag": "Bacteria/*immunology"
+        },
+        {
+          "tag": "Bacterial Infections/*immunology"
+        },
+        {
+          "tag": "Erythrocytes/*immunology"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Liver/immunology"
+        },
+        {
+          "tag": "Oxygen/immunology"
+        },
+        {
+          "tag": "Oxyhemoglobins/immunology"
+        },
+        {
+          "tag": "Phagocytes/*immunology"
+        },
+        {
+          "tag": "Phagocytosis/*immunology"
+        },
+        {
+          "tag": "Spleen/immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:40Z",
+      "dateModified": "2026-10-20T03:29:40Z"
+    }
+  },
+  {
+    "key": "5NQQ744X",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/5NQQ744X",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/5NQQ744X",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/LR8C8GX6",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1479127
+      }
+    },
+    "meta": {
+      "creatorSummary": "du Teil Espina 等",
+      "parsedDate": "2019-01-01",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "5NQQ744X",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Talk to your gut: the oral-gut microbiome axis and its immunomodulatory role in the etiology of rheumatoid arthritis",
+      "abstractNote": "Microbial communities inhabiting the human body, collectively called the microbiome, are critical modulators of immunity. This notion is underpinned by associations between changes in the microbiome and particular autoimmune disorders. Specifically, in rheumatoid arthritis, one of the most frequently occurring autoimmune disorders worldwide, changes in the oral and gut microbiomes have been implicated in the loss of tolerance against self-antigens and in increased inflammatory events promoting the damage of joints. In the present review, we highlight recently gained insights in the roles of microbes in the etiology of rheumatoid arthritis. In addition, we address important immunomodulatory processes, including biofilm formation and neutrophil function, which have been implicated in host-microbe interactions relevant for rheumatoid arthritis. Lastly, we present recent advances in the development and evaluation of emerging microbiome-based therapeutic approaches. Altogether, we conclude that the key to uncovering the etiopathogenesis of rheumatoid arthritis will lie in the immunomodulatory functions of the oral and gut microbiomes.",
+      "date": "Jan 1 2019",
+      "volume": "43",
+      "pages": "1-18",
+      "publicationTitle": "FEMS Microbiol Rev",
+      "DOI": "10.1093/femsre/fuy035",
+      "citationKey": "duteilespinaTalkYourGut2019",
+      "issue": "1",
+      "ISSN": "1574-6976 (Electronic) 0168-6445 (Linking)",
+      "creators": [
+        {
+          "firstName": "M.",
+          "lastName": "du Teil Espina",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Gabarrini",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. J. M.",
+          "lastName": "Harmsen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Westra",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. J.",
+          "lastName": "van Winkelhoff",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. M.",
+          "lastName": "van Dijl",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Immunomodulation"
+        },
+        {
+          "tag": "Arthritis, Rheumatoid/etiology/*immunology/microbiology/*therapy"
+        },
+        {
+          "tag": "Gastrointestinal Microbiome/*immunology"
+        },
+        {
+          "tag": "Humans"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:38Z",
+      "dateModified": "2026-10-20T03:29:38Z"
+    }
+  },
+  {
+    "key": "9QVVQ24U",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/9QVVQ24U",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/9QVVQ24U",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/I6WK7IQ7",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1916579
+      }
+    },
+    "meta": {
+      "creatorSummary": "Mirea 等",
+      "parsedDate": "2018",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "9QVVQ24U",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "IL-1 Family Cytokine Pathways Underlying NAFLD: Towards New Treatment Strategies",
+      "date": "2018",
+      "volume": "24",
+      "pages": "458-471",
+      "publicationTitle": "Trends in Molecular Medicine",
+      "DOI": "10.1016/j.molmed.2018.03.005",
+      "citationKey": "mireaIL1FamilyCytokine2018",
+      "issue": "5",
+      "ISSN": "14714914",
+      "creators": [
+        {
+          "firstName": "Andreea-Manuela",
+          "lastName": "Mirea",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Cees J.",
+          "lastName": "Tack",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Triantafyllos",
+          "lastName": "Chavakis",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Leo A. B.",
+          "lastName": "Joosten",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Erik J. M.",
+          "lastName": "Toonen",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:37Z",
+      "dateModified": "2026-10-20T03:29:37Z"
+    }
+  },
+  {
+    "key": "9SXFLEE5",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/9SXFLEE5",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/9SXFLEE5",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/7I4QC4RU",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1194369
+      }
+    },
+    "meta": {
+      "creatorSummary": "Ng 等",
+      "parsedDate": "2019-02-28",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "9SXFLEE5",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Heterogeneity of neutrophils",
+      "abstractNote": "Structured models of ontogenic, phenotypic and functional diversity have been instrumental for a renewed understanding of the biology of immune cells, such as macrophages and lymphoid cells. However, there are no established models that can be used to define the diversity of neutrophils, the most abundant myeloid cells. This lack of an established model is largely due to the uniquely short lives of neutrophils, a consequence of their inability to divide once terminally differentiated, which has been perceived as a roadblock to functional diversity. This perception is rapidly evolving as multiple phenotypic and functional variants of neutrophils have been found, both in homeostatic and disease conditions. In this Opinion article, we present an overview of neutrophil heterogeneity and discuss possible mechanisms of diversification, including genomic regulation. We suggest that neutrophil heterogeneity is an important feature of immune pathophysiology, such that co-option of the mechanisms of diversification by cancer or other disorders contributes to disease progression.",
+      "date": "Feb 28 2019",
+      "publicationTitle": "Nat Rev Immunol",
+      "DOI": "10.1038/s41577-019-0141-8",
+      "citationKey": "ngHeterogeneityNeutrophils2019",
+      "ISSN": "1474-1741 (Electronic) 1474-1733 (Linking)",
+      "creators": [
+        {
+          "firstName": "L. G.",
+          "lastName": "Ng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R.",
+          "lastName": "Ostuni",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Hidalgo",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:35Z",
+      "dateModified": "2026-10-20T03:29:35Z"
+    }
+  },
+  {
+    "key": "IGRLJW49",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/IGRLJW49",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/IGRLJW49",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/9L98QUKW",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2191400
+      }
+    },
+    "meta": {
+      "creatorSummary": "Piacenza 等",
+      "parsedDate": "2019-02-21",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "IGRLJW49",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Reactive species and pathogen antioxidant networks during phagocytosis",
+      "abstractNote": "The generation of phagosomal cytotoxic reactive species (i.e., free radicals and oxidants) by activated macrophages and neutrophils is a crucial process for the control of intracellular pathogens. The chemical nature of these species, the reactions they are involved in, and the subsequent effects are multifaceted and depend on several host- and pathogen-derived factors that influence their production rates and catabolism inside the phagosome. Pathogens rely on an intricate and synergistic antioxidant armamentarium that ensures their own survival by detoxifying reactive species. In this review, we discuss the generation, kinetics, and toxicity of reactive species generated in phagocytes, with a focus on the response of macrophages to internalized pathogens and concentrating on Mycobacterium tuberculosis and Trypanosoma cruzi as examples of bacterial and parasitic infection, respectively. The ability of pathogens to deal with host-derived reactive species largely depends on the competence of their antioxidant networks at the onset of invasion, which in turn can tilt the balance toward pathogen survival, proliferation, and virulence over redox-dependent control of infection.",
+      "date": "Feb 21 2019",
+      "publicationTitle": "J Exp Med",
+      "DOI": "10.1084/jem.20181886",
+      "citationKey": "piacenzaReactiveSpeciesPathogen2019",
+      "ISSN": "1540-9538 (Electronic) 0022-1007 (Linking)",
+      "creators": [
+        {
+          "firstName": "L.",
+          "lastName": "Piacenza",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Trujillo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R.",
+          "lastName": "Radi",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:34Z",
+      "dateModified": "2026-10-20T03:29:34Z"
+    }
+  },
+  {
+    "key": "JYAK8HJ6",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/JYAK8HJ6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/JYAK8HJ6",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/IVBYAPA8",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 10686163
+      }
+    },
+    "meta": {
+      "creatorSummary": "Loh 等",
+      "parsedDate": "2019-06-10",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "JYAK8HJ6",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Dok3-protein phosphatase 1 interaction attenuates Card9 signaling and neutrophil-dependent antifungal immunity",
+      "abstractNote": "Invasive fungal infection is a serious health threat with high morbidity and mortality. Current antifungal drugs only demonstrate partial success in improving prognosis. Furthermore, mechanisms regulating host defense against fungal pathogens remain elusive. Here, we report that the downstream of kinase 3 (Dok3) adaptor negatively regulates antifungal immunity in neutrophils. Our data revealed that Dok3 deficiency increased phagocytosis, proinflammatory cytokine production, and netosis in neutrophils, thereby enhancing mutant mouse survival against systemic infection with a lethal dose of the pathogenic fungus Candida albicans. Biochemically, Dok3 recruited protein phosphatase 1 (PP1) to dephosphorylate Card9, an essential player in innate antifungal defense, to dampen downstream NF-kappaB and JNK activation and immune responses. Thus, Dok3 suppresses Card9 signaling, and disrupting Dok3-Card9 interaction or inhibiting PP1 activity represents therapeutic opportunities to develop drugs to combat candidaemia.",
+      "date": "Jun 10 2019",
+      "volume": "130",
+      "publicationTitle": "J Clin Invest",
+      "DOI": "10.1172/JCI126341",
+      "citationKey": "lohDok3proteinPhosphatase12019",
+      "ISSN": "1558-8238 (Electronic) 0021-9738 (Linking)",
+      "creators": [
+        {
+          "firstName": "J. T.",
+          "lastName": "Loh",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S.",
+          "lastName": "Xu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. X.",
+          "lastName": "Huo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S. S.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K. P.",
+          "lastName": "Lam",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Adaptor proteins"
+        },
+        {
+          "tag": "Immunology"
+        },
+        {
+          "tag": "Infectious disease"
+        },
+        {
+          "tag": "Innate immunity"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:32Z",
+      "dateModified": "2026-10-20T03:29:32Z"
+    }
+  },
+  {
+    "key": "NC3QUV2S",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/NC3QUV2S",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/NC3QUV2S",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/MPE7I3IN",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1491678
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Place⁩和⁨Kanneganti⁩",
+      "parsedDate": "2019-07-01",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "NC3QUV2S",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Cell death-mediated cytokine release and its therapeutic implications",
+      "abstractNote": "Targeting apoptosis to treat diseases has seen tremendous success over the past decades. More recently, alternative forms of regulated cell death, including pyroptosis and necroptosis, have been described. Understanding the molecular cascades regulating both pyroptosis and necroptosis will yield even more targets to treat diseases. These lytic forms of cell death are distinct from apoptosis due to their characteristic lysis and release of cellular components that promote disease or direct a beneficial immune response. In this review, we focus on how pyroptosis and necroptosis, which release potent immune cytokines such as IL-1 and IL-18, contribute to various diseases. We also consider the important role that the executioners of these cell death pathways, GSDMD and MLKL, play in the progression of inflammatory diseases. Crosstalk between the different cell death pathways likely plays a major role physiologically. New therapeutic strategies targeting these specific molecules hold enormous potential for managing inflammatory diseases.",
+      "date": "Jul 1 2019",
+      "volume": "216",
+      "pages": "1474-1486",
+      "publicationTitle": "J Exp Med",
+      "DOI": "10.1084/jem.20181892",
+      "citationKey": "placeCellDeathmediatedCytokine2019",
+      "issue": "7",
+      "ISSN": "1540-9538 (Electronic) 0022-1007 (Linking)",
+      "creators": [
+        {
+          "firstName": "D. E.",
+          "lastName": "Place",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. D.",
+          "lastName": "Kanneganti",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:31Z",
+      "dateModified": "2026-10-20T03:29:31Z"
+    }
+  },
+  {
+    "key": "IVWK5PJB",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/IVWK5PJB",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/IVWK5PJB",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/5HT8ZQDA",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2672737
+      }
+    },
+    "meta": {
+      "creatorSummary": "Jimenez Calvente 等",
+      "parsedDate": "2019-07-11",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "IVWK5PJB",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophils contribute to spontaneous resolution of liver inflammation and fibrosis via microRNA-223",
+      "abstractNote": "Persistent, unresolved inflammation in the liver represents a key trigger for hepatic injury and fibrosis in various liver diseases and is controlled by classically activated pro-inflammatory macrophages, while restorative macrophages of the liver are capable of reversing inflammation once the injury trigger ceases. Here we have identified a novel role for neutrophils as key contributors to resolving the inflammatory response in the liver. Using two models of liver inflammatory resolution, we found that mice undergoing neutrophil depletion during the resolution phase exhibited unresolved hepatic inflammation, activation of the fibrogenic machinery and early fibrosis. These findings were associated with an impairment of the phenotypic switch of pro-inflammatory macrophages into a restorative stage after removal of the cause of injury and an increased NLRP3 / miR-223 ratio. Mice with a deletion of the granulocyte specific miR-223 gene showed a similarly impaired resolution profile that could be reversed by restoring miR-223 levels using a miR-223 3p mimic or infusing neutrophils from wildtype animals. Collectively, our findings reveal a novel role for neutrophils in the liver as resolving effector cells that induce pro-inflammatory macrophages into a restorative phenotype, potentially via miR-223.",
+      "date": "Jul 11 2019",
+      "volume": "130",
+      "publicationTitle": "J Clin Invest",
+      "DOI": "10.1172/JCI122258",
+      "citationKey": "jimenezcalventeNeutrophilsContributeSpontaneous2019",
+      "ISSN": "1558-8238 (Electronic) 0021-9738 (Linking)",
+      "creators": [
+        {
+          "firstName": "C.",
+          "lastName": "Jimenez Calvente",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Tameda",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C. D.",
+          "lastName": "Johnson",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Del Pilar",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Chin Lin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "N.",
+          "lastName": "Andronikou",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "De Mollerat Du Jeu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Llorente",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Boyer",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. E.",
+          "lastName": "Feldstein",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Hepatology"
+        },
+        {
+          "tag": "Neutrophils"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:30Z",
+      "dateModified": "2026-10-20T03:29:30Z"
+    }
+  },
+  {
+    "key": "GGUPU9TL",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/GGUPU9TL",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/GGUPU9TL",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/FSJU5W5Y",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 4264920
+      }
+    },
+    "meta": {
+      "creatorSummary": "Fischer 等",
+      "parsedDate": "2019-05",
+      "numChildren": 5
+    },
+    "data": {
+      "key": "GGUPU9TL",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Safeguard function of PU.1 shapes the inflammatory epigenome of neutrophils",
+      "abstractNote": "Neutrophils are essential first-line defense cells against invading pathogens, yet when inappropriately activated, their strong immune response can cause collateral tissue damage and contributes to immunological diseases. However, whether neutrophils can intrinsically titrate their immune response remains unknown. Here we conditionally deleted the Spi1 gene, which encodes the myeloid transcription factor PU.1, from neutrophils of mice undergoing fungal infection and then performed comprehensive epigenomic profiling. We found that as well as providing the transcriptional prerequisite for eradicating pathogens, the predominant function of PU.1 was to restrain the neutrophil defense by broadly inhibiting the accessibility of enhancers via the recruitment of histone deacetylase 1. Such epigenetic modifications impeded the immunostimulatory AP-1 transcription factor JUNB from entering chromatin and activating its targets. Thus, neutrophils rely on a PU.1-installed inhibitor program to safeguard their epigenome from undergoing uncontrolled activation, protecting the host against an exorbitant innate immune response.",
+      "date": "May 2019",
+      "volume": "20",
+      "pages": "546-558",
+      "publicationTitle": "Nat Immunol",
+      "DOI": "10.1038/s41590-019-0343-z",
+      "citationKey": "fischerSafeguardFunctionPU12019",
+      "issue": "5",
+      "ISSN": "1529-2916 (Electronic) 1529-2908 (Linking)",
+      "creators": [
+        {
+          "firstName": "J.",
+          "lastName": "Fischer",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Walter",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Tonges",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Aleth",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. J. C.",
+          "lastName": "Jordao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Leddin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "V.",
+          "lastName": "Groning",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T.",
+          "lastName": "Erdmann",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Lenz",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Roth",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T.",
+          "lastName": "Vogl",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Prinz",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Dugas",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I. D.",
+          "lastName": "Jacobsen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "F.",
+          "lastName": "Rosenbauer",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Candida albicans/immunology/physiology"
+        },
+        {
+          "tag": "Candidiasis/genetics/immunology/microbiology"
+        },
+        {
+          "tag": "Disease Resistance/genetics/immunology"
+        },
+        {
+          "tag": "Epigenesis, Genetic/*immunology"
+        },
+        {
+          "tag": "Epigenomics/*methods"
+        },
+        {
+          "tag": "Gene Expression Profiling/methods"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Mice, Inbred C57BL"
+        },
+        {
+          "tag": "Mice, Knockout"
+        },
+        {
+          "tag": "Mice, Transgenic"
+        },
+        {
+          "tag": "Neutrophils/*immunology/metabolism/microbiology"
+        },
+        {
+          "tag": "Proto-Oncogene Proteins/deficiency/genetics/*immunology"
+        },
+        {
+          "tag": "Survival Analysis"
+        },
+        {
+          "tag": "Trans-Activators/deficiency/genetics/*immunology"
+        },
+        {
+          "tag": "Transcriptome/genetics/immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:25Z",
+      "dateModified": "2026-10-20T03:29:25Z"
+    }
+  },
+  {
+    "key": "5JVBZXLL",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/5JVBZXLL",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/5JVBZXLL",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/LZZCWFS4",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1414773
+      }
+    },
+    "meta": {
+      "creatorSummary": "Skendros 等",
+      "parsedDate": "2018",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "5JVBZXLL",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Autophagy in Neutrophils: From Granulopoiesis to Neutrophil Extracellular Traps",
+      "abstractNote": "Autophagy is an evolutionarily conserved intracellular degradation system aiming to maintain cell homeostasis in response to cellular stress. At physiological states, basal or constitutive level of autophagy activity is usually low; however, it is markedly up-regulated in response to oxidative stress, nutrient starvation, and various immunological stimuli including pathogens. Many studies over the last years have indicated the implication of autophagy in a plethora of cell populations and functions. In this review, we focus on the role of autophagy in the biology of neutrophils. Early studies provided a link between autophagy and neutrophil cell death, a process essential for resolution of inflammation. Since then, several lines of evidence both in the human system and in murine models propose a critical role for autophagy in neutrophil-driven inflammation and defense against pathogens. Autophagy is essential for major neutrophil functions, including degranulation, reactive oxygen species production, and release of neutrophil extracellular traps. Going back to neutrophil generation in the bone marrow, autophagy plays a critical role in myelopoiesis, driving the differentiation of progenitor cells of the myeloid lineage toward neutrophils. Taken together, in this review we discuss the functional role of autophagy in neutrophils throughout their life, from their production in the bone marrow to inflammatory responses and NETotic cell death.",
+      "date": "2018",
+      "volume": "6",
+      "pages": "109",
+      "publicationTitle": "Front Cell Dev Biol",
+      "DOI": "10.3389/fcell.2018.00109",
+      "citationKey": "skendrosAutophagyNeutrophilsGranulopoiesis2018",
+      "ISSN": "2296-634X (Print) 2296-634X (Linking)",
+      "PMCID": "PMC6131573",
+      "creators": [
+        {
+          "firstName": "P.",
+          "lastName": "Skendros",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I.",
+          "lastName": "Mitroulis",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K.",
+          "lastName": "Ritis",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "autophagy"
+        },
+        {
+          "tag": "degranulation"
+        },
+        {
+          "tag": "granulopoiesis"
+        },
+        {
+          "tag": "inflammation"
+        },
+        {
+          "tag": "neutrophil"
+        },
+        {
+          "tag": "neutrophil extracellular traps"
+        },
+        {
+          "tag": "phagocytosis"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:24Z",
+      "dateModified": "2026-10-20T03:29:24Z"
+    }
+  },
+  {
+    "key": "CBLWMEGH",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/CBLWMEGH",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/CBLWMEGH",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/DKJEJD87",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 740484
+      }
+    },
+    "meta": {
+      "creatorSummary": "Neumann 等",
+      "parsedDate": "2020-02-18",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "CBLWMEGH",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Extracellular Traps: An Ancient Weapon of Multiple Kingdoms",
+      "abstractNote": "The discovery, in 2004, of extracellular traps released by neutrophils has extended our understanding of the mode of action of various innate immune cells. This fascinating discovery demonstrated the extracellular trapping and killing of various pathogens by neutrophils. During the last decade, evidence has accumulated showing that extracellular traps play a crucial role in the defence mechanisms of various cell types present in vertebrates, invertebrates, and plants. The aim of this review is to summarise the relevant literature on the evolutionary history of extracellular traps used as a weapon in various kingdoms of life.",
+      "date": "Feb 18 2020",
+      "volume": "9",
+      "publicationTitle": "Biology (Basel)",
+      "DOI": "10.3390/biology9020034",
+      "citationKey": "neumannExtracellularTrapsAncient2020",
+      "issue": "2",
+      "ISSN": "2079-7737 (Print) 2079-7737 (Linking)",
+      "creators": [
+        {
+          "firstName": "A.",
+          "lastName": "Neumann",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Brogden",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "von Kockritz-Blickwede",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "conserved mechanisms"
+        },
+        {
+          "tag": "defence mechanism"
+        },
+        {
+          "tag": "design of the study"
+        },
+        {
+          "tag": "in"
+        },
+        {
+          "tag": "in the collection, analyses, or interpretation of data"
+        },
+        {
+          "tag": "innate immunity"
+        },
+        {
+          "tag": "neutrophil extracellular traps (NETs)"
+        },
+        {
+          "tag": "the writing of the manuscript, or in the decision to publish the results."
+        },
+        {
+          "tag": "tree of life"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:22Z",
+      "dateModified": "2026-10-20T03:29:22Z"
+    }
+  },
+  {
+    "key": "Y5QDT3YF",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/Y5QDT3YF",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/Y5QDT3YF",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/FV3KQB6K",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 644258
+      }
+    },
+    "meta": {
+      "creatorSummary": "Furue 等",
+      "parsedDate": "2020-02-13",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "Y5QDT3YF",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Interleukin-17A and Keratinocytes in Psoriasis",
+      "abstractNote": "The excellent clinical efficacy of anti-interleukin 17A (IL-17A) biologics on psoriasis indicates a crucial pathogenic role of IL-17A in this autoinflammatory skin disease. IL-17A accelerates the proliferation of epidermal keratinocytes. Keratinocytes produce a myriad of antimicrobial peptides and chemokines, such as CXCL1, CXCL2, CXCL8, and CCL20. Antimicrobial peptides enhance skin inflammation. IL-17A is capable of upregulating the production of these chemokines and antimicrobial peptides in keratinocytes. CXCL1, CXCL2, and CXCL8 recruit neutrophils and CCL20 chemoattracts IL-17A-producing CCR6(+) immune cells, which further contributes to forming an IL-17A-rich milieu. This feed-forward pathogenic process results in characteristic histopathological features, such as epidermal hyperproliferation, intraepidermal neutrophilic microabscess, and dermal CCR6(+) cell infiltration. In this review, we focus on IL-17A and keratinocyte interaction regarding psoriasis pathogenesis.",
+      "date": "Feb 13 2020",
+      "volume": "21",
+      "publicationTitle": "Int J Mol Sci",
+      "DOI": "10.3390/ijms21041275",
+      "citationKey": "furueInterleukin17AKeratinocytesPsoriasis2020",
+      "issue": "4",
+      "ISSN": "1422-0067 (Electronic) 1422-0067 (Linking)",
+      "creators": [
+        {
+          "firstName": "M.",
+          "lastName": "Furue",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K.",
+          "lastName": "Furue",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Tsuji",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T.",
+          "lastName": "Nakahara",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "antimicrobial peptides"
+        },
+        {
+          "tag": "Ccl20"
+        },
+        {
+          "tag": "Cxcl1"
+        },
+        {
+          "tag": "Cxcl8"
+        },
+        {
+          "tag": "Ilc3"
+        },
+        {
+          "tag": "interleukin-17A"
+        },
+        {
+          "tag": "keratinocytes"
+        },
+        {
+          "tag": "Koebner phenomenon"
+        },
+        {
+          "tag": "psoriasis"
+        },
+        {
+          "tag": "Th17"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:20Z",
+      "dateModified": "2026-10-20T03:29:20Z"
+    }
+  },
+  {
+    "key": "FNRITK3F",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/FNRITK3F",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/FNRITK3F",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/V87BZV58",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1261875
+      }
+    },
+    "meta": {
+      "creatorSummary": "Lodge 等",
+      "parsedDate": "2020-02-11",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "FNRITK3F",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "The Impact of Hypoxia on Neutrophil Degranulation and Consequences for the Host",
+      "abstractNote": "Neutrophils are key effector cells of innate immunity, rapidly recruited to defend the host against invading pathogens. Neutrophils may kill pathogens intracellularly, following phagocytosis, or extracellularly, by degranulation and the release of neutrophil extracellular traps; all of these microbicidal strategies require the deployment of cytotoxic proteins and proteases, packaged during neutrophil development within cytoplasmic granules. Neutrophils operate in infected and inflamed tissues, which can be profoundly hypoxic. Neutrophilic infiltration of hypoxic tissues characterises a myriad of acute and chronic infectious and inflammatory diseases, and as well as potentially protecting the host from pathogens, neutrophil granule products have been implicated in causing collateral tissue damage in these scenarios. This review discusses the evidence for the enhanced secretion of destructive neutrophil granule contents observed in hypoxic environments and the potential mechanisms for this heightened granule exocytosis, highlighting implications for the host. Understanding the dichotomy of the beneficial and detrimental consequences of neutrophil degranulation in hypoxic environments is crucial to inform potential neutrophil-directed therapeutics in order to limit persistent, excessive, or inappropriate inflammation.",
+      "date": "Feb 11 2020",
+      "volume": "21",
+      "publicationTitle": "Int J Mol Sci",
+      "DOI": "10.3390/ijms21041183",
+      "citationKey": "lodgeImpactHypoxiaNeutrophil2020",
+      "issue": "4",
+      "ISSN": "1422-0067 (Electronic) 1422-0067 (Linking)",
+      "creators": [
+        {
+          "firstName": "K. M.",
+          "lastName": "Lodge",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. S.",
+          "lastName": "Cowburn",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W.",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. M.",
+          "lastName": "Condliffe",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "degranulation"
+        },
+        {
+          "tag": "hypoxia"
+        },
+        {
+          "tag": "neutrophils"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:18Z",
+      "dateModified": "2026-10-20T03:29:18Z"
+    }
+  },
+  {
+    "key": "8DSN4AH8",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/8DSN4AH8",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/8DSN4AH8",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/8KLC9I2K",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 806271
+      }
+    },
+    "meta": {
+      "creatorSummary": "Nikoloudaki 等",
+      "parsedDate": "2020-02-04",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "8DSN4AH8",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "JNK Signaling as a Key Modulator of Soft Connective Tissue Physiology, Pathology, and Healing",
+      "abstractNote": "In healthy individuals, the healing of soft tissues such as skin after pathological insult or post injury follows a relatively predictable and defined series of cell and molecular processes to restore tissue architecture and function(s). Healing progresses through the phases of hemostasis, inflammation, proliferation, remodeling, and concomitant with re-epithelialization restores barrier function. Soft tissue healing is achieved through the spatiotemporal interplay of multiple different cell types including neutrophils, monocytes/macrophages, fibroblasts, endothelial cells/pericytes, and keratinocytes. Expressed in most cell types, c-Jun N-terminal kinases (JNK) are signaling molecules associated with the regulation of several cellular processes involved in soft tissue wound healing and in response to cellular stress. A member of the mitogen-activated protein kinase family (MAPK), JNKs have been implicated in the regulation of inflammatory cell phenotype, as well as fibroblast, stem/progenitor cell, and epithelial cell biology. In this review, we discuss our understanding of JNKs in the regulation of cell behaviors related to tissue injury, pathology, and wound healing of soft tissues. Using models as diverse as Drosophila, mice, rats, as well as human tissues, research is now defining important, but sometimes conflicting roles for JNKs in the regulation of multiple molecular processes in multiple different cell types central to wound healing processes. In this review, we focus specifically on the role of JNKs in the regulation of cell behavior in the healing of skin, cornea, tendon, gingiva, and dental pulp tissues. We conclude that while parallels can be drawn between some JNK activities and the control of cell behavior in healing, the roles of JNK can also be very specific modes of action depending on the tissue and the phase of healing.",
+      "date": "Feb 4 2020",
+      "volume": "21",
+      "publicationTitle": "Int J Mol Sci",
+      "DOI": "10.3390/ijms21031015",
+      "citationKey": "nikoloudakiJNKSignalingKey2020",
+      "issue": "3",
+      "ISSN": "1422-0067 (Electronic) 1422-0067 (Linking)",
+      "creators": [
+        {
+          "firstName": "G.",
+          "lastName": "Nikoloudaki",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S.",
+          "lastName": "Brooks",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. P.",
+          "lastName": "Peidl",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Tinney",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D. W.",
+          "lastName": "Hamilton",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "cornea"
+        },
+        {
+          "tag": "dental pulp"
+        },
+        {
+          "tag": "design of the study"
+        },
+        {
+          "tag": "gingival tissue"
+        },
+        {
+          "tag": "imaginal discs"
+        },
+        {
+          "tag": "in"
+        },
+        {
+          "tag": "in the collection, analyses, or interpretation of data"
+        },
+        {
+          "tag": "skin"
+        },
+        {
+          "tag": "tendon"
+        },
+        {
+          "tag": "the writing of the manuscript, or in the decision to publish the results."
+        },
+        {
+          "tag": "wound healing"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:17Z",
+      "dateModified": "2026-10-20T03:29:17Z"
+    }
+  },
+  {
+    "key": "224BJGGM",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/224BJGGM",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/224BJGGM",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Euler⁩和⁨Hoffmann⁩",
+      "parsedDate": "2019",
+      "numChildren": 3
+    },
+    "data": {
+      "key": "224BJGGM",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "The double-edged role of neutrophil extracellular traps in inflammation",
+      "abstractNote": "While there are numerous studies showing that neutrophil extracellular traps (NETs) contribute to autoimmune inflammation and cause bystander tissue injury, human individuals with genetic impairments in NET formation curiously often suffer from exacerbated autoimmune diseases and/or chronic inflammatory conditions. These findings are confirmed in some mouse models of systemic lupus erythematosus (SLE) and gouty arthritis, where an absence of neutrophils or impairment of NET formation leads to exacerbation of autoimmunity and chronic inflammation. Thus, aside from their role as archetypical pro-inflammatory cells, neutrophils in general, and NETs in particular, can also interrupt the self-amplifying loop of cell activation and cell recruitment that characterizes neutrophilic inflammation. Here, we review the current state-of-the-science regarding anti-inflammatory and immune-regulatory action of NETs. We give an overview about the mechanistic involvement of NET-associated neutrophil serine proteases and suggest how tailored induction of NET formation could be exploited for the treatment of chronic autoinflammatory disorders.",
+      "date": "2019",
+      "language": "eng",
+      "libraryCatalog": "PubMed",
+      "volume": "47",
+      "place": "England",
+      "pages": "1921-1930",
+      "publicationTitle": "Biochemical Society transactions",
+      "DOI": "10.1042/BST20190629",
+      "citationKey": "eulerDoubleedgedRoleNeutrophil2019",
+      "issue": "6",
+      "journalAbbreviation": "Biochem Soc Trans",
+      "ISSN": "1470-8752",
+      "creators": [
+        {
+          "firstName": "Maximilien",
+          "lastName": "Euler",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Markus H.",
+          "lastName": "Hoffmann",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*aminoferrocene"
+        },
+        {
+          "tag": "*gout"
+        },
+        {
+          "tag": "*inflammation"
+        },
+        {
+          "tag": "*neutrophil"
+        },
+        {
+          "tag": "*neutrophil extracellular traps"
+        },
+        {
+          "tag": "*reactive oxygen species"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Chronic Disease"
+        },
+        {
+          "tag": "Extracellular Traps/*metabolism"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Inflammation/immunology/*metabolism"
+        },
+        {
+          "tag": "Lupus Erythematosus, Systemic/immunology/metabolism"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "Neutrophils/immunology/*metabolism"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:16Z",
+      "dateModified": "2026-10-20T03:29:16Z"
+    }
+  },
+  {
+    "key": "V8KA5PS7",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/V8KA5PS7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/V8KA5PS7",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/SLJTISMW",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 10835632
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Garcia-Ortiz⁩和⁨Serrador⁩",
+      "parsedDate": "2020-02-22",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "V8KA5PS7",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "ERM Proteins at the Crossroad of Leukocyte Polarization, Migration and Intercellular Adhesion",
+      "abstractNote": "Ezrin, radixin and moesin proteins (ERMs) are plasma membrane (PM) organizers that link the actin cytoskeleton to the cytoplasmic tail of transmembrane proteins, many of which are adhesion receptors, in order to regulate the formation of F-actin-based structures (e.g., microspikes and microvilli). ERMs also effect transmission of signals from the PM into the cell, an action mainly exerted through the compartmentalized activation of the small Rho GTPases Rho, Rac and Cdc42. Ezrin and moesin are the ERMs more highly expressed in leukocytes, and although they do not always share functions, both are mainly regulated through phosphatidylinositol 4,5-bisphosphate (PIP2) binding to the N-terminal band 4.1 protein-ERM (FERM) domain and phosphorylation of a conserved Thr in the C-terminal ERM association domain (C-ERMAD), exerting their functions through a wide assortment of mechanisms. In this review we will discuss some of these mechanisms, focusing on how they regulate polarization and migration in leukocytes, and formation of actin-based cellular structures like the phagocytic cup-endosome and the immune synapse in macrophages/neutrophils and lymphocytes, respectively, which represent essential aspects of the effector immune response.",
+      "date": "Feb 22 2020",
+      "volume": "21",
+      "publicationTitle": "Int J Mol Sci",
+      "DOI": "10.3390/ijms21041502",
+      "citationKey": "garcia-ortizERMProteinsCrossroad2020",
+      "issue": "4",
+      "ISSN": "1422-0067 (Electronic) 1422-0067 (Linking)",
+      "creators": [
+        {
+          "firstName": "A.",
+          "lastName": "Garcia-Ortiz",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. M.",
+          "lastName": "Serrador",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "actin"
+        },
+        {
+          "tag": "ezrin"
+        },
+        {
+          "tag": "immune synapse"
+        },
+        {
+          "tag": "leukocytes"
+        },
+        {
+          "tag": "moesin"
+        },
+        {
+          "tag": "polarization"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:15Z",
+      "dateModified": "2026-10-20T03:29:15Z"
+    }
+  },
+  {
+    "key": "DISGIKT3",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/DISGIKT3",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/DISGIKT3",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Felten⁩和⁨Olschowka⁩",
+      "parsedDate": "1987",
+      "numChildren": 2
+    },
+    "data": {
+      "key": "DISGIKT3",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Noradrenergic sympathetic innervation of the spleen: II. Tyrosine hydroxylase (TH)-positive nerve terminals form synapticlike contacts on lymphocytes in the splenic white pulp",
+      "abstractNote": "Immunocytochemistry was used to demonstrate tyrosine hydroxylase (TH)-positive profiles in the spleen of the adult Fischer 344 rat. At the light microscopic level, numerous varicose nerve profiles were seen in the white pulp, particularly surrounding the central arteries and their arteriole branches. At the electron microscopic level, varicosities were seen in close proximity to smooth muscle cells of the arteries, and directly abutting lymphocytes (presumable T-lymphocytes) of the nearby periarteriolar lymphatic sheath. There were no intervening cell processes between the TH-positive terminals and the lymphocyte. The opposing membranes were smooth and evenly spaced approximately 6 nm apart. Additional TH-positive nerve profiles were seen in the inner marginal zone and within trabeculae. The correlation between this immunocytochemical staining and previously demonstrated histofluorescence for norepinephrine leads to the conclusion that lymphocytes in the splenic white pulp have direct associations with noradrenergic fibers of the sympathetic nervous system. This association provides a route by which the autonomic nervous system could directly influence specific immune system effector cells.",
+      "date": "1987",
+      "language": "eng",
+      "volume": "18",
+      "pages": "37-48",
+      "publicationTitle": "J Neurosci Res",
+      "DOI": "10.1002/jnr.490180108",
+      "citationKey": "feltenNoradrenergicSympatheticInnervation1987",
+      "issue": "1",
+      "ISSN": "0360-4012 (Print) 0360-4012",
+      "creators": [
+        {
+          "firstName": "S. Y.",
+          "lastName": "Felten",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Olschowka",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Lymphocytes/*ultrastructure"
+        },
+        {
+          "tag": "Male"
+        },
+        {
+          "tag": "Microscopy, Electron"
+        },
+        {
+          "tag": "Nerve Fibers/*enzymology/ultrastructure"
+        },
+        {
+          "tag": "Rats"
+        },
+        {
+          "tag": "Rats, Inbred F344"
+        },
+        {
+          "tag": "Rats, Inbred Strains"
+        },
+        {
+          "tag": "Spleen/cytology/enzymology/*innervation/ultrastructure"
+        },
+        {
+          "tag": "Sympathetic Nervous System/*anatomy & histology"
+        },
+        {
+          "tag": "Tyrosine 3-Monooxygenase/*immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:14Z",
+      "dateModified": "2026-10-20T03:29:14Z"
+    }
+  },
+  {
+    "key": "WAGN7WU2",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/WAGN7WU2",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/WAGN7WU2",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/PPW25HC2",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 761217
+      }
+    },
+    "meta": {
+      "creatorSummary": "Shah 等",
+      "parsedDate": "2020-02-19",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "WAGN7WU2",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Glutamine Metabolism and Its Role in Immunity, a Comprehensive Review",
+      "abstractNote": "In the body of an animal, glutamine is a plentiful and very useful amino acid. Glutamine consumption in the body of animals in normal or disease conditions is the same or higher than the glucose. Many in vivo as well as in vitro experiments have been conducted to evaluate the importance of glutamine. Glutamine is a valuable nutrient for the proliferation of the lymphocytes. It also plays a crucial role in the production of cytokines, macrophages, phagocytic, and neutrophil to kill the bacteria. Most of the metabolic organs like the liver, gut, and skeletal muscles control the circulation and availability secretion of glutamine. In catabolic and hypercatabolic conditions, glutamine can turn out to be essential and plays a vital role in metabolism; however, availability may be compromised due to the impairment of homeostasis in the inter-tissue metabolism of amino acids. This is why the supplementation of glutamine is commonly used in clinical nutrition and is especially recommended to immune-suppressed persons. Despite this, in catabolic and hyper-catabolic conditions, it is challenging due to the amino acid concentration in plasma/bloodstream and glutamine should be provided via either the oral, enteral or parenteral route. However, the effect of glutamine as an immune-based supplement has been previously recognized as many research studies conducted in vivo and in-vitro evaluated the beneficial effects of glutamine. Hence, the present study delivers a combined review of glutamine metabolism in essential organs of the cell immune system. In this review, we have also reviewed the metabolism and action of glutamine and crucial problems due to glutamine supplementation in catabolic conditions.",
+      "date": "Feb 19 2020",
+      "volume": "10",
+      "publicationTitle": "Animals (Basel)",
+      "DOI": "10.3390/ani10020326",
+      "citationKey": "shahGlutamineMetabolismIts2020",
+      "issue": "2",
+      "ISSN": "2076-2615 (Print) 2076-2615 (Linking)",
+      "creators": [
+        {
+          "firstName": "A. M.",
+          "lastName": "Shah",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z.",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Ma",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "animal"
+        },
+        {
+          "tag": "glutamine"
+        },
+        {
+          "tag": "immunity"
+        },
+        {
+          "tag": "metabolism"
+        },
+        {
+          "tag": "nutrition"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:14Z",
+      "dateModified": "2026-10-20T03:29:14Z"
+    }
+  },
+  {
+    "key": "BJBE5IP4",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/BJBE5IP4",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/BJBE5IP4",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/B9MDRPW8",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 6149457
+      }
+    },
+    "meta": {
+      "creatorSummary": "Mukhopadhyay 等",
+      "parsedDate": "2024-01-09",
+      "numChildren": 7
+    },
+    "data": {
+      "key": "BJBE5IP4",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "trans-Endothelial neutrophil migration activates bactericidal function via Piezo1 mechanosensing",
+      "abstractNote": "The regulation of polymorphonuclear leukocyte (PMN) function by mechanical forces encountered during their migration across restrictive endothelial cell junctions is not well understood. Using genetic, imaging, microfluidic, and in vivo approaches, we demonstrated that the mechanosensor Piezo1 in PMN plasmalemma induced spike-like Ca(2+) signals during trans-endothelial migration. Mechanosensing increased the bactericidal function of PMN entering tissue. Mice in which Piezo1 in PMNs was genetically deleted were defective in clearing bacteria, and their lungs were predisposed to severe infection. Adoptive transfer of Piezo1-activated PMNs into the lungs of Pseudomonas aeruginosa-infected mice or exposing PMNs to defined mechanical forces in microfluidic systems improved bacterial clearance phenotype of PMNs. Piezo1 transduced the mechanical signals activated during transmigration to upregulate nicotinamide adenine dinucleotide phosphate (NADPH) oxidase 4, crucial for the increased PMN bactericidal activity. Thus, Piezo1 mechanosensing of increased PMN tension, while traversing the narrow endothelial adherens junctions, is a central mechanism activating the host-defense function of transmigrating PMNs.",
+      "date": "Jan 9 2024",
+      "volume": "57",
+      "pages": "52-67 e10",
+      "publicationTitle": "Immunity",
+      "DOI": "10.1016/j.immuni.2023.11.007",
+      "citationKey": "mukhopadhyayTransEndothelialNeutrophilMigration2024",
+      "issue": "1",
+      "ISSN": "1097-4180 (Electronic) 1074-7613 (Print) 1074-7613 (Linking)",
+      "PMCID": "PMC10872880",
+      "creators": [
+        {
+          "firstName": "A.",
+          "lastName": "Mukhopadhyay",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Tsukasaki",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W. C.",
+          "lastName": "Chan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. P.",
+          "lastName": "Le",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. L.",
+          "lastName": "Kwok",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Zhou",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "V.",
+          "lastName": "Natarajan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "N.",
+          "lastName": "Mostafazadeh",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Maienschein-Cline",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I.",
+          "lastName": "Papautsky",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Tiruppathi",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z.",
+          "lastName": "Peng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Rehman",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "B.",
+          "lastName": "Ganesh",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Komarova",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. B.",
+          "lastName": "Malik",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Cell Movement"
+        },
+        {
+          "tag": "*Lung"
+        },
+        {
+          "tag": "*Mechanotransduction, Cellular/genetics"
+        },
+        {
+          "tag": "*Neutrophils/metabolism/microbiology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Blood Bactericidal Activity/genetics"
+        },
+        {
+          "tag": "calcium signaling"
+        },
+        {
+          "tag": "Cell Membrane"
+        },
+        {
+          "tag": "Ion Channels/genetics"
+        },
+        {
+          "tag": "mechanical signaling"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "neutrophil"
+        },
+        {
+          "tag": "Nox4"
+        },
+        {
+          "tag": "phagocytosis"
+        },
+        {
+          "tag": "Piezo1"
+        },
+        {
+          "tag": "pneumonia"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:10Z",
+      "dateModified": "2026-10-20T03:29:10Z"
+    }
+  },
+  {
+    "key": "8RUJIJBH",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/8RUJIJBH",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/8RUJIJBH",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/N5Y9TE46",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2525442
+      }
+    },
+    "meta": {
+      "creatorSummary": "Shang 等",
+      "parsedDate": "2020",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "8RUJIJBH",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Adipose-derived mesenchymal stromal cells promote corneal wound healing by accelerating the clearance of neutrophils in cornea",
+      "date": "2020",
+      "volume": "11",
+      "publicationTitle": "Cell Death Dis",
+      "DOI": "10.1038/s41419-020-02914-y",
+      "citationKey": "shangAdiposederivedMesenchymalStromal2020",
+      "issue": "8",
+      "journalAbbreviation": "Cell death & disease",
+      "ISSN": "2041-4889",
+      "creators": [
+        {
+          "firstName": "Qianwen",
+          "lastName": "Shang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yunpeng",
+          "lastName": "Chu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yanan",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yuyi",
+          "lastName": "Han",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Daojiang",
+          "lastName": "Yu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Rui",
+          "lastName": "Liu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Zhiyuan",
+          "lastName": "Zheng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Lin",
+          "lastName": "Song",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jiankai",
+          "lastName": "Fang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xiaolei",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Lijuan",
+          "lastName": "Cao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Zheng",
+          "lastName": "Gong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Liying",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yongjing",
+          "lastName": "Chen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Ying",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Changshun",
+          "lastName": "Shao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yufang",
+          "lastName": "Shi",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:09Z",
+      "dateModified": "2026-10-20T03:29:09Z"
+    }
+  },
+  {
+    "key": "2QEGG633",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/2QEGG633",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/2QEGG633",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/IGNPKFUJ",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 7137030
+      }
+    },
+    "meta": {
+      "creatorSummary": "Zhu 等",
+      "parsedDate": "2024-10-24",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "2QEGG633",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Prolonged Survival of Neutrophils Induced by Tumor-Derived G-CSF/GM-CSF Promotes Immunosuppression and Progression in Laryngeal Squamous Cell Carcinoma",
+      "abstractNote": "Tumor-associated neutrophils (TANs) play a crucial role in tumor progression and exhibit prolonged survival. However, the mechanism underlying their extended lifespan and significance in laryngeal squamous cell carcinoma (LSCC) remains unclear. Herein, it is observed that apoptosis of TANs is significantly delayed owing to induction by tumor-derived G-CSF and GM-CSF through the activation of the PI3K-AKT signaling pathway, upregulation of anti-apoptotic Mcl-1 expression, and downregulation of activated Caspase-3 levels. It is found that prolonged survival of TANs leads to the accumulation of aged CXCR4(+) neutrophils that exhibit potent immunosuppressive properties and are associated with poor patient prognosis. Furthermore, extended survival promotes the enhanced immunosuppressive function of CD8(+) T cells by TANs, thereby facilitating the in vitro and in vivo progression and growth of human LSCC tumors. Importantly, this effect could be reversed by blocking G-CSF and GM-CSF stimulation of neutrophils. These findings elucidate the pivotal role of pathologically prolonged neutrophil survival in impairing CD8(+) T cell immunity and suggest targeting it as a potential therapeutic strategy for tumors.",
+      "date": "Oct 24 2024",
+      "pages": "e2400836",
+      "publicationTitle": "Adv Sci (Weinh)",
+      "DOI": "10.1002/advs.202400836",
+      "citationKey": "zhuProlongedSurvivalNeutrophils2024",
+      "ISSN": "2198-3844 (Electronic) 2198-3844 (Linking)",
+      "creators": [
+        {
+          "firstName": "X.",
+          "lastName": "Zhu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Heng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Ma",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Tang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Ji",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "He",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Lin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Ding",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Zhou",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Tao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Lu",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Cxcr4"
+        },
+        {
+          "tag": "extended lifespan"
+        },
+        {
+          "tag": "immunosuppression"
+        },
+        {
+          "tag": "laryngeal squamous cell carcinoma"
+        },
+        {
+          "tag": "neutrophil"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:08Z",
+      "dateModified": "2026-10-20T03:29:08Z"
+    }
+  },
+  {
+    "key": "KRHQ2GIT",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/KRHQ2GIT",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/KRHQ2GIT",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/YNVHP8NB",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 317294
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨De Filippo⁩和⁨Rankin⁩",
+      "parsedDate": "2018-11",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "KRHQ2GIT",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "CXCR4, the master regulator of neutrophil trafficking in homeostasis and disease",
+      "abstractNote": "BACKGROUND: Chemokines play a critical role in orchestrating the distribution and trafficking of neutrophils in homeostasis and disease. RESULTS: The CXCR4/CXCL12 chemokine axis has been identified as a central regulator of these processes. CONCLUSION: In this review, we focus on the role of CXCR4/CXCL12 chemokine axis in regulating neutrophil release from the bone marrow and the trafficking of senescent neutrophils back to the bone marrow for clearance under homeostasis and disease. We also discuss the role of CXCR4 in fine-tuning neutrophil responses in the context of inflammation.",
+      "date": "Nov 2018",
+      "volume": "48 Suppl 2",
+      "pages": "e12949",
+      "publicationTitle": "Eur J Clin Invest",
+      "DOI": "10.1111/eci.12949",
+      "citationKey": "defilippoCXCR4MasterRegulator2018",
+      "issue": "Suppl Suppl 2",
+      "ISSN": "1365-2362 (Electronic) 0014-2972 (Print) 0014-2972 (Linking)",
+      "PMCID": "PMC6767022",
+      "creators": [
+        {
+          "firstName": "K.",
+          "lastName": "De Filippo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S. M.",
+          "lastName": "Rankin",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Benzylamines/pharmacology"
+        },
+        {
+          "tag": "Bone Marrow/physiology"
+        },
+        {
+          "tag": "Cell Survival/physiology"
+        },
+        {
+          "tag": "Chemokine CXCL12/genetics/physiology"
+        },
+        {
+          "tag": "clearance"
+        },
+        {
+          "tag": "Cxcr4"
+        },
+        {
+          "tag": "Cyclams"
+        },
+        {
+          "tag": "Hematologic Agents/pharmacology"
+        },
+        {
+          "tag": "Heterocyclic Compounds/pharmacology"
+        },
+        {
+          "tag": "HMGB1 Protein/physiology"
+        },
+        {
+          "tag": "Homeostasis/*physiology"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Imidazoles/pharmacology"
+        },
+        {
+          "tag": "Immunologic Deficiency Syndromes/genetics"
+        },
+        {
+          "tag": "Inflammation/physiopathology"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "mobilization"
+        },
+        {
+          "tag": "Mutation/physiology"
+        },
+        {
+          "tag": "neutrophils"
+        },
+        {
+          "tag": "Neutrophils/drug effects/*physiology"
+        },
+        {
+          "tag": "Peptide Fragments/pharmacology"
+        },
+        {
+          "tag": "Primary Immunodeficiency Diseases"
+        },
+        {
+          "tag": "Receptors, CXCR4/antagonists & inhibitors/*physiology"
+        },
+        {
+          "tag": "retention"
+        },
+        {
+          "tag": "Serum Albumin/pharmacology"
+        },
+        {
+          "tag": "Spleen/physiology"
+        },
+        {
+          "tag": "Warts/genetics"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:07Z",
+      "dateModified": "2026-10-20T03:29:07Z"
+    }
+  },
+  {
+    "key": "96XCLTQQ",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/96XCLTQQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/96XCLTQQ",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/IPEJFBV5",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 6303306
+      }
+    },
+    "meta": {
+      "creatorSummary": "Zhang 等",
+      "parsedDate": "2024",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "96XCLTQQ",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophil diversity and function in health and disease",
+      "date": "2024",
+      "volume": "9",
+      "publicationTitle": "Signal Transduction and Targeted Therapy",
+      "DOI": "10.1038/s41392-024-02049-y",
+      "citationKey": "zhangNeutrophilDiversityFunction2024",
+      "issue": "1",
+      "ISSN": "2059-3635",
+      "creators": [
+        {
+          "firstName": "Fengyuan",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yidan",
+          "lastName": "Xia",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jiayang",
+          "lastName": "Su",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Fushi",
+          "lastName": "Quan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Hengzong",
+          "lastName": "Zhou",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Qirong",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Qiang",
+          "lastName": "Feng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Dongxu",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Ziping",
+          "lastName": "Jiang",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:04Z",
+      "dateModified": "2026-10-20T03:29:04Z"
+    }
+  },
+  {
+    "key": "U4AFT5EN",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/U4AFT5EN",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/U4AFT5EN",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/FJKF8KQL",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2763284
+      }
+    },
+    "meta": {
+      "numChildren": 1
+    },
+    "data": {
+      "key": "U4AFT5EN",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "A subset of neutrophils in human systemic inflammation inhibits T cell responses through Mac-1",
+      "DOI": "10.1172/JCI57990 10.1172/JCI57990.Therefore 10.1172/JCI57990DS1",
+      "citationKey": "SubsetNeutrophilsHuman",
+      "creators": [],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:03Z",
+      "dateModified": "2026-10-20T03:29:03Z"
+    }
+  },
+  {
+    "key": "J2C394BI",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/J2C394BI",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/J2C394BI",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/K5WDFQNZ",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 568575
+      }
+    },
+    "meta": {
+      "numChildren": 1
+    },
+    "data": {
+      "key": "J2C394BI",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Immunosuppressive lung neutrophils",
+      "DOI": "10.1182/blood.2022017345",
+      "citationKey": "ImmunosuppressiveLungNeutrophils",
+      "creators": [],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:02Z",
+      "dateModified": "2026-10-20T03:29:02Z"
+    }
+  },
+  {
+    "key": "N3X43ZQ7",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/N3X43ZQ7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/N3X43ZQ7",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/XE5DYJXP",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 9651304
+      }
+    },
+    "meta": {
+      "numChildren": 2
+    },
+    "data": {
+      "key": "N3X43ZQ7",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Single-cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection",
+      "DOI": "10.1038/s41590-020-0736-z 10.1038/s41590-020-0736-z.Single-cell",
+      "citationKey": "SinglecellTranscriptomeProfiling",
+      "creators": [],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:29:01Z",
+      "dateModified": "2026-10-20T03:29:01Z"
+    }
+  },
+  {
+    "key": "FNXQXQR6",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/FNXQXQR6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/FNXQXQR6",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/HBVVZWHU",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2372194
+      }
+    },
+    "meta": {
+      "creatorSummary": "Volberding 等",
+      "parsedDate": "2021-05-25",
+      "numChildren": 3
+    },
+    "data": {
+      "key": "FNXQXQR6",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Suppressive neutrophils require PIM1 for metabolic fitness and survival during chronic viral infection",
+      "abstractNote": "The immune response to a chronic viral infection is uniquely tailored to balance viral control and immunopathology. The role of myeloid cells in shaping the response to chronic viral infection, however, is poorly understood. We perform single-cell RNA sequencing of myeloid cells during acute and chronic lymphocytic choriomeningitis virus (LCMV) infection to address this question. Our analysis identifies a cluster of suppressive neutrophils that is enriched in chronic infection. Furthermore, suppressive neutrophils highly express the gene encoding Proviral integration site for Moloney murine leukemia virus-1 (PIM1), a kinase known to promote mitochondrial fitness and cell survival. Pharmacological inhibition of PIM1 selectively diminishes suppressive neutrophil-mediated immunosuppression without affecting the function of monocytic myeloid-derived suppressor cells (M-MDSCs). Decreased accumulation of suppressive neutrophils leads to increased CD8 T cell function and viral control. Mechanistically, PIM kinase activity is required for maintaining fused mitochondrial networks in suppressive neutrophils, but not in M-MDSCs, and loss of PIM kinase function causes increased suppressive neutrophil apoptosis.",
+      "date": "May 25 2021",
+      "language": "eng",
+      "volume": "35",
+      "pages": "109160",
+      "publicationTitle": "Cell Rep",
+      "DOI": "10.1016/j.celrep.2021.109160",
+      "citationKey": "volberdingSuppressiveNeutrophilsRequire2021",
+      "issue": "8",
+      "PMCID": "PMC8182757",
+      "creators": [
+        {
+          "firstName": "P. J.",
+          "lastName": "Volberding",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Xin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. Y.",
+          "lastName": "Kasmani",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Khatun",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. K.",
+          "lastName": "Brown",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Nguyen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. S.",
+          "lastName": "Stancill",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "E.",
+          "lastName": "Martinez",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. A.",
+          "lastName": "Corbett",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W.",
+          "lastName": "Cui",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Chronic Disease"
+        },
+        {
+          "tag": "chronic viral infection"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Lcmv"
+        },
+        {
+          "tag": "metabolism"
+        },
+        {
+          "tag": "mitochondrial dynamics"
+        },
+        {
+          "tag": "Neutrophils/*metabolism"
+        },
+        {
+          "tag": "Pim1"
+        },
+        {
+          "tag": "Pmn-mdsc"
+        },
+        {
+          "tag": "Proto-Oncogene Proteins c-pim-1/*metabolism"
+        },
+        {
+          "tag": "single-cell RNA sequencing"
+        },
+        {
+          "tag": "suppressive neutrophil"
+        },
+        {
+          "tag": "T cell function"
+        },
+        {
+          "tag": "Virus Diseases/*immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:59Z",
+      "dateModified": "2026-10-20T03:28:59Z"
+    }
+  },
+  {
+    "key": "WT22K8V2",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/WT22K8V2",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/WT22K8V2",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/5GWZP6ZM",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2126600
+      }
+    },
+    "meta": {
+      "numChildren": 1
+    },
+    "data": {
+      "key": "WT22K8V2",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophils in Cancer immunotherapy: friends or foes?",
+      "DOI": "10.1186/s12943-024-02004-z",
+      "citationKey": "NeutrophilsCancerImmunotherapy",
+      "creators": [],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:58Z",
+      "dateModified": "2026-10-20T03:28:58Z"
+    }
+  },
+  {
+    "key": "WXVQY7GY",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/WXVQY7GY",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/WXVQY7GY",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/FNYVU86S",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1968365
+      }
+    },
+    "meta": {
+      "creatorSummary": "Bae 等",
+      "parsedDate": "2022-08-25",
+      "numChildren": 3
+    },
+    "data": {
+      "key": "WXVQY7GY",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Unique characteristics of lung-resident neutrophils are maintained by PGE2/PKA/Tgm2-mediated signaling",
+      "abstractNote": "Lung-resident neutrophils need to be tightly regulated to avoid degranulation- and cytokine-associated damage to fragile alveolar structures that can lead to fatal outcomes. Here we show that lung neutrophils (LNs) express distinct surface proteins and genes that distinguish LNs from bone marrow and blood neutrophils. Functionally, LNs show impaired migratory activity toward chemoattractants and produce high levels of interleukin-6 (IL-6) at steady state and low levels of tumor necrosis factor-α in response to lipopolysaccharide (LPS) challenge. Treating bone marrow neutrophils with bronchoalveolar lavage fluid or prostaglandin E2 induces LN-associated characteristics, including the expression of transglutaminase 2 (Tgm2) and reduced production of inflammatory cytokines upon LPS challenge. Neutrophils from Tgm2-/- mice release high levels of inflammatory cytokines in response to LPS. Lung damage is significantly exacerbated in Tgm2-/- mice in an LPS-induced acute respiratory distress syndrome model. Collectively, we demonstrate that prostaglandin E2 is a key factor for the generation of LNs with unique immune suppressive characteristics, acting through protein kinase A and Tgm2, and LNs play essential roles in protection of the lungs against pathogenic inflammation.",
+      "date": "Aug 25 2022",
+      "language": "eng",
+      "volume": "140",
+      "pages": "889-899",
+      "publicationTitle": "Blood",
+      "DOI": "10.1182/blood.2021014283",
+      "citationKey": "baeUniqueCharacteristicsLungresident2022",
+      "issue": "8",
+      "ISSN": "0006-4971 (Print) 0006-4971",
+      "PMCID": "PMC9412003",
+      "creators": [
+        {
+          "firstName": "G. H.",
+          "lastName": "Bae",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y. S.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. Y.",
+          "lastName": "Park",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Lee",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S. K.",
+          "lastName": "Lee",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. C.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. G.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y. J.",
+          "lastName": "Shin",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Lee",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S. Y.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y. S.",
+          "lastName": "Bae",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "B. A.",
+          "lastName": "Zabel",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. S.",
+          "lastName": "Kim",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y. S.",
+          "lastName": "Bae",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Dinoprostone/metabolism"
+        },
+        {
+          "tag": "*Neutrophils/metabolism"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Bronchoalveolar Lavage Fluid/chemistry"
+        },
+        {
+          "tag": "Cyclic AMP-Dependent Protein Kinases/metabolism"
+        },
+        {
+          "tag": "Cytokines/metabolism"
+        },
+        {
+          "tag": "Lipopolysaccharides"
+        },
+        {
+          "tag": "Lung/pathology"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "Tumor Necrosis Factor-alpha/metabolism"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:56Z",
+      "dateModified": "2026-10-20T03:28:56Z"
+    }
+  },
+  {
+    "key": "EEYIFFQS",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/EEYIFFQS",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/EEYIFFQS",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/VZ8N7YJG",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2698713
+      }
+    },
+    "meta": {
+      "creatorSummary": "⁨Herro⁩和⁨Grimes⁩",
+      "parsedDate": "2024-12",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "EEYIFFQS",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "The diverse roles of neutrophils from protection to pathogenesis",
+      "abstractNote": "Neutrophil granulocytes are the most abundant leukocytes in the blood and constitute a critical arm of innate immunity. They are generated in the bone marrow, and under homeostatic conditions enter the bloodstream to patrol tissues and scout for potential pathogens that they quickly destroy through phagocytosis, intracellular degradation, release of granules and formation of extracellular traps. Thus, neutrophils are important effector cells involved in antibacterial defense. However, neutrophils can also be pathogenic. Emerging data suggest they have critical functions related to tissue repair and fibrosis. Moreover, similarly to other innate immune cells, neutrophil cell states are affected by their microenvironment. Notably, this includes tumors that co-opt neutrophils. Neutrophils can undergo transcriptional and epigenetic reprogramming, thus causing or modulating inflammation and injury. It is also possible that distinct neutrophil subsets are generated with designated functions in the bone marrow. Understanding neutrophil plasticity and alternative cell states will help resolve their contradictive roles. This Review summarizes the most recent key findings surrounding protective versus pathogenic functions of neutrophils; elaborating on phenotype-specific subsets of neutrophils and their involvement in homeostasis and disease.",
+      "date": "Dec 2024",
+      "volume": "25",
+      "pages": "2209-2219",
+      "publicationTitle": "Nat Immunol",
+      "DOI": "10.1038/s41590-024-02006-5",
+      "citationKey": "herroDiverseRolesNeutrophils2024",
+      "issue": "12",
+      "ISSN": "1529-2916 (Electronic) 1529-2908 (Linking)",
+      "creators": [
+        {
+          "firstName": "R.",
+          "lastName": "Herro",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. L.",
+          "lastName": "Grimes",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Homeostasis"
+        },
+        {
+          "tag": "*Immunity, Innate"
+        },
+        {
+          "tag": "*Inflammation/immunology"
+        },
+        {
+          "tag": "*Neutrophils/immunology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Neoplasms/immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:54Z",
+      "dateModified": "2026-10-20T03:28:54Z"
+    }
+  },
+  {
+    "key": "X4XYIFCU",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/X4XYIFCU",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/X4XYIFCU",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "Liao 等",
+      "parsedDate": "2024",
+      "numChildren": 2
+    },
+    "data": {
+      "key": "X4XYIFCU",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Siglec-F(+) neutrophils in the spleen induce immunosuppression following acute infection",
+      "abstractNote": "Background: The mechanisms underlying the increased mortality of secondary infections during the immunosuppressive phase of sepsis remain elusive. Objectives: We sought to investigate the role of Siglec-F(+) neutrophils on splenic T lymphocytes in the immunosuppressed phase of sepsis and on secondary infection in PICS mice, and to elucidate the underlying mechanisms. Methods: We established a mouse model of sepsis-induced immunosuppression followed by secondary infection with LPS or E. coli. The main manifestation of immunosuppression is the functional exhaustion of splenic T lymphocytes. Treg depletion reagent Anti-IL-2, IL-10 blocker Anti-IL-10R, macrophage depletion reagent Liposomes, neutrophil depletion reagent Anti-Ly6G, neutrophil migration inhibitor SB225002, Siglec-F depletion reagent Anti-Siglec-F are all used on PICS mice. The function of neutrophil subsets was investigated by adoptive transplantation and the experiments in vitro. Results: Compared to other organs, we observed a significant reduction in pro-inflammatory cytokines in the spleen, accompanied by a marked increase in IL-10 production, primarily by infiltrating neutrophils. These infiltrating neutrophils in the spleen during the immunosuppressive phase of sepsis undergo phenotypic change in the local microenvironment, exhibiting high expression of neutrophil biomarkers such as Siglec-F, Ly6G, and Siglec-E. Depletion of neutrophils or specifically targeting Siglec-F leads to enhance the function of T lymphocytes and a notable improvement in the survival of mice with secondary infections. Conclusions: We identified Siglec-F(+) neutrophils as the primary producers of IL-10, which significantly contributed to T lymphocyte suppression represents a novel finding with potential therapeutic implications.",
+      "date": "2024",
+      "language": "eng",
+      "volume": "14",
+      "pages": "2589-2604",
+      "publicationTitle": "Theranostics",
+      "DOI": "10.7150/thno.93812",
+      "citationKey": "liaoSiglecFNeutrophilsSpleen2024",
+      "issue": "6",
+      "journalAbbreviation": "Theranostics",
+      "ISSN": "1838-7640",
+      "PMCID": "PMC11024851",
+      "creators": [
+        {
+          "firstName": "C.",
+          "lastName": "Liao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S.",
+          "lastName": "Luo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Liu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P.",
+          "lastName": "Xie",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W.",
+          "lastName": "Zhou",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Lu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Zhong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z.",
+          "lastName": "Xiong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Huang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Mo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Ma",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Tang",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Neutrophils/immunology/metabolism"
+        },
+        {
+          "tag": "*Sepsis/immunology"
+        },
+        {
+          "tag": "*Sialic Acid Binding Immunoglobulin-like Lectins/metabolism"
+        },
+        {
+          "tag": "*Spleen/immunology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Cytokines/metabolism"
+        },
+        {
+          "tag": "Disease Models, Animal"
+        },
+        {
+          "tag": "Escherichia coli Infections/immunology"
+        },
+        {
+          "tag": "Il-10"
+        },
+        {
+          "tag": "Immunosuppression"
+        },
+        {
+          "tag": "Immunosuppression Therapy"
+        },
+        {
+          "tag": "Interleukin-10/metabolism"
+        },
+        {
+          "tag": "Male"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "Neutrophils"
+        },
+        {
+          "tag": "Secondary challenge"
+        },
+        {
+          "tag": "Sepsis"
+        },
+        {
+          "tag": "Siglec-F"
+        },
+        {
+          "tag": "T lymphocytes"
+        },
+        {
+          "tag": "T-Lymphocytes, Regulatory/immunology"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:53Z",
+      "dateModified": "2026-10-20T03:28:53Z"
+    }
+  },
+  {
+    "key": "YTKFZ2HN",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/YTKFZ2HN",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/YTKFZ2HN",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/4XJ25FCR",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2360757
+      }
+    },
+    "meta": {
+      "creatorSummary": "Anitua 等",
+      "parsedDate": "2025-09-05",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "YTKFZ2HN",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Beyond Killing: The Overlooked Contribution of Neutrophils to Tissue Repair",
+      "abstractNote": "Neutrophils are the most abundant immune cells in humans and the first responders to be recruited at the site of injury. They exhibit high microbicidal activity and a combination of cytotoxic mechanisms that may lead to bystander tissue damage. However, this classical and simplistic view of the neutrophil biology has recently dramatically changed. Emerging evidence indicates an active role for neutrophils in resolution of inflammation and tissue repair. This review specifically explores the mechanisms through which neutrophils perform their anti-inflammatory and tissue-repairing roles, which are also modulated by circadian rhythms-an aspect that influences immune activity and may have implications for treatment timing. A particular focus is placed on the role of platelet-derived products in modulating local neutrophil immune responses. The remarkable phenotypic plasticity of neutrophils and their crucial role in resolving inflammation and restoring homeostasis underscore their promise as a therapeutic approach. However, their activity must be finely regulated to prevent potential tissue damage.",
+      "date": "Sep 5 2025",
+      "volume": "26",
+      "publicationTitle": "Int J Mol Sci",
+      "DOI": "10.3390/ijms26178669",
+      "citationKey": "anituaKillingOverlookedContribution2025",
+      "issue": "17",
+      "ISSN": "1422-0067 (Electronic) 1422-0067 (Linking)",
+      "PMCID": "PMC12429570",
+      "creators": [
+        {
+          "firstName": "E.",
+          "lastName": "Anitua",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Troya",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. H.",
+          "lastName": "Alkhraisat",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Neutrophils/immunology/metabolism"
+        },
+        {
+          "tag": "*Wound Healing/immunology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Biotechnology Institute, a dental implant company that investigates in the fields"
+        },
+        {
+          "tag": "Circadian Rhythm"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Inflammation/immunology/pathology"
+        },
+        {
+          "tag": "neutrophils"
+        },
+        {
+          "tag": "of oral implantology and PRGF-Endoret technology."
+        },
+        {
+          "tag": "platelets"
+        },
+        {
+          "tag": "Scientific Director of and M.T. and M.H.A. are scientists at the BTI"
+        },
+        {
+          "tag": "tissue repair"
+        },
+        {
+          "tag": "wound healing"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:51Z",
+      "dateModified": "2026-10-20T03:28:51Z"
+    }
+  },
+  {
+    "key": "8GWB3M4Z",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/8GWB3M4Z",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/8GWB3M4Z",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/5Q2YD2I3",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2803471
+      }
+    },
+    "meta": {
+      "creatorSummary": "Ng 等",
+      "parsedDate": "2025-08-12",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "8GWB3M4Z",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "From complexity to consensus: A roadmap for neutrophil classification",
+      "abstractNote": "Neutrophils, previously considered a homogeneous immune cell population, exhibit substantial heterogeneity. Their diverse phenotypic and functional states are shaped by tissue microenvironments and disease-specific signals. However, the lack of robust fate-mapping methods and standardized classification criteria has led to overlapping and ambiguous descriptions of neutrophil heterogeneity. The growing number of neutrophil subpopulations reported in recent years highlights the need for a standardized framework to report how they might relate to each other. Here, we propose a framework that integrates maturation, tissue localization, and functional adaptations. This standardized system aims to harmonize research efforts, foster clearer cross-disciplinary communication, and accelerate both fundamental discoveries in neutrophil biology and the development of targeted therapies.",
+      "date": "Aug 12 2025",
+      "volume": "58",
+      "pages": "1890-1903",
+      "publicationTitle": "Immunity",
+      "DOI": "10.1016/j.immuni.2025.07.011",
+      "citationKey": "ngComplexityConsensusRoadmap2025",
+      "issue": "8",
+      "ISSN": "1097-4180 (Electronic) 1074-7613 (Linking)",
+      "creators": [
+        {
+          "firstName": "L. G.",
+          "lastName": "Ng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I.",
+          "lastName": "Ballesteros",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. A.",
+          "lastName": "Cassatella",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Egeblad",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z. G.",
+          "lastName": "Fridlender",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Gabrilovich",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Q.",
+          "lastName": "Gao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z.",
+          "lastName": "Granot",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R.",
+          "lastName": "Grieshaber-Bouyer",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. L.",
+          "lastName": "Grimes",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C. C.",
+          "lastName": "Hedrick",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Hidalgo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. J.",
+          "lastName": "Kaplan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P.",
+          "lastName": "Kubes",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G. S.",
+          "lastName": "Ling",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Lu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H. R.",
+          "lastName": "Luo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. N.",
+          "lastName": "Mayadas",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "N. M.",
+          "lastName": "Moutsopoulos",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Ng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "P. A.",
+          "lastName": "Nigrovic",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R.",
+          "lastName": "Ostuni",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. J.",
+          "lastName": "Pittet",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D. F.",
+          "lastName": "Quail",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "C.",
+          "lastName": "Silvestre-Roig",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "O.",
+          "lastName": "Soehnlein",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I. A.",
+          "lastName": "Udalova",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R.",
+          "lastName": "Xue",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "N.",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I.",
+          "lastName": "Kwok",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Neutrophils/classification/immunology/cytology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Consensus"
+        },
+        {
+          "tag": "consensus statement"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "MDSCs"
+        },
+        {
+          "tag": "neutrophil adaptation"
+        },
+        {
+          "tag": "neutrophil classification framework"
+        },
+        {
+          "tag": "neutrophil heterogeneity"
+        },
+        {
+          "tag": "neutrophil maturation"
+        },
+        {
+          "tag": "TANs"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:48Z",
+      "dateModified": "2026-10-20T03:28:48Z"
+    }
+  },
+  {
+    "key": "J295YGMR",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/J295YGMR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/J295YGMR",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/IWHAJGB8",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 11982968
+      }
+    },
+    "meta": {
+      "creatorSummary": "Aroca-Crevillen 等",
+      "parsedDate": "2026-02-02",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "J295YGMR",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "A circadian checkpoint relocates neutrophils to minimize injury",
+      "abstractNote": "Inflammation-driven injury, a significant source of morbidity and mortality worldwide, is largely mediated by the cytotoxic activities of neutrophils, which extend the initial lesion and jeopardize organ function. Intriguingly, inflammatory injury naturally declines at specific times of day, suggesting that circadian mechanisms exist that mitigate the destructive activity of neutrophils and protect the host. Here, we show that the periods of diurnal protection coincide with peaks in plasma CXCL12, a chemokine that inhibits the neutrophil-intrinsic circadian clock by signaling through CXCR4. Genetic deletion of this clock, or a hyperactive form of CXCR4, prevented the diurnal spikes of injury, and treatment with a synthetic CXCR4 agonist conferred protection from myocardial and vascular injury. In tissues, this protection was mediated by repositioning neutrophils in the wound core, which spared neighboring host cells from apoptotic death. Thus, a circadian neutrophil checkpoint protects from exuberant inflammation and can be activated to protect the host.",
+      "date": "Feb 2 2026",
+      "volume": "223",
+      "publicationTitle": "J Exp Med",
+      "DOI": "10.1084/jem.20250240",
+      "citationKey": "aroca-crevillenCircadianCheckpointRelocates2026",
+      "issue": "2",
+      "ISSN": "1540-9538 (Electronic) 0022-1007 (Linking)",
+      "creators": [
+        {
+          "firstName": "A.",
+          "lastName": "Aroca-Crevillen",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "S.",
+          "lastName": "Martin-Salamanca",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L. S.",
+          "lastName": "Torres",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G.",
+          "lastName": "Crainiciuc",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Sicilia",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "E.",
+          "lastName": "Penaloza-Martinez",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "N.",
+          "lastName": "Rosillo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Molina-Moreno",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. M.",
+          "lastName": "Adrover",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Rubio-Ponce",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T.",
+          "lastName": "Vicanolo",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Liu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K.",
+          "lastName": "Wichapong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "V.",
+          "lastName": "Nunez",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "K.",
+          "lastName": "Balabanian",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "F.",
+          "lastName": "Bachelerie",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "D.",
+          "lastName": "Sancho",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Casanova-Acebes",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J. T.",
+          "lastName": "Ortiz-Perez",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M. A.",
+          "lastName": "Moro",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "H.",
+          "lastName": "Bueno",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "G. A. F.",
+          "lastName": "Nicolaes",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A.",
+          "lastName": "Hidalgo",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Circadian Clocks"
+        },
+        {
+          "tag": "*Circadian Rhythm"
+        },
+        {
+          "tag": "*Neutrophils/immunology/metabolism/physiology"
+        },
+        {
+          "tag": "Animals"
+        },
+        {
+          "tag": "Apoptosis"
+        },
+        {
+          "tag": "Chemokine CXCL12/blood/metabolism"
+        },
+        {
+          "tag": "Inflammation"
+        },
+        {
+          "tag": "Mice"
+        },
+        {
+          "tag": "Mice, Inbred C57BL"
+        },
+        {
+          "tag": "Mice, Knockout"
+        },
+        {
+          "tag": "Receptors, CXCR4/metabolism/genetics"
+        },
+        {
+          "tag": "Signal Transduction"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:45Z",
+      "dateModified": "2026-10-20T03:28:45Z"
+    }
+  },
+  {
+    "key": "76ZY8UEK",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/76ZY8UEK",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/76ZY8UEK",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/QCDB7GCH",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1741920
+      }
+    },
+    "meta": {
+      "creatorSummary": "Yang 等",
+      "parsedDate": "2025",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "76ZY8UEK",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophils in Tissue Injury and Repair: Molecular Mechanisms and Therapeutic Targets",
+      "date": "2025",
+      "volume": "6",
+      "publicationTitle": "MedComm",
+      "DOI": "10.1002/mco2.70184",
+      "citationKey": "yangNeutrophilsTissueInjury2025",
+      "issue": "5",
+      "ISSN": "2688-2663 2688-2663",
+      "creators": [
+        {
+          "firstName": "Luying",
+          "lastName": "Yang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Fan",
+          "lastName": "Shi",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Feng",
+          "lastName": "Cao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Le",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jianzhen",
+          "lastName": "She",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Boling",
+          "lastName": "He",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xiaoying",
+          "lastName": "Xu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Liang",
+          "lastName": "Kong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Bolei",
+          "lastName": "Cai",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:43Z",
+      "dateModified": "2026-10-20T03:28:43Z"
+    }
+  },
+  {
+    "key": "7PVF7C6U",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/7PVF7C6U",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/7PVF7C6U",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/27H42WSP",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1310311
+      }
+    },
+    "meta": {
+      "creatorSummary": "Renò 等",
+      "parsedDate": "2025",
+      "numChildren": 1
+    },
+    "data": {
+      "key": "7PVF7C6U",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Neutrophil Heterogeneity in Wound Healing",
+      "date": "2025",
+      "volume": "13",
+      "section": "694",
+      "publicationTitle": "Biomedicines",
+      "DOI": "10.3390/biomedicines13030694",
+      "citationKey": "renoNeutrophilHeterogeneityWound2025",
+      "issue": "3",
+      "ISSN": "2227-9059",
+      "creators": [
+        {
+          "firstName": "Filippo",
+          "lastName": "Renò",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Corinna Anais",
+          "lastName": "Pagano",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Monica",
+          "lastName": "Bignotto",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Maurizio",
+          "lastName": "Sabbatini",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:42Z",
+      "dateModified": "2026-10-20T03:28:42Z"
+    }
+  },
+  {
+    "key": "NT86RKHG",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/NT86RKHG",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/NT86RKHG",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "Lu 等",
+      "parsedDate": "2024-04",
+      "numChildren": 2
+    },
+    "data": {
+      "key": "NT86RKHG",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Is there a role for N1-N2 neutrophil phenotypes in bone regeneration? A systematic review",
+      "abstractNote": "PURPOSE: This review aims to provide an overview of the multiple functions of neutrophils, with the recognition of the inflammatory (N1) and regenerative (N2) phenotypes, in relation to fracture healing. METHODS: A literature search was performed using the PubMed database. The quality of the articles was evaluated using critical appraisal checklists. RESULTS: Thirty one studies were included in this review. These studies consistently support that neutrophils exert both beneficial and detrimental effects on bone regeneration, influenced by Tumor Necrosis Factor-α (TNF-α), Interleukin 8 (IL-8), mast cells, and macrophages. The N2 phenotype has recently emerged as one promoter of bone healing. The N1 phenotype has progressively been connected with inflammatory neutrophils during fracture healing. CONCLUSIONS: This review has pinpointed various aspects and mechanisms of neutrophil influence on bone healing. The recognition of N1 and N2 neutrophil phenotypes potentially shed new light on the dynamic shifts taking place within the Fracture Hematoma (FH).",
+      "date": "Apr 2024",
+      "language": "eng",
+      "volume": "181",
+      "pages": "117021",
+      "publicationTitle": "Bone",
+      "DOI": "10.1016/j.bone.2024.117021",
+      "citationKey": "luThereRoleN1N22024",
+      "ISSN": "1873-2763",
+      "creators": [
+        {
+          "firstName": "F.",
+          "lastName": "Lu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Smne",
+          "lastName": "Verleg",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R. V. M.",
+          "lastName": "Groven",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Poeze",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "van Griensven",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. J.",
+          "lastName": "Blokhuis",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Fractures, Bone/pathology"
+        },
+        {
+          "tag": "*Neutrophils/pathology"
+        },
+        {
+          "tag": "Bone Regeneration"
+        },
+        {
+          "tag": "Cytokines"
+        },
+        {
+          "tag": "Fracture Healing"
+        },
+        {
+          "tag": "Fracture healing cascade"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Inflammation"
+        },
+        {
+          "tag": "N1"
+        },
+        {
+          "tag": "N2"
+        },
+        {
+          "tag": "Neutrophil phenotypes"
+        },
+        {
+          "tag": "of interests."
+        },
+        {
+          "tag": "Phenotype"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:40Z",
+      "dateModified": "2026-10-20T03:28:40Z"
+    }
+  },
+  {
+    "key": "RXL3UV4I",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/RXL3UV4I",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/RXL3UV4I",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "Ma 等",
+      "parsedDate": "2026-02-20",
+      "numChildren": 2
+    },
+    "data": {
+      "key": "RXL3UV4I",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "The splenic norepinephrine-β2-adrenergic receptor axis aggravates sepsis-associated acute kidney injury via neutrophil-mediated immunosuppression",
+      "abstractNote": "INTRODUCTION: Sepsis-associated acute kidney injury (SA-AKI) is frequently complicated by immune paralysis and kidney infection. Despite the spleen's critical immunological role, the neural mechanisms regulating the splenic immune responses during SA-AKI remain unclear. METHODS: To examine this, we used splenic denervation, continuous intrasplenic infusion, single-cell sequencing and neutrophil-specific β(2-)adrenergic receptor Adrb2 knockout mice to define the role of the splenic norepinephrine-β2-adrenergic receptor (NE/β2-AR) axis in SA-AKI. RESULTS: Our findings indicate that pre-emptive splenic denervation in mice mitigates sepsis-induced kidney injury, whereas local intrasplenic norepinephrine infusion exacerbates kidney damage in a cecal ligation/puncture (CLP) mouse model. Targeted blockade of splenic β2-adrenergic receptor (β2-AR) signaling enhances survival and attenuates kidney damage in CLP mice. Local splenic depletion of neutrophil and neutrophil-specific conditional knockout of Adrb2 demonstrate that NE/β2-AR signaling influences splenic neutrophils, thereby driving the progression of acute sepsis. Mechanistic investigations reveal that splenic NE/β2-AR signaling enhances neutrophil prostaglandin E(2) synthesis via the cAMP-response element binding protein pathway, thereby suppressing T helper 1 cell activation, increasing local bacterial infections, and aggravating SA-AKI. CONCLUSIONS: These findings clarify the role of splenic NE/β2-AR signaling in modulating neutrophil-mediated immunosuppression, thereby driving sepsis progression and aggravating kidney damage.",
+      "date": "Feb 20 2026",
+      "language": "eng",
+      "publicationTitle": "Kidney Int",
+      "DOI": "10.1016/j.kint.2026.01.024",
+      "citationKey": "maSplenicNorepinephrinev2adrenergicReceptor2026",
+      "ISSN": "0085-2538",
+      "creators": [
+        {
+          "firstName": "S.",
+          "lastName": "Ma",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Hu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "B.",
+          "lastName": "Deng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Wan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "W.",
+          "lastName": "Meng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Z.",
+          "lastName": "Wu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "J.",
+          "lastName": "Liu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "L.",
+          "lastName": "Shao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "X.",
+          "lastName": "Yang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "F.",
+          "lastName": "Ding",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Y.",
+          "lastName": "Lin",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "acute kidney injury"
+        },
+        {
+          "tag": "immune paralysis"
+        },
+        {
+          "tag": "sepsis"
+        },
+        {
+          "tag": "splenic neutrophil"
+        },
+        {
+          "tag": "β(2)-adrenergic receptor"
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:40Z",
+      "dateModified": "2026-10-20T03:28:40Z"
+    }
+  },
+  {
+    "key": "C7LZ3BY7",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/C7LZ3BY7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/C7LZ3BY7",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "http://localhost:23119/api/users/17365633/items/PLGLAGZH",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 3032785
+      }
+    },
+    "meta": {
+      "creatorSummary": "van Grinsven 等",
+      "parsedDate": "2025-11-13",
+      "numChildren": 4
+    },
+    "data": {
+      "key": "C7LZ3BY7",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "Shaping neutrophil morphology and function: the importance of a segmented nucleus",
+      "abstractNote": "Since the discovery of the segmented shape of the neutrophil nucleus, scientists have pondered its physiological relevance. Yet, to this day, neither the functional relevance nor the molecular mechanisms underlying the segmentation of the neutrophil nucleus are fully understood. Some experimental evidence supports a role of nuclear segmentation in efficient neutrophil migration but its impact on key neutrophil functions, such as phagocytosis, degranulation or production of reactive oxygen species, remains unclear. Nonetheless, the role of nuclear shape in remodelling chromatin and regulating gene expression has high potential for biological and translational relevance. This Review aims to compile and connect the current studies on the neutrophil nucleus, while also discussing studies in other cell types that could inform us about the relevance or mechanisms of nuclear segmentation.",
+      "date": "Nov 13 2025",
+      "publicationTitle": "Nat Rev Immunol",
+      "DOI": "10.1038/s41577-025-01237-3",
+      "citationKey": "vangrinsvenShapingNeutrophilMorphology2025",
+      "ISSN": "1474-1741 (Electronic) 1474-1733 (Linking)",
+      "creators": [
+        {
+          "firstName": "E.",
+          "lastName": "van Grinsven",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. K.",
+          "lastName": "Mukherjee",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "I. A.",
+          "lastName": "Udalova",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:40Z",
+      "dateModified": "2026-10-20T03:28:40Z"
+    }
+  },
+  {
+    "key": "3EIDRXHE",
+    "version": 311,
+    "library": {
+      "type": "user",
+      "id": 17365633,
+      "name": "我的文库",
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/17365633",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/17365633",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "http://localhost:23119/api/users/17365633/items/3EIDRXHE",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/users/17365633/items/3EIDRXHE",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "creatorSummary": "Lu 等",
+      "parsedDate": "2026-07",
+      "numChildren": 2
+    },
+    "data": {
+      "key": "3EIDRXHE",
+      "version": 311,
+      "itemType": "journalArticle",
+      "title": "The increasing N2/N1 neutrophil ratio over time in human fracture hematoma indicates a transition from inflammation to regeneration",
+      "abstractNote": "OBJECTIVES: Fracture hematoma (FH) initiates fracture healing and is key in the inflammatory phase. Neutrophils, the first infiltrating cells, play a dual role in this process. The discovery of pro-inflammatory N1 and regenerative N2 neutrophil phenotypes provides new insights into their functions. This study aims to investigate the presence, dynamics, and osteogenic effects of N1 and N2 neutrophils in human FH. METHODS: Human neutrophils were polarized into N1 and N2 phenotypes in vitro. CD15 and CD16 served as general markers, while CD54, CD95, and CD182 expression and TNF-α, IL-8, MCP-1, and SDF-1α secretion characterized N1/N2 polarization. After validation, 15 FH samples (4-14 days post-trauma) were analyzed by flow cytometry and immunofluorescence to determine the N2/N1 ratio and its temporal trend. Functional assays assessed their influence on human BMSC osteogenesis in co-culture. RESULTS: In vitro, N1 neutrophils expressed high CD54 and CD95 and secreted elevated TNF-α, IL-8, MCP-1, and SDF-1α, whereas N2 cells showed increased CD182 and SDF-1α. Both phenotypes were detected in human FH, with a rising N2/N1 ratio over time, indicating a shift from inflammation to regeneration. Functionally, N1 neutrophils counteracted N0-induced inhibition of early osteogenesis but reduced cell metabolism, while N2 neutrophils alleviated N0-mediated suppression of late mineralization. CONCLUSIONS: Our findings provide the first evidence of the coexistence and temporal evolution of N1 and N2 neutrophils within human fracture hematoma, consistent with their polarization characteristics observed in vitro. Moreover, these phenotypes exert distinct effects on osteogenesis, in alignment with the progressive increase of the N2/N1 ratio in vivo, supporting the gradual transition from inflammation to regeneration during the human fracture-healing cascade. Collectively, this study advances the understanding of neutrophil heterogeneity in bone regeneration and bridges fundamental immunobiological mechanisms with potential clinical translation.",
+      "date": "Jul 2026",
+      "language": "eng",
+      "volume": "330",
+      "pages": "124028",
+      "publicationTitle": "Biomaterials",
+      "DOI": "10.1016/j.biomaterials.2026.124028",
+      "citationKey": "luIncreasingN2N12026",
+      "ISSN": "0142-9612",
+      "creators": [
+        {
+          "firstName": "F.",
+          "lastName": "Lu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "R. V. M.",
+          "lastName": "Groven",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "A. J. L.",
+          "lastName": "Lodewijks",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "Poeze",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "M.",
+          "lastName": "van Griensven",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "T. J.",
+          "lastName": "Blokhuis",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "*Fractures, Bone/pathology/complications"
+        },
+        {
+          "tag": "*Hematoma/pathology/immunology"
+        },
+        {
+          "tag": "*Inflammation/pathology"
+        },
+        {
+          "tag": "*Neutrophils/pathology/cytology"
+        },
+        {
+          "tag": "*Regeneration"
+        },
+        {
+          "tag": "Adult"
+        },
+        {
+          "tag": "Aged"
+        },
+        {
+          "tag": "Bone marrow mesenchymal stem cell"
+        },
+        {
+          "tag": "Bone regeneration"
+        },
+        {
+          "tag": "competing financial interests or personal relationships that could have appeared"
+        },
+        {
+          "tag": "Female"
+        },
+        {
+          "tag": "Fracture healing"
+        },
+        {
+          "tag": "Fracture hematoma"
+        },
+        {
+          "tag": "Humans"
+        },
+        {
+          "tag": "Male"
+        },
+        {
+          "tag": "Mesenchymal Stem Cells/cytology"
+        },
+        {
+          "tag": "Middle Aged"
+        },
+        {
+          "tag": "N1 and N2 neutrophil phenotypes"
+        },
+        {
+          "tag": "Osteogenesis"
+        },
+        {
+          "tag": "to influence the work reported in this paper."
+        }
+      ],
+      "collections": [
+        "547UDRPU",
+        "CVRG4AIK"
+      ],
+      "relations": {},
+      "dateAdded": "2026-10-20T03:28:39Z",
+      "dateModified": "2026-10-20T03:28:39Z"
+    }
+  }
+]

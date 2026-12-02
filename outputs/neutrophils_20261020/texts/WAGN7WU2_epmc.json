@@ -1,0 +1,203 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/ani10020326\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32092847",
+        "source": "MED",
+        "pmid": "32092847",
+        "pmcid": "PMC7070879",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7070879"
+          ]
+        },
+        "doi": "10.3390/ani10020326",
+        "title": "Glutamine Metabolism and Its Role in Immunity, a Comprehensive Review.",
+        "authorString": "Shah AM, Wang Z, Ma J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Shah AM",
+              "lastName": "Shah",
+              "firstName": "Ali Mujtaba",
+              "initials": "AM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3698-6775"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Bovine Low-Carbon Farming and Safe Production, Animal Nutrition Institute, Sichuan Agricultural University, Chengdu 611130, China."
+                  },
+                  {
+                    "affiliation": "Department of Livestock Production, Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand 67210, Pakistan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Z",
+              "lastName": "Wang",
+              "firstName": "Zhisheng",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Bovine Low-Carbon Farming and Safe Production, Animal Nutrition Institute, Sichuan Agricultural University, Chengdu 611130, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ma J",
+              "lastName": "Ma",
+              "firstName": "Jian",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Key Laboratory of Bovine Low-Carbon Farming and Safe Production, Animal Nutrition Institute, Sichuan Agricultural University, Chengdu 611130, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3698-6775"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "10",
+          "journalIssueId": 2909812,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Animals (Basel)",
+            "title": "Animals : an open access journal from MDPI",
+            "essn": "2076-2615",
+            "issn": "2076-2615",
+            "nlmid": "101635614",
+            "isoabbreviation": "Animals (Basel)"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E326",
+        "abstractText": "In the body of an animal, glutamine is a plentiful and very useful amino acid. Glutamine consumption in the body of animals in normal or disease conditions is the same or higher than the glucose. Many in vivo as well as in vitro experiments have been conducted to evaluate the importance of glutamine. Glutamine is a valuable nutrient for the proliferation of the lymphocytes. It also plays a crucial role in the production of cytokines, macrophages, phagocytic, and neutrophil to kill the bacteria. Most of the metabolic organs like the liver, gut, and skeletal muscles control the circulation and availability secretion of glutamine. In catabolic and hypercatabolic conditions, glutamine can turn out to be essential and plays a vital role in metabolism; however, availability may be compromised due to the impairment of homeostasis in the inter-tissue metabolism of amino acids. This is why the supplementation of glutamine is commonly used in clinical nutrition and is especially recommended to immune-suppressed persons. Despite this, in catabolic and hyper-catabolic conditions, it is challenging due to the amino acid concentration in plasma/bloodstream and glutamine should be provided via either the oral, enteral or parenteral route. However, the effect of glutamine as an immune-based supplement has been previously recognized as many research studies conducted in vivo and in-vitro evaluated the beneficial effects of glutamine. Hence, the present study delivers a combined review of glutamine metabolism in essential organs of the cell immune system. In this review, we have also reviewed the metabolism and action of glutamine and crucial problems due to glutamine supplementation in catabolic conditions.",
+        "affiliation": "Key Laboratory of Bovine Low-Carbon Farming and Safe Production, Animal Nutrition Institute, Sichuan Agricultural University, Chengdu 611130, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Retracted Publication",
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "The national beef cattle and Yak industrial technology system",
+              "grantId": "CARS-37",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Metabolism",
+            "Glutamine",
+            "Animal",
+            "Nutrition",
+            "Immunity"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.mdpi.com/2076-2615/10/2/326/pdf?version=1616410725"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/ani10020326"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7070879"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "33810207",
+              "reference": "Animals (Basel). 2021 Mar 22;11(3):905. doi: 10.3390/ani11030905",
+              "type": "Retraction in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 39,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2020-02-26",
+        "dateOfRevision": "2021-04-03",
+        "electronicPublicationDate": "2020-02-19",
+        "firstPublicationDate": "2020-02-19",
+        "firstIndexDate": "2020-02-26",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

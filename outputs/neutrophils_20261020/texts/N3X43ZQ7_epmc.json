@@ -1,0 +1,668 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41590-020-0736-z\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32719519",
+        "source": "MED",
+        "pmid": "32719519",
+        "pmcid": "PMC7442692",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7442692"
+          ]
+        },
+        "doi": "10.1038/s41590-020-0736-z",
+        "title": "Single-cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection.",
+        "authorString": "Xie X, Shi Q, Wu P, Zhang X, Kambara H, Su J, Yu H, Park SY, Guo R, Ren Q, Zhang S, Xu Y, Silberstein LE, Cheng T, Cheng T, Ma F, Li C, Luo HR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Xie X",
+              "lastName": "Xie",
+              "firstName": "Xuemei",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7966-2733"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shi Q",
+              "lastName": "Shi",
+              "firstName": "Qiang",
+              "initials": "Q",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1851-773X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Life Sciences, Center for Bioinformatics, Center for Statistical Science, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu P",
+              "lastName": "Wu",
+              "firstName": "Peng",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang X",
+              "lastName": "Zhang",
+              "firstName": "Xiaoyu",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kambara H",
+              "lastName": "Kambara",
+              "firstName": "Hiroto",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Su J",
+              "lastName": "Su",
+              "firstName": "Jiayu",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8997-9272"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "School of Life Sciences, Center for Bioinformatics, Center for Statistical Science, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yu H",
+              "lastName": "Yu",
+              "firstName": "Hongbo",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology and Laboratory Medicine, VA Boston Healthcare System, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Park SY",
+              "lastName": "Park",
+              "firstName": "Shin-Young",
+              "initials": "SY",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6385-4132"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Guo R",
+              "lastName": "Guo",
+              "firstName": "Rongxia",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ren Q",
+              "lastName": "Ren",
+              "firstName": "Qian",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang S",
+              "lastName": "Zhang",
+              "firstName": "Sudong",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xu Y",
+              "lastName": "Xu",
+              "firstName": "Yuanfu",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Silberstein LE",
+              "lastName": "Silberstein",
+              "firstName": "Leslie E",
+              "initials": "LE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng T",
+              "lastName": "Cheng",
+              "firstName": "Tao",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5925-2769"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng T",
+              "lastName": "Cheng",
+              "firstName": "Tao",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4395-1095"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ma F",
+              "lastName": "Ma",
+              "firstName": "Fengxia",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2678-0407"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China. mafengxia@ihcams.ac.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li C",
+              "lastName": "Li",
+              "firstName": "Cheng",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1766-1409"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Life Sciences, Center for Bioinformatics, Center for Statistical Science, Peking University, Beijing, China. cheng_li@pku.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Luo HR",
+              "lastName": "Luo",
+              "firstName": "Hongbo R",
+              "initials": "HR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8545-0451"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School, Boston, MA, USA. Hongbo.Luo@childrens.harvard.edu."
+                  },
+                  {
+                    "affiliation": "Department of Laboratory Medicine, The Stem Cell Program, Boston Children's Hospital, Boston, MA, USA. Hongbo.Luo@childrens.harvard.edu."
+                  },
+                  {
+                    "affiliation": "Dana-Farber/Harvard Cancer Center, Boston, MA, USA. Hongbo.Luo@childrens.harvard.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6385-4132"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7966-2733"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1766-1409"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5925-2769"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8545-0451"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8997-9272"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1851-773X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2678-0407"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4395-1095"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "9",
+          "volume": "21",
+          "journalIssueId": 2997967,
+          "dateOfPublication": "2020 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Nat Immunol",
+            "title": "Nature immunology",
+            "essn": "1529-2916",
+            "issn": "1529-2908",
+            "nlmid": "100941354",
+            "isoabbreviation": "Nat Immunol"
+          },
+          "printPublicationDate": "2020-09-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "1119-1133",
+        "abstractText": "The full neutrophil heterogeneity and differentiation landscape remains incompletely characterized. Here, we profiled >25,000 differentiating and mature mouse neutrophils using single-cell RNA sequencing to provide a comprehensive transcriptional landscape of neutrophil maturation, function and fate decision in their steady state and during bacterial infection. Eight neutrophil populations were defined by distinct molecular signatures. The three mature peripheral blood neutrophil subsets arise from distinct maturing bone marrow neutrophil subsets. Driven by both known and uncharacterized transcription factors, neutrophils gradually acquire microbicidal capability as they traverse the transcriptional landscape, representing an evolved mechanism for fine-tuned regulation of an effective but balanced neutrophil response. Bacterial infection reprograms the genetic architecture of neutrophil populations, alters dynamic transitions between subpopulations and primes neutrophils for augmented functionality without affecting overall heterogeneity. In summary, these data establish a reference model and general framework for studying neutrophil-related disease mechanisms, biomarkers and therapeutic targets at single-cell resolution.",
+        "affiliation": "The State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, China.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI141386",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI145274",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL092020",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI142642",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "P01 HL095489",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cells, Cultured"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Escherichia coli",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Escherichia coli Infections",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Peritonitis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Expression Profiling"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Sequence Analysis, RNA"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Differentiation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Homeostasis"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Single-Cell Analysis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.zora.uzh.ch/id/eprint/188998/1/2020.04.22.053561.full.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41590-020-0736-z"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7442692"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7442692?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR94873",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 812,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS1603543",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo",
+            "go"
+          ]
+        },
+        "dateOfCompletion": "2020-12-11",
+        "dateOfCreation": "2020-07-29",
+        "dateOfRevision": "2021-01-27",
+        "electronicPublicationDate": "2020-07-27",
+        "firstPublicationDate": "2020-07-27",
+        "firstIndexDate": "2020-07-29",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2021-01-27",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1216 @@
+Articles
+https://doi.org/10.1038/s41590-018-0179-y
+1The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA. 2The University of California, San Diego, La Jolla, CA, USA. 3Division of Molecular Immunology, University of Erlangen-Nürnberg, Erlangen, Germany. 4The Department of Chemical Biology, The Scripps Research Institute, La Jolla, CA, USA. 5Biomedicine Discovery Institute, Monash University, Clayton, Victoria, Australia. 6Bavarian Nordic, Martinsried, Germany. 7Biochemisches Institut, Christian-Albrechts-Universität, Kiel, Germany. 8Present address: , Bottmingen, Switzerland. 9Present address: Sophiris Bio, La Jolla, CA, USA. 10Present address: Department of Medicine, Division of Infectious Diseases and HIV Medicine, Drexel University, Philadelphia, PA, USA. 11These authors contributed equally: Amanda L. Gavin, Deli Huang, Christoph Huber. *e-mail: nemazee@scripps.edu
+L
+eukocytes carry conserved sensors for endocytosed DNA and RNA that trigger the production of pro-inflammatory cytokines. The ensuing inflammation can be beneficial for host defense against microorganisms, viruses and tumors but can also be pathogenic. The recognition of nucleic acids by the host triggers production of the type I interferons IFN-α and IFN-β and inflammatory cytokines such as interleukin-6 (IL-6) and IL-121,2. Viral, bacterial or host DNA and RNA can be recognized, depending on the sequence motifs, concentration, intracellular localization and rate of degradation. One class of sensors resides in endosomes and includes TLR3, TLR7, TLR8, TLR9 and TLR13, which recognize double-stranded RNA (dsRNA), singlestranded RNA (ssRNA), ssRNA, ssDNA carrying unmethylated CpG motifs, and bacterial 23 S RNA, respectively. A second class of sensors resides in the cytoplasm: RNA helicase ‘RIG-I–like receptors’ recognize uncapped dsRNA, whereas cGAS (‘cyclic GMP-AMP synthase’) and AIM2 (‘absent in melanoma 2’) are cytoplasmic sensors of DNA. These sensors are believed to favor recognition of foreign genetic material, because host DNA and RNA often have distinct sequence abundances and modifications, are localized away from the sensors or are degraded in a more efficient or organized manner.
+Evidence is mounting that regulation of the abundance of nucleic acids by nucleases prevents autoinflammatory and autoimmune diseases driven by sensors of nucleic acids3. Deficiency in Dnase1 or Dnase1L3 (which encode DNAses) leads to systemic lupus erythematosus in both humans and mice4–6. In mice, Dnase2a deficiency leads to a lethal interferon-mediated disease, while patients deficient in DNASE2a exhibit autoinflammatory anemia, kidney and joint disease7,8. Patients with deficiency in TREX1 develop AicardiGoutières syndrome, while Trex1-deficient mice develop a lethal cardiomyopathy inflammatory disease9–11. Prevention of the abnormal accumulation of host nucleic acid in different tissues and cellular compartments is thus performed by an array of enzymes with non-redundant functions. Proteins of the phospholipase D (PLD) family share a catalyticsite sequence signature (HxxKxxxxD, where ‘x’ indicates any amino acid; the ‘HKD motif ’) that is present in the cytosolic phospholipases PLD1 and PLD2, but most family members have distinct functions and intracellular localization12–14. PLD3 and PLD4 are glycosylated type II transmembrane proteins located in endolysosomes15–17 and reside in subcellular compartments distinct from those in which most other members of the PLD family reside. Studies have linked PLD4 polymorphisms to systemic sclerosis and rheumatoid
+PLD3 and PLD4 are single-stranded acid exonucleases that regulate endosomal nucleic-acid sensing
+Amanda L. Gavin 1,11, Deli Huang1,11, Christoph Huber1,8,11, Annica Mårtensson1,9, Virginie Tardif 1,10, Patrick D. Skog1, Tanya R. Blane1, Therese C. Thinnes1, Kent Osborn2, Hayley S. Chong2, Farnaz Kargaran2, Phoebe Kimm1, Armen Zeitjian 2, Rachel L. Sielski2, Megan Briggs2, Sebastian R. Schulz3, Alessandro Zarpellon1, Benjamin Cravatt 4, Ee Shan Pang5, John Teijaro1, Juan Carlos de la Torre1, Meredith O’Keeffe 5, Hubertus Hochrein6, Markus Damme7, Luc Teyton1, Brian R. Lawson1 and David Nemazee 1*
+The sensing of microbial genetic material by leukocytes often elicits beneficial pro-inflammatory cytokines, but dysregulated responses can cause severe pathogenesis. Genome-wide association studies have linked the gene encoding phospholipase D3 (PLD3) to Alzheimer’s disease and have linked PLD4 to rheumatoid arthritis and systemic sclerosis. PLD3 and PLD4 are endolysosomal proteins whose functions are obscure. Here, PLD4-deficient mice were found to have an inflammatory disease, marked by elevated levels of interferon-γ (IFN-γ) and splenomegaly. These phenotypes were traced to altered responsiveness
+of PLD4-deficient dendritic cells to ligands of the single-stranded DNA sensor TLR9. Macrophages from PLD3-deficient mice also had exaggerated TLR9 responses. Although PLD4 and PLD3 were presumed to be phospholipases, we found that they are 5′ exonucleases, probably identical to spleen phosphodiesterase, that break down TLR9 ligands. Mice deficient in both PLD3
+and PLD4 developed lethal liver inflammation in early life, which indicates that both enzymes are needed to regulate inflammatory cytokine responses via the degradation of nucleic acids.
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+arthritis18–20. Several works have linked PLD3 to Alzheimer’s disease21,22, with some controversy23,24. The functions of PLD3 and PLD4 are unknown. Despite their names, PLD3 and PLD4 have not been demonstrated to have phospholipase activity25,26. Dendritic cells (DCs) and other myeloid cells have high expression of PLD4, and B cells have lower expression of PLD4. PLD3 is structurally similar to PLD4 but has broader expression. We found that PLD3 and PLD4 are 5′ exonucleases with properties strikingly similar to the enzymatic activity described many years ago as ‘spleen acid exonuclease’ or ‘spleen phosphodiesterase’27,28. Mice with mutation of Pld3 and Pld4 had heightened sensitivity to, and diminished turnover of, ligands of TLR9.
+Results
+PLD4-deficient mice display a TLR9-driven inflammatory syndrome. To assess the effects of PLD4 deficiency, we engineered an allele for the conditional knockout of Pld4 (Pld4fl), from which we generated a homozygous knockout mouse strain (Pld4–/–) and a mouse strain for the conditional knockout of Pld4 (Pld4fl/fl) (Supplementary Fig. 1a–c). Pld4–/– mice lacked detectable PLD4 protein (Supplementary Fig. 1d) and exhibited a phenotype of chronic activation of the immune system, with splenomegaly (Fig. 1a) and elevated expression of major histocompatibility complex (MHC) class II on the surface of resident peritoneal macrophages (Fig. 1b,c), whereas expression of the costimulatory molecule CD86 was not elevated (Supplementary Fig. 1g). The upregulation of MHC class II expression was driven by IFN-γ produced by innate immune cells,
+as it occurred in Pld4–/–Rag1–/– mice, which lack B lymphocytes and T lymphocytes (Fig. 1b,c), but not in IFN-γ-deficient Ifng–/–Pld4–/– mice (Fig. 1c). Expression of MHC class II by macrophages was not elevated in Pld4fl/flLyz2-Cre mice, in which PLD4 deficiency was limited to macrophages, but was elevated in Pld4fl/flCd11c-Cre mice, in which PLD4 deficiency was limited to DCs (Fig. 1c); this suggested that PLD4-deficient CD11c+ DCs indirectly promoted the upregulation of MHC class II expression. The plasma of Pld4–/– mice had significantly elevated concentrations of IFN-γ and the chemokine CXCL10, relative to that of PLD4-sufficient mice (Fig. 1d,e). Relative to PLD4-sufficient controls, Pld4–/– mice had altered leukocyte subsets, including fewer natural killer (NK) cells, peritoneal B-1 lymphocytes and platelets, and more marginal-zone B cells and blood monocytes (Fig. 1f–j and Supplementary Fig. 1h). However, the number of splenic DCs in Pld4–/– mice was similar to that of PLD4-sufficient mice (Supplementary Fig. 1e,f). Consistent with their elevated concentration of IFN-γ, the altered number of B-1
+and marginal-zone B cells seen in Pld4–/– mice was partly reversed in Ifng–/–Pld4–/– mice (Fig. 1g and Supplementary Fig. 1i). Moreover, Pld4–/–mice were resistant to the induction of experimental autoimmune encephalomyelitis, in which IFN-γ is protective29, but Ifng–
+/–Pld4–/– mice were not (Supplementary Fig. 2). RNA-sequencing comparison of Pld4–/–Rag1–/– and Rag1–/– splenocytes revealed an
+‘interferon signature’ in Pld4–/– mice, as > 40 of the 109 genes whose
+expression was significantly elevated in Pld4–/–Rag1–/– splenocytes (relative to their expression in Rag1–/– splenocytes) are known to be inducible by IFN-γ or type I interferons (Fig. 1k and Supplementary Table 1). Expression of Il12b, Cxcl9 and Il10 was also significantly elevated in Pld4–/–Rag1–/– splenocytes. Of the 33 genes downregulated in Pld4–/–Rag1–/– mice, some are known to be suppressed by interferons, but most are NK cell–specific genes, consistent with the lower number of NK cells in the spleen of Pld4–/– mice and Pld4–/– Rag1–/– mice. Certain features of the phenotype of Pld4–/– mice resembled the human disease macrophage-activation syndrome, which can be mimicked in mice by repeated challenge with ligands of TLR930. To assess the role of TLR9 in the PLD4-deficient phenotype, we bred Tlr9–/–Pld4–/– mice. Notably, analysis of these mice indicated that all of the abnormalities of the PLD4-deficient mice that we assessed were dependent on TLR9, including splenomegaly, upregulation of MHC class II expression and alterations in the number of monocytes, platelets, NK cells and B-1 cells (Fig. 1c,f–j). In contrast, combined deficiency in both PLD4 and IFN-γ reversed only a subset of the phenotypic features associated with PLD4 deficiency (Fig. 1c,f,g), which suggested that IFN-γ production by Pld4–/– mice
+was secondary to triggering of TLR9. Histological analysis of Pld4–/– livers revealed a TLR9-dependent increase in the frequency and size of CD68+ macrophages, consistent with mild liver inflammation (Fig. 2). Overall, these results suggested that the main effects of PLD4 deficiency stemmed from enhanced or dysregulated recognition of ssDNA by TLR9 in endolysosomes. The finding that Pld4–/– mice had excessive TLR9-driven production of IFN-γ and Il12b mRNA suggested that activation of CD8+ DCs might be dysregulated in these mice. Secretion of IL-12 by CD8+ DCs is known to stimulate IFN-γ production, particularly
+by NK cells31. Sorted PLD4-deficient splenic DCs were found to produce more IL-12p70 and IL-6 in response to two TLR9 ligands, VACV70 and 2216PS (an A-type CpG oligodeoxynucleotide (ODN)), than did their PLD4-sufficient counterparts; however, the responses of these cells to the B-type CpG ODN 1668PS were similar (Fig. 1l,m). 1668PS is fully modified by phosphorothioate (PS) linkages, 2216PS is partially modified by PS linkages and VACV70 is unmodified double-stranded DNA (dsDNA) containing CpG motifs (Table 1). In addition, VACV70 elicited IFN-λ responses in
+CD8+ DCs through the STING cytoplasmic DNA-sensing pathway, but 1668PS and 2216PS did not, and this did not differ in wildtype cells versus PLD4-deficient cells (Fig. 1n and Supplementary Fig. 3a,b). IFN-γ signals are known to promote IL-12 responses32;
+however, sorted CD8+ DCs isolated from Pld4–/–Ifng–/– mice also showed elevated IL-12 responses to TLR9 stimuli, relative to Ifng–/– CD8+ DCs (Supplementary Fig. 3c). Pld4–/– CD8–CD11bhi splenic DCs also had enhanced IL-6 and IL-12 responses relative to Pld4fl/fl controls, especially to VACV70 (Supplementary Fig. 3d). These
+Fig. 1 | Splenomegaly, IFN-γ-driven upregulation of MHC class II expression in peritoneal macrophages and other TLR9-dependent anomalies in Pld4–/– mice. a, Spleen weight of Pld4fl/fl mice and age-matched Pld4–/– mice (horizontal axis; n = 15 per genotype). b, Expression of MHC class II (MHCII) on F4/80+-gated resident peritoneal macrophages from Pld4+/–Rag1–/– and Pld4–/–Rag1–/– mice (in plot; n = 4 per genotype). c, Expression of MHC class II in peritoneal macrophages (as in b) in mice of various genotypes (left margin; n = 13, 15, 6, 6, 4, 4, 9, 9, 8 and 5 mice per genotype, top to bottom); results are presented relative to those of PLD4-sufficient controls carried out contemporaneously. d,e, Plasma cytokine concentration of IFN-γ (d) and CXCL10 (e) in Pld4fl/fl and Pld4–/– mice (key in e) 7 weeks of age (left half; n = 8 per group) or 32 weeks of age or more (32 weeks +; n = 9 per group). f–j, Frequency of splenic NK cells among spleen cells (f) and peritoneal B-1 cells among CD19+ cells (g), spleen weight (h), and quantification of monocytes (i) and blood platelets (PLT) (j) in mice of various genotypes (left margin: n = 12, 12, 4, 4, 9 and 9 mice per group (top to bottom in f,g); n = 9 mice per group (h) or n = 5 mice per group (i,j)). k, Sequencing analysis of mRNA (genes, left margin) in splenocytes from Pld4–/–Rag1–/– mice (Pld4–/–) and Pld4+/+Rag1–/– mice (Pld4+/+) (above plots; n = 3 per group (1–3 above columns)), showing the significance (P values, right margin; false-discovery rate, ≤0.05, calculated using edgeR) of the change in expression (fold values; far right and key). l–n, IL-12p70 response (l), IL-6 response (m) and IFN-λ response (n) of sorted splenic Pld4fl/fl and Pld4–/– (key) CD8+ DCs to various TLR9 ligands or medium (left margin). Each symbol (a,c–j,l–n) represents an individual mouse (a,c–j) or culture (l–n); small horizontal lines (a,c–j) indicate the mean ( ±s.e.m. (a,d–g), geometric s.d. (c) or linear s.d. (h–j)). P values (in plots), unpaired two-tailed t-test. Data are from at least two independent experiments in l–n (mean ± s.d. of triplicate cultures).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+results supported the notion that Pld4–/– CD8+ DCs had enhanced cytokine responses to at least some TLR9 ligands.
+PLD4 and PLD3 are single-stranded 5′ exonucleases. The results reported above suggested a role for PLD4 in the processing of TLR9 ligands. To test for nuclease activity, we engineered expression of recombinant soluble mouse PLD4 by substituting a secretion signal peptide for the amino-terminal transmembrane and cytoplasmic tail. Using various DNA substrates (Fig. 3a), we then assessed the activity of purified recombinant mouse PLD4. PLD4 degraded a
+55-nucleotide (nt) ssDNA (Fig. 3b, lane 2) but not a dsDNA version of the same sequence (Fig. 3b, lane 6). When paired with shorter ssDNAs complementary with the 5′ or 3′ end, PLD4 degraded only a substrate with an unpaired 5′ end (Fig. 3b, lane 4), indicative of 5′-to-3′ ssDNA-exonuclease activity but not 3′-to-5′ ssDNA-exonuclease activity, and demonstrated a lack of endonuclease activity (Fig. 3b, lane 5). PLD4 protein carrying histidine-to-alanine substitutions in both HKD motifs (PLD4-AA) lacked detectable enzymatic activity (Fig. 3b, lanes 7–11). PLD4 cleaved only substrates that lacked phosphorylated 5′ ends and was unaffected by 3′
+Pld4 fl/fl Pld4 –/–
+Spleen weight (mg)
+2.7 E-07
+MHCII-PacBlue
+Events (% of max)
+Pld4 +/– Rag1 –/–
+Pld4 –/– Rag1 –/–
+7 weeks 32 weeks +
+0.00025 0.021
+IFN-γ (pg/ml)
+Pld4 fl/fl
+Pld4 –/–
+7 weeks 32 weeks +
+0.0086
+0.01
+CXCL10 (pg/ml)
+Pld4 fl/fl
+Pld4 fl/flLyz2-Cre
+MHCII expression (relative)
+0.00038
+0.00042
+0.713
+0.0011
+10 100 1,000 10,000
+0.494
+Pld4 fl/flCd11c-Cre
+Pld4 –/–
+Ifng –/–
+Rag1 –/–
+Tlr9 –/–
+Pld4 –/–Ifng –/–
+Pld4 –/–Rag1 –/–
+Pld4 –/–Tlr9 –/–
+Pld4 fl/fl
+Pld4 –/–
+Pld4 fl/fl
+Pld4 fl/fl
+Pld4 –/–
+Pld4 –/–
+Tlr9 –/–
+Pld4 –/–Ifng–/–
+Ifng1 –/–
+Pld4 –/– Tlr9 –/–
+Tlr9 –/–
+Tlr9 –/–
+Pld4 –/–Tlr9 –/–
+Pld4 –/–Tlr9 –/–
+NK cells (%) 0246
+1.6 E-9
+9 E-5
+0.312
+B-1 cells (%)
+1.6 E-8
+5.4 E-5
+0.239
+1.8E-5
+0.713
+Spleen (mg) Monocyte (103/μl)
+0.008
+0.221
+0.607
+7 E-5
+PLT (103/μl)
+0.001 0.021
+VACV70
+0.00
+02
+0 50 100 150 200
+468
+0.05 0.10 0.15
+IFN-λ (ng/ml)
+1668PS
+2216PS
+Medium
+VACV70
+1668PS
+2216PS
+Medium
+VACV70
+1668PS
+2216PS
+Medium
+0.0016
+IL-6 (ng/ml)
+IL-12 p70 (ng/ml)
+0.008
+Pld4 fl/fl
+Pld4 –/–
+59.01 44.89 16.59 7.90 7.77 7.44 7.42 6.58 6.58 6.47 6.43 6.21 6.11 6.10 5.60 5.54 5.35 5.31 5.27 5.21 5.13 4.92 4.90 4.70 4.64 4.53 4.45 4.43 4.36 4.30 4.19 4.17 4.10
+Expression (fold)
+Expression (fold)
+Iigp1 Marco Cadm4 Ifi44 ApoI11b Bgn Il12b Gpx3 Cp ApoI10b Cxcl10 Ly6i C4b Kazald1 C1s1 Olfml3 Npnt Lhfp Cxcl12
+Gm4841 Saa3 ApoI10a Gm2564 Cxcl9 Tgtp1 Cfb Ubd Serping1 Serpina3f Rarres2 SparcI1 Gm10552
+ApoI11a
+123123
+Pld4 –/– Pld4 +/+ Pld4 –/– Pld4 +/+ P
+9.6E-43 1.1E-68 5.0E-14 2.3E-15 2.6E-11 1.6E-08 3.2E-35 2.5E-20 8.5E-13 4.5E-10 4.9E-14 8.0E-06 4.8E-08 5.3E-05 2.4E-21 7.8E-09 3.8E-06 3.2E-11 1.1E-11 1.8E-06 7.4E-13 6.3E-06 5.2E-15 2.5E-28 4.5E-09 5.3E-12 4.0E-12 1.5E-05 7.2E-07 3.8E-04 4.5E-08 5.3E-06 2.9E-05
+–1.83 –1.87 –1.87 –1.97 –1.99 –2.02 –2.06 –2.14 –2.23 –2.28 –2.29 –2.32 –2.37 –2.44 –2.45 –2.52 –2.60 –2.61 –2.71 –2.75 –2.77 –3.09 –3.13 –3.80 –3.91 –5.44 –5.96 –6.00 –6.66 –8.15 –8.41 –9.59 –10.35
+Alox15 Cd27 Gimap3 Klrb1a Cd163 Styk1 Arl4d Samd3 Klrc3 Klra14-ps Apoc1 Klra9 Klra13-ps Prg3 Klra8 Prg2 Ear6 Ear1 Klra4
+Adamts14 Ppp3cc Txk Cd4 Klri2 Klrb1c Cd2 Klrc2 Tcf7 Eomes Stat4 Pld4 Trbc1
+Satb1
+1 2 31 2 3 P 1.9E-08 4.1E-04 3.2E-05 3.1E-06 8.4E-07 2.9E-06 5.7E-06 4.2E-06 1.1E-08 1.8E-08 5.7E-09 2.6E-07 1.9E-07 1.9E-07 3.0E-05 1.3E-05 1.1E-08 3.8E-06 3.9E-04 2.3E-18 1.5E-07 3.8E-11 4.4E-07 9.3E-15 2.7E-09 1.5E-20 5.9E-22 1.8E-06 6.1E-32 1.6E-04 3.0E-05 4.0E-06 1.5E-33
+10 3 0
+Expression (fold)
+3 10
+Higher in Pld4 –/– Lower in Pld4 –/–
+a
+250
+100
+80
+60
+40
+20
+0
+0 102 103 104 105
+200
+150
+100
+50
+0
+200 1,250
+1,000
+750
+500
+250
+0
+150
+100
+50
+0
+bc
+de
+fg
+hi
+j
+k
+l
+m
+n
+0 20 40 60 80
+0 0.0
+0 500 1,000
+50 100 150 0.1 0.2
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+phosphorylation (Fig. 3c, lanes 4 and 6). As predicted for an endosomal nuclease, the reaction was most efficient at pH < 6 but was still detectable at pH 7 (Fig. 3d). Parallel experiments with mouse PLD3 revealed a similar profile of substrate specificity and an acidic pH optimum (Fig. 3e–g). We concluded that PLD3 and PLD4 are 5′ exonucleases that are able to cleave ssDNA.
+PLD3 and PLD4 appear to be classic spleen phosphodiesterases. The enzymatic properties of PLD4 and PLD3 that we observed were reminiscent of the activity previously described as ‘spleen acid exonuclease’ or ‘spleen phosphodiesterase’28,33 (Enzyme Commission registry number 3.1.16.1, http://www.sbcs.qmul.ac.uk/iubmb/ enzyme/EC3/1/16/1.html). We therefore directly compared PLD3 and PLD4 with a commercial preparation of bovine spleen phosphodiesterase (as a positive control) through the use of a diagnostic
+assay that measured their ability to digest GpA or ApG dinucleotides. Digestion was readily tracked by spectroscopy via the release and loss of adenosine, which is deaminated in a coupled assay34. Mouse and human recombinant soluble PLD3 and PLD4 specifically cleaved the phosphodiester bond between the phosphate and the second nucleotide, which matched the activity described for bovine spleen exonuclease, but PLD4-AA did not (Fig. 3h). Snake venom phosphodiesterase served as a control for possible cleavage at the upstream phosphodiester bond, which leaves 5′ phosphorylated mononucleotides. The results indicated that digestion by PLD3 or PLD4 generated 3′ mononucleotides and nucleosides from short oligonucleotide substrates. The commercial reagent phosphodiesterase II was further purified by size exclusion to diminish complexity of the sample, and the enzymatically active fractions were subjected to analysis by trypsin–liquid chromatography–mass
+Pld4fl/fl
+Pld4 –/– Tlr9 –/–Pld4 –/–
+Tlr9 –/–
+Pldf 4l/fl
+Pld4
+–/–
+Tlr9
+–/–Pld4
+–/–
+Tlr9
+–/–
+Pldf 4l/fl
+Pld4
+–/–
+Tlr9
+–/–Pld4
+–/–
+Tlr9
+–/–
+CD68+ cells (%)
+0.0003 0.171
+Area of CD68+ cells (μm2)
+0.0046 0.336
+20
+ab
+c
+15
+10
+5
+0
+0
+2
+4
+6
+Fig. 2 | Effect of deficiency in Pld4 and Tlr9 on infiltration of the liver by CD68+ macrophages. a, Frozen sections of liver from Pld4fl/fl, Tlr9–/–, Pld4–/– and Tlr9–/–Pld4–/– mice (top left corners) stained with Hoechst dye (blue) and antibody to CD68 (yellow). Scale bars, 50 μm. b,c, Frequency of liver cells stained with antibody to CD68 (CD68+ cells), relative to Hoechst 33258–positive cells (b), and area occupied by CD68+ cells (c) in Pld4fl/fl mice (n =3), Tlr9–/– mice (n =4), Pld4–/– mice (n =4) and Tlr9–/–Pld4–/– mice (n = 4) (horizontal axis). Each symbol (b,c) represents an individual mouse; small horizontal lines indicate the mean ( ±s.d.). P values (in plot), unpaired two-tailed t-test.
+Table 1 | Synthetic ODN ligands used
+2216PS ggGGGACGATGATCGTCgggggg 2216 GGGGGACGATGATCGTCGGGGGG
+A5′11PS ggGGGACGATC A5′11 GGGGGACGATC
+A3′14PS CGATGATCGTCgggggg A3′14 CGATGATCGTCGGGGGG
+A3′13PS GATGATCGTCgggggg A3′13 GATGATCGTCGGGGGG
+A3′12PS ATGATCGTCgggggg A3′12 ATGATCGTCGGGGGG
+A3′11PS TGATCGTCgggggg A3′11 TGATCGTCGGGGGG
+A3′10PS GATCGTCgggggg A3′10 GATCGTCGGGGGG
+1668PS tccatgacgttcctgatgct 1668 TCCATGACGTTCCTGATGCT
+2006PS tcgtcgttttgtcgttttgtcgtt 2006 TCGTCGTTTTGTCGTTTTGTCGTT
+VACV70 CCATCAGAAAGAGGTTTAATATTTTTGTGAGACCATCGAAGAGAGAAAGAGATAAAACTTTTTTACGACT GGTAGTCTTTCTCCAAATTATAAAAACACTCTGGTAGCTTCTCTCTTTCTCTATTTTGAAAAAATGCTGA
+Upper case indicates phosphodiester linkage; lower case indicates PS linkage.
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+PLD4 PLD4-AA
+I I II III IV V I II III IV V nt
+1 2 3 4 5 6 7 8 9 10 11
+I I II III IV V I II III IV V
+nt
+1 2 3 4 5 6 7 8 9 10 11
+nt
+1
+15
+20
+25
+30
+35
+40
+50
+2 34 567 89
+ssDNA
+5′PO4
+3′PO4
+ssDNA
+5′PO4
+3′PO4
+ssDNA
+5′PO4
+3′PO4
+nt
+1
+15
+20
+25
+30
+35
+40
+50
+2 34 567 89
+ssDNA
+5′PO4
+3′PO4
+ssDNA
+5′PO4
+3′PO4
+ssDNA
+5′PO4
+3′PO4
+nt
+123456 7
+ssDNA
+PLD4
+7.5
+7.0
+6.5
+6.0
+5.5
+5.0
+nt
+1
+15
+20
+25
+30
+35
+40
+50
+2 3 45 6 7
+ssDNA
+PLD3
+7.5
+7.0
+6.5
+6.0
+5.5
+5.0
+GpA substrate ApG substrate
+Adenosine (OD265)
+Adenosine (OD265)
+PDI (venom) mPLD4-AA
+mPLD4 hPLD4 hPLD3
+PDII (bovine) PDI (venom)
+mPLD4
+hPLD4
+hPLD3 PDII (bovine)
+Time (s) Time (s)
+Ctrl
+m3
+m3-AA
+Ctrl
+m4
+m4-AA
+Ctrl
+h3
+h3-AA
+Ctrl
+h3
+h3-AA
+Ctrl
+h4
+h4-AA
+Ctrl
+h4
+h4-AA
+a
+b cd
+e
+h
+i
+fg
+15
+20
+25
+30
+35
+40
+50
+15
+20
+25
+30
+35
+40
+50
+15
+20
+25
+30
+35
+40
+50
+15
+20
+15
+20
+15
+20
+25
+15
+20
+25
+15
+20
+25
+15
+20
+25
+1.6
+1.4
+1.2
+1.0
+1.6
+1.4
+1.2
+1.0
+0 100 200 300 400 0 100 200 300 400
+I
+II
+III
+IV
+V
+DNA PLD4 PLD4-AA
+PLD3 PLD3-AA
+DNA PLD3 PLD3-AA
+1668PS 1668PS 2006PS 2006PS 2216PS 2216PS
+Fig. 3 | Analysis of the nuclease activity of PLD4 and PLD3. a, Nucleic-acid substrates tested, identified by Roman numerals (left margin). b, Denaturing Tris-Borate-EDTA PAGE of the products of incubation (for 2 h at 37 °C in reaction buffer (50 mM MES, pH 5.5, and 100 mM NaCl)) of substrates I–V as in a (above lanes; 2.5 μM; all lacking the 5′ or 3′ phosphate) with soluble recombinant mouse PLD4 or PLD4-AA (100 nM) (above gel); left margin, molecular size, in nt; below, lane numbers. c, PAGE as in b of the products of incubation (conditions as in b) of substrate I lacking phosphate (ssDNA) or with phosphorylation at the 5′ end (5′PO4) or 3′ end (3′PO4) (above lanes) with PLD4 or PLD4-AA or neither (left untreated (DNA)) (above gel). d, PAGE as in b of the products of incubation of substrate I with PLD4, in conditions as in b but with buffers adjusted to a pH of 5.0–7.5 (above lanes). e–g, PAGE as in b (e), c (f) or d (g), but with PLD3 or PLD3-AA (10 nM) (above gels) instead of PLD4 or PLD4-AA. In b,e, the images are cropped between lanes 1 and 2 to eliminate additional undigested control lanes. h, Release of adenosine by the digestion of dinucleotide GpA (left) or ApG (right), as described34, by mouse (m) or human (h) PLD3 or PLD4 or mouse PLD4-AA, snake venom phosphodiesterase I (PDI (venom)) or calf spleen phosphodiesterase II (spleen exonuclease) (PDII (bovine)), presented as the optical density at 265 nm (OD265). i, Electrophoresis of the products of the digestion of various PS-linked substrate ODNs (above gels (Table 1); 2.5 μM) with substrate lacking enzyme (Ctrl) or with recombinant mouse (m) or human (h) PLD3 (3), PLD3-AA (3-AA), PLD4 (4) or PLD4-AA (4-AA) (above lanes; 500 nM) by incubation at 37 °C for 6 h in reaction buffer adjusted to pH 5.0 (PLD4, PLD4-AA) or pH 5.5 (PLD3, PLD3-AA). Data are representative of at least two experiments.
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+spectrometry. Six peptides unique to bovine PLD3 were identified (Supplementary Fig. 4a,b). Other proteins, however, were also identified (Supplementary Fig. 4c), consistent with low specific activity of the commercial preparation in the dinucleotide-cleavage assay (Fig. 3h). We concluded that PLD3 and PLD4 had activities indistinguishable from classic spleen acid exonuclease.
+PLD3 and PLD4 can degrade PS-linked CpG agonists of TLR9 in vitro. PS linkages are often used in synthetic ODNs to hinder their digestion by nucleases. The B-type CpG ODNs 2006PS and 1668PS are fully PS modified. They stimulate TLR9 ‘preferentially’ through the transcription factor NF-κB pathway to produce cyto
+kines such as IL-6 and IL-1235. The A-type CpG ODN 2216PS is a potent inducer of IFN-α and has an internal palindromic sequence composed of phosphodiester-linked nucleotides flanked by strings of PS-modified guanine nucleotides known to form unusual secondary structures35. Human and mouse PLD3 and PLD4 were able to digest the B-type CpG ODNs 2006PS and 1668PS despite their PS linkages (Fig. 3i), albeit 20–50 times less efficiently than their digestion of versions with phosphodiester bonds (Supplementary Fig. 5a,c), but they failed to digest 2216 or 2216PS (Fig. 2i, right; Supplementary Fig. 5b,d). We concluded that PLD3 and PLD4 digested single-stranded ODNs, including those with PS linkages, but were blocked by features of A-type CpG ODNs (probably their secondary structure).
+PLD3 and PLD4 limit cellular responses to exogenous TLR9 ligands. To assess PLD3’s function and potential redundancy with PLD4, we used CRISPR-Cas9-mediated mutagenesis of
+mouse zygotes to generate Pld3 strains lacking PLD3 protein (Supplementary Fig. 1j,k). Pld3–/– macrophages elicited with thioglycolate (‘thioglycolate-elicited’ macrophages) expressed more IL-6 in response to 2216PS than did their wild-type or Pld4–/– counterparts (Fig. 4a). The enhanced response was observed with macrophages from multiple founder lines, but not with macrophages from the wild-type or Pld3+/– littermates. In contrast, the responses of Pld3–/– macrophages to the TLR4 agonist lipopolysaccharide were similar to those of wild-type and Pld4–/– macrophages (Fig. 4b). RNA-expression analysis revealed that wild-type thioglycolate-elicited macrophages had high expression of Pld3 and low expression of Pld4, whereas wild-type DCs showed an opposite pattern of expression (Fig. 4c,d). Pld3–/– mice lacked other phenotypic characteristics observed in Pld4–/– mice and had a spleen size, proportion of splenic NK cells and surface expression of MHC class II on resident peritoneal macrophages similar to that of their heterozygous (control) littermates (Supplementary Fig. 1l–n), and the responses of DCs cultured with cytokine FLT3L to TLR9 ligands were unchanged (Supplementary Fig. 6f). The functional redundancy and distinct expression profiles were thus consistent with the altered responses of Pld3–/– thioglycolate-elicited macrophages and those of Pld4–/– CD8+ DCs. Recombinant PLD3 was unable to degrade the TLR9 ligand 2216PS in vitro (Fig. 3i and Supplementary Fig. 5d), so it was unexpected that Pld3–/– thioglycolate-elicited macrophages had an enhanced IL-6 response to 2216PS (Fig. 4a,b). TLR9 responses to 2216PS require its cleavage by DNase II in the palindromic phosphodiester-linked central region36. As DNAse II cleaves dsDNA or palindromic ssDNA and thus creates fragments with
+IL-6 (ng/ml)
+012
+Medium
+1668PS
+2216PS
+LPS
+C57BL/6
+0.002
+0.003 2.8 × 10–5
+Pld3 –/– Pld4 –/– Tlr9 –/–
+B cell
+3,000
+a
+c
+d
+b
+IL-6 (pg/ml)
+2,000
+1,000
+0
+F3 F5 F7 F9 F10
+10 100
++/+ +/+ +/+ +/+ +/+
++/– +/– +/–
+–/– –/––/– –/– –/– –/––/–
+100
+1,000
+1,000
+RNA (relative expression) BioGPS database 10,000
+10,000
+100,000
+100,000
+pDC
+pDC
+CD8– cDC
+CD8– cDC
+Pldf 4l/fl
+Pld4
+–/–
+Pld4
+Pld3
+Pld3
+Pld4
+CD8+ cDC
+CD8+ cDC
+Thio MF
+Microglia
+BMD MF
+RNA (reads/million)
+Fig. 4 | Exaggerated responses of Pld3–/– thioglycolate-elicited macrophages to an A-type TLR9 agonist and analysis of RNA expression of Pld3 and Pld4 in selected cell types. a, IL-6 responses of Pld4fl/fl and Pld4–/– thioglycolate-elicited macrophages to in vitro incubation with ODN 2216PS, as well as that of thioglycolate-elicited macrophages from independent Pld3–/– founder lines F1, F5, F7, F9 and F10 outcrossed to C57BL/6 mice and then intercrossed to yield heterozygosity ( +/+ ) or homozygosity (–/–) for Pld3 mutation 3, 5, 7, 9 or 10 in Supplementary Fig. 1j or homozygosity for the wild-type Pld3 allele ( +/+ ). Data are from one experiment (mean ± s.d. of triplicate cultures). b, IL-6 responses of wild-type (C57BL/6), Pld4–/– and Tlr9–/– thioglycolateelicited macrophages, and Pld3–/– thioglycolate-elicited macrophages from founder line 7 (key), challenged with medium, ODN 1668PS or 2216PS, or lipopolysaccharide (LPS) (left margin). P values (in plot), two-tailed t-test. Data are representative of at least two experiments (mean ± s.d. of three separate cultures). c, Expression of Pld3 and Pld4 RNA (key; from the BioGPS MOE430 Gene Atlas Dataset; n = 2 independent RNA samples per gene) by wild-type mouse B cells, plasmacytoid DCs (pDCs), CD8α– DCs, CD8α+ DCs, thioglycolate-elicited macrophages (Thio MF), microglia and bone marrow–derived macrophages (BMD MF) (left margin). d, RNA-sequencing analysis of the expression of Pld3 and Pld4 (key; n = 3 samples per gene) in plasmacytoid DCs, CD8α+ DCs and CD8α– DCs (left margin). Data are from independent pools of splenocytes from 10–14 mice (geometric mean ±s.d.). Each symbol represents an individual culture (a,b) or sample (c,d).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+( C
+2216PS
+-5′
+-3′ -3′
+-3′
+-3′ -3′ -3′
+A3′12PS
+A3′13PS A3′14PS A5′11PS
+A3′10PS
+A3′11PS
+5′
+2216PS A3′10PS
+0 5 10 15 20
+IL-12p70 (ng/ml)
+CD8+ DC
+A3′11PS A3′12PS A3′13PS A3′14PS A5′11PS
+A3′10 A3′11 A3′12 A3′13 A3′14 A5′11 Media
+2216 DNA
+WT
+Pld3 –/–
+Unc93b 3d/3d
+WT
+Pld3 –/–
+25T
+20T
+15T
+A3′14 A3′13
+A3′12 A3′11 A3′10
+1 2 3 4 5 6 7 89 3.5 h 3.5 h Medium 2216-Bio
+8h
+Unc93b 3d/3d
+WT
+Pld3 –/–
+Unc93b 3d/3d
+4 5 6 7 8
+Band length (nt) Band length (nt)
+Proportion of DNA (%)
+9
+Thio MF
+0 200 400 600 800
+IL-6 (pg/ml)
+pDC
+0 2,000 4,000 6,000
+CD86-PE (MFI)
+pDC
+0 0.5 1.0 1.5
+IFN-α (ng/ml)
+PLD3 –/–
+WT
+2216
+Vector
+Vector
+hPLD4
+hPLD4-AA
+mPLD3
+mPLD3-AA
+nt
+20
+15
+1 234567
+10
+5
+Proportion of DNA (%)
+3
+2
+4 5 6 7
+nt 25 20 15
+2216PS
+A5′11PS
+A3′14PS
+A3′13PS
+A3′12PS
+A3′11PS
+A3′10PS
+2216PS
+A5′11PS
+A3′14PS
+A3′13PS
+A3′12PS
+A3′11PS
+A3′10PS
+nt
+2216PS
+A5′11PS
+A3′14PS
+A3′13PS
+A3′12PS
+A3′11PS
+A3′10PS
+2216PS
+A5′11PS
+A3′14PS
+A3′13PS
+A3′12PS
+A3′11PS
+A3′10PS
+0.5
+1.0
+1.5
+2.0
+NF-κB (OD630)
+NS
+Ctrl 2216 PS
+A5′11 PS
+A3′14 PS
+A3′13 PS
+A3′12 PS
+A3′11 PS
+A3′10 PS
+2006 PS
+Pld4 –/– Pld4 fl/fl
+C57BL/6
+Tlr9 –/– or Unc93b3d/3d Pld3 –/–
+HEK293
+PLD3 KO.14 KO +hPLD4 KO +hPLD4-AA
+a b cd e
+f
+g
+hi
+***
+***
+***
+50
+40
+30
+20
+10
+0
+40
+60
+20
+0
+8 9 10 11 12 13 5 6 7 8 9 10 11 12 13
+**
+**
+**
+**
+**
+**
+**
+***
+*
+*
+*
+***
+**
+* *
+* * * * *
+***
+**
+*** ***
+***
+***
+*** ***
+** **
+**
+**
+*** *** ***
+***
+*** ***
+***
+**
+**
+25 20
+15
+No enzyme mPLD4
+No enzyme mPLD3
+Fig. 5 | Stimulatory ability and stability of 2216 and its fragments in the presence or absence of PLD3 or PLD4. a, Synthetic substrates tested: lower case indicates PS-linked nucleotides; arrows indicate the ability of DNase II to cut within the palindrome of 2216. b–e, IL-12p70 response (b), IFN-α response (c), CD86 response (d) and IL-6 response (e) of various genotypes (key) of CD8α+ DCs (b) or plasmacytoid DCs (c,d) derived from culture in FLT3L (b–d) and gated as CCR9+B220+ (d), or of thioglycolate-elicited macrophages (e), to ODNs as in a (left margin; 1 μM). Each symbol (b,c,e) represents an individual culture (mean and s.d. of three separate cultures in b,c,e); cells from replicate cultures were pooled for flow cytometry in d, which yielded a single sample per condition. f, Electrophoresis of the products of in vitro digestion of the substrates in a (above lanes) without enzyme (left half) or by incubation for 1 h with PLD4 (100 nM; top) or PLD3 (10 nM; bottom) (right half). Data are representative of two experiments with similar results. g, TLR9 response of a wild-type HEK-BluehTLR9 clone (HEK293), PLD3-deficient HEK-BluehTLR9 clone 14 (PLD3 KO.14) or PLD3-deficient HEK-BluehTLR9 clone 14 reconstituted with an expression construct for PLD4 (KO + hPLD4) or PLD4-AA (KO + hPLD4-AA) (key) to medium alone (Ctrl) or to ODNs as in a (horizontal axis; 1 μM), assessed as activation of an NF-κB reporter and presented as optical density at 630 nm. Each symbol represents an individual culture. Data are representative of at least two experiments with similar results (mean of duplicate cultures). h, TBE–urea acrylamide gel electrophoresis (top) of ODNs in lysates of thioglycolateelicited macrophages from C57BL/6 (WT), Pld3–/– or Unc93b13d/3d mice (above lanes) after 3.5 h or 8 h of incubation with medium alone or 3′ biotin–tagged ODN 2216 (2216-Bio) (below gel); bottom, quantification of the intensity of bands in the 5- to 13-nt range (horizontal axis) of lanes 4–9 above (key), presented as the proportion of DNA. Size markers are oligomers of deoxythymidine (left margin, top) and ODNs listed in a (left margin, bottom); asterisks (right margin, top) indicate ODN species increased in abundance in lysates of Pld3–/– cells. Data are representative of two experiments. i, Electrophoresis (top) as in h (in 50 mM histidine buffer for better resolution of small fragments50) of 2216–biotin recovered after 6 h of stimulation of wild-type HEK-BluehTLR9 cells (WT) or PLD3–/– HEK-BluehTLR9 cells (clone 10) transfected with vector only or reconstituted with human PLD4 or PLD4-AA or mouse PLD3 or PLD3-AA (above lanes); far left lane, 2216–biotin radiolabeled as a size marker. Bottom, quantification of the intensity of bands in the 5- to 13-nt range (horizontal axis) of lanes 2–7 above (key), presented as in h. Data are from one experiment. *P <0.05, ** P < 0.01 and *** P <0.001 (two-tailed t-test).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+unphosphorylated 5′ ends and 3′ phosphates, we hypothesized that DNAse II–cleaved 2216PS fragments should be naturally degraded by PLD3 or PLD4. We therefore tested the ability of a series of
+synthesized fragments of 2216 or 2216PS (Fig. 5a) to stimulate DCs cultured with FLT3L and to stimulate PLD3- or PLD4-deficient thioglycolate-elicited macrophages (Fig. 5b–e). The Pld4–/– DCs and
+Ferritin (μg/ml)
+0
+1
+2
+3
+4
+5
+C57BL/6 Pld3 –/– Pld4 –/– Pld3 –/– Pld4 –/–
+0.46
+0.61
+0.0124
+0.00023
+IFN-γ (pg/ml)
+TNFα (pg/ml)
+MCP3 (pg/ml)
+NS *
+*
+* *
+*
+300
+200
+100
+0
+250
+1,500
+1,000
+500
+200 150 100 50 0
+0
+0.00015
+NS
+7.2 × 10–8
+0.0021
+NS
+1.3 × 10–9
+0.00028
+CXCL10 (pg/ml) IL-6 (pg/ml)
+IL-10 (pg/ml)
+NS
+0.015
+NS
+0.00059
+NS
+0.0007
+MCP1 (pg/ml) IL-1α (pg/ml)
+IFN-α (pg/ml)
+NS
+NS
+NS
+0
+2
+4
+6
+***
+***
+***
+***
+***
+***
+*
+***
+***
+**
+**
+**
+8
+IL-6 (ng/ml)
+Medium
+VACV70
+1668
+A5’11
+A3’14
+A3’13
+A3’12
+A3’11
+A3’10
+A5’11PS
+A3’14PS
+A3’13PS
+A3’12PS
+A3’11PS
+A3’10PS
+2216
+2216PS
+LPS
+R848
+1668PS
+C57BL/6 Pld3 –/–Pld4 –/– Pld3 –/– Pld4 –/–
+NS
+NS NS
+a
+b
+c
+f
+g
+e
+d PId3 +/– PId4 +/–
+H&E
+CD68
+PId3 +/– PId4 –/–
+PId3 –/– PId4 +/– PId3 –/– PId4 –/–
+600
+2,500 2,000 1,500 1,000 500
+500 400 300 200 100
+800
+600
+400
+200
+0
+0
+0
+400
+200
+0
+60
+40
+20
+0
+0
+*
+**
+*
+Pld3
++/–Pld4
++/–
+Pld3
+–/–Pld4
++/+
+Pld3
+–/–Pld4
++/–
+Pld3
++/+Pld4
+–/–
+Pld3
+–/–Pld4
+–/–
+C57BL/6
+Pld3
++/–Pld4
++/–
+Pld3
+–/–Pld4
++/+
+Pld3
+–/–Pld4
++/–
+Pld3
++/+Pld4
+–/–
+Pld3
+–/–Pld4
+–/–
+C57BL/6
+Pld3
++/–Pld4
++/–
+Pld3
+–/–Pld4
++/+
+Pld3
+–/–Pld4
++/–
+Pld3
++/+Pld4
+–/–
+Pld3
+–/–Pld4
+–/–
+C57BL/6
+1,000 750 500 250
+Fig. 6 | Liver inflammation and elevated inflammatory cytokine production in Pld3–/–Pld4–/– mice. a–c, Microscopy of hematoxylin and eosin–stained
+paraffin-embedded sections from Pld3–/–Pld4–/– liver, showing vesicular hepatopathy (steatosis) (a), hemophagocytosis (arrow) (b) and hepatic multinucleate cells (arrow) (c). Scale bars, 50 μm. d, Microscopy of hematoxylin and eosin–stained liver sections of littermates of various genotypes (above images) (top row) and CD68 immunofluorescence staining of frozen liver sections derived from different lobes of the same liver as above (bottom). Scale bars, 50 μm (top) or 100 μm (bottom). Data are representative of at least three mice per group. e, Concentration of cytokines in serum from 16- to 19-day-old C57BL/6, Pld3+/–Pld4+/–, Pld3–/–Pld4+/+, Pld3–/–Pld4+/–, Pld3+/+Pld4–/– and Pld3–/–Pld4–/– mice (horizontal axis; n = 10, 5, 7, 6, 6 and 12, left to right); dotted horizontal lines indicate assay background. Each symbol represents an individual mouse (error bars, s.d.). P values, two-tailed t-test (*, significant; NS, not significant). f, Concentration of ferritin in serum from C57BL/6, Pld3–/–, Pld4–/– and Pld3–/–Pld4–/– mice (horizontal axis; n = 4 per group). Each symbol represents an individual mouse; small horizontal lines indicate the mean ( ±s.d.). P values (in plot), unpaired two-tailed t-test. g, IL-6 in supernatants of bone marrow–derived macrophages isolated from 19-day-old C57BL/6, Pld3–/–Pld4–/–, Pld3–/– or Pld4–/–mice (key), assessed after stimulation in vitro with various TLR agonists (horizontal axis). Each symbol represents an individual culture. NS, not significant (P >0.05); *P <0.05, * P < 0.01 and ***P < 0.001, C57BL/6 versus Pld3–/– Pld4–/– (unpaired two-tailed t-test). Data are representative of two experiments with similar results (mean and s.d. of triplicate cultures).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+Pld3–/– macrophages showed enhanced responses to these shorter ligands, relative to the responses of their PLD3- or PLD4-sufficient counterparts (Fig. 5b–e). When packaged in the transfection reagent Lyovec, the same ODN ligands elicited similar strong responses in both wild-type DCs and PLD4-deficient DCs (Supplementary Fig. 6a,b), which suggested that ligand stability, rather than TLR9 signaling, was affected by PLD4 deficiency and could be bypassed through the use of this reagent. Interestingly, PLD3-deficient thioglycolate-elicited macrophages still had enhanced responses to Lyovec complexes of 2216 subfragments (Supplementary Fig. 6c), which indicated some cell type–specific differences. In both DCs and macrophages, responses to the ODNs 1668PS and 2216PS were dependent on TLR9 (Fig. 5b–d). The enhanced bioactivity of
+particular CpG fragments in PLD3- or PLD4-deficient cells correlated with their sensitivity to PLD3 and PLD4 in vitro (Fig. 5f). To enable analysis of the function of PLD3 and PLD4 in human cells, we generated PLD3-deficient clones of the cell line HEKBluehTLR9 (human embryonic kidney cells that express human TLR9) by CRISPR-Cas9 technology. Independent PLD3-deficient clones had greatly enhanced responses to 2216PS and its synthetic fragments, as well as to a phosphodiester form of the B-type CpG 2006 relative to unmutated HEK-BluehTLR9 cells (Fig. 5g and Supplementary Fig. 6d,e). Reconstitution of those cells with PLD4 inhibited the response to the baseline level, whereas reconstitution with PLD4-AA did not (Fig. 5g), which suggested that nuclease activity was needed to limit the response.
+0.581 0.348 0.0001
+0.079 0.002
+0.00015
+0.036
+0.597 0.088
+PLT (103/μl)
+RET (103/μl)
+WBC (103/μl) RBC (106/μL)
+0.228
+Spleen (mg)
+Splenocyte (× 106)
+0.052 0.202 0.018
+Pld3 –/– Pld4 +/– Pld3 +/– Pld4 –/– Pld3 –/– Pld4 –/–
+B220 PerCP Cy5.5
+IgM A647
+49.8 50.7 1.6
+Pld3 –/–Pld4 +/–
+Pld3 +/–Pld4 –/–
+Pld3 –/–Pld4 –/–
+B cells (× 106)
+0.228 0.0015
+0.748
+CD8+ T cells (× 106)
+CD4+ T cells (× 106)
+0.0001 0.369 0.049
+0.281 6.8 × 10–5 0.680 0.04
+0.336 3.4 × 10–6 0.427 0.0001
+CD8+CD44hiCD62Llo T cells (%)
+CD8+CD44hiCD62Llo T cells (× 105)
+CD8+CD44loCD62L+ T cells (%)
+CD8+CD44loCD62L+ T cells (× 106)
+Pld3 –/–Pld4 +/–
+Pld3 +/–Pld4 –/–
+Pld3 –/–Pld4 –/–
+FSC
+TCRβ PerCP Cy5.5
+CD4 FITC
+CD62L Pac Blue
+CD62L Pac Blue
+CD8 PE-Cy7 CD44 A647 CD44 A647
+Lymphocyte CD45.2+ TCRβ+
+72.9
+24.5
+77.5
+20.4
+38.0
+56.5
+61.9
+25.7
+71.6
+18.6
+34.9
+56.3
+CD4+
+CD8+
+59.9 12.0
+9.1%
+60.9 12.1
+10.3
+2.4 1.9
+92.0
+14.1
+16.8
+30.5
+a
+f
+b
+c
+d
+e
+g
+800
+600
+400
+200
+0
+2,000
+1,500
+1,000
+500
+0
+20
+15
+10
+5
+0
+600
+400
+200
+0
+105
+104
+103
+–102
+–102
+105
+104
+103
+–103
+–102
+105
+104
+103
+–103
+–102
+105
+104
+103
+–103
+–102
+105
+104
+103
+–103 –102
+–102 103 104 105
+–102
+0
+65.5
+131.1
+262.1 103 104 105 –102 103 104 105
+105
+104
+103
+–102
+105
+104
+103
+–102
+105
+104
+103
+–102
+105
+104
+103
+–103
+–102
+105
+104
+103
+–102
+105
+104
+103
+–102
+105
+104
+103
+–102
+105
+104
+103
+–103
+–102
+103
+104
+105
+–103
+–102
+103
+104
+105
+–103
+–101
+103
+104
+105
+150
+100
+50
+0
+30
+20
+10
+0
+100
+80
+60
+40
+20
+0
+80
+60
+40
+20
+0
+1.5
+1.0
+0.5
+0.0
+10
+8
+6
+4
+2
+0
+6
+4
+2
+0
+2
+1
+0
+15
+10
+5
+0
+Fig. 7 | Transfer of an inflammatory disease by transplantation of Pld3–/–Pld4–/– bone marrow. a, Quantification of platelets (PLT), red blood cells (RBC), reticulocytes (RET) and white blood cells (WBC) in whole blood from B6.SJL CD45.1+ host mice at 8 weeks after transfer of CD45.2+ bone marrow from Pld3–/–Pld4+/–, Pld3+/–Pld4–/–or Pld3–/–Pld4–/– mice (key in d). b, Spleen weight (left) and quantification of splenocytes after erythrocyte lysis (right) in mice as in a (key in d) at 8 weeks after transfer. c, Flow cytometry of splenic CD45.2+-gated B cell populations from mice as in a (donor genotype, above plot), stained with B220 and IgM. Numbers adjacent to outlined areas indicate percent B220+IgM+ cells. d, Quantification of donor (CD45.2+) B220+IgM+ B cells identified in the spleen of mice as in c (key), as gated in c. e, Quantification of CD45.2+TCRβ+ CD4+ T cells (left) or CD8+ T cells (right) from the spleen of mice as in c (key in d). f, Flow cytometry of splenic CD45.2+ cells from mice as in a (donor genotype, right margin), showing gating of TCRβ+, CD4+ and CD8+ T cells (left half); cells gated as either CD4+ T cells or CD8+ T cells were further analyzed by staining of CD62L and CD44 (right half). Numbers adjacent to outlined areas indicate percent cells in each. g, Frequency (left) and quantification (right) of CD8+ T cells stained as CD44hiCD62Llo (top row) or CD44loCD62L+ (bottom row) in the spleen mice as in f (key in d; n =4 (Pld3 –/–Pld4+/–), 4 (Pld3+/–Pld4–/–) or 3 (Pld3–/–Pld4–/–)). Data are from one experiment. Each symbol (a,b,d,e,g) represents an individual mouse; bar tops indicate the mean. P values (in plots), two-tailed t-test.
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+Enhanced stability of TLR9 ligands in cells lacking PLD3 and PLD4. To assess the degradation of ODNs in vivo, we stimulated wild-type or mutant thioglycolate-elicited macrophages with ODN 2216 carrying a 3′ biotin tag; after 3.5 h or 8 h, we recovered ODNs from cell lysates through the use of streptavidin beads and visualized them by 32P end-labeling. This analysis revealed that the 2216–biotin fragments that demonstrated enhanced stimulatory activity in Pld3–/– macrophages and Pld4–/– DCs were degraded less in lysates of Pld3–/– macrophages than in those of PLD3-sufficient macrophages, which had shorter species composed mainly of the poly(G) 3′ end
+(<10 nt) (Fig. 5h). The degradation pattern in Unc93b3d/3d macro
+phages, which lack signaling via TLR3, TLR7 and TLR937, was identical to that of wild-type macrophages, which indicated that signaling via TLR9 was not required for enzymatic degradation by PLD3. Similar results were obtained for PLD3–/– HEK-BluehTLR9 cells ‘fed’ 2216–biotin, in which DNA fragments of 10–15 nt were more abundant than in unmutated HEK-BluehTLR9 cells, and these DNA fragments were specifically depleted in cells reconstituted with PLD4 or PLD3 but not in those reconstituted with the mutant PLD4-AA or PLD3-AA (Fig. 5i). We concluded that PLD3 and PLD4 had redundant exonuclease function that was able to limit TLR9 responses to CpG ODNs, particularly those lacking PS linkages, by reducing the concentration of ssDNA able to stimulate TLR9, and that these activities were similar in cells of humans and mice.
+PLD3 and PLD4 prevent a lethal hepatic autoinflammatory disease. The overlapping enzymatic activities of PLD3 and PLD4 and their co-expression in macrophage subsets prompted us to interbreed Pld3–/– mice and Pld4–/– mice to generate mice deficient in both enzymes. No mice deficient in both genes survived to the age of weaning (Supplementary Fig. 7a). Pld3–/–Pld4–/– mice of each sex were identified, but these mice were undersized relative to the size of their heterozygous littermates, and they died between 12 d of age and 21 d of age with severe liver inflammation (Fig. 6a–d and Supplementary Fig. 7b,c). The liver of Pld3–/–Pld4–/– mice showed macroscopic white areas of necrosis (Supplementary Fig. 7c), with regions of vesicular steatosis (Fig. 6a), hemophagocytosis (Fig. 6b) and multinucleated hepatocytes (Fig. 6c). Notably, only a single allele of either Pld3 or Pld4 was needed to allow survival and to prevent the substantial liver pathology (Fig. 6d and Supplementary Table 2). Although CD68+ myeloid cells were more prevalent in the liver of 16-day-old Pld3+/–Pld4–/– mice than in that of their Pld3+/–Pld4+/– or Pld3–/–Pld4+/– littermates, the liver of Pld3–/–Pld4–/– mice demonstrated extensive infiltration by CD68+ myeloid cells (Fig. 6d). Serum from Pld3–/–Pld4–/– mice had a higher concentration of ferritin, the cytokines IL-6, IL-10, TNF, IFN-γ, the chemokines CXCL10, MCP3 (CCL7) and MCP1 (CCL2), than that of serum from mice of the same age expressing one or more copies of Pld3 or Pld4, whereas the concentration of IFN-α and IL-1α was not significantly elevated
+in the Pld3–/–Pld4–/– mice (Fig. 6e,f). We inferred that neonatal mice needed PLD3 and PLD4 to prevent an inflammatory disease consistent with hemophagocytic lymphohistiocytosis. Analysis of the responses of Pld3–/–Pld4–/– bone marrow–derived macrophages to TLR9 ligands revealed elevated secretion of IL-6 in response to 2216 subfragments, VACV70 or 1668 (DNA form), but their responses to 1668PS, the synthetic imidazoquinoline resiquimod (R848, a TLR8 agonist) and lipopolysaccharide were similar to those of their wild-type or singly deficient counterparts (Fig. 6g). As both Pld3 and Pld4 were expressed in bone marrow–derived macrophages (Fig. 4c), the enhanced responses to specific TLR9 ligands occurred when both genes were absent but not when either gene was present (Fig. 6g). Pld3–/–Pld4–/– bone marrow failed to generate DCs in culture with FLT3L, which suggested either that the ongoing inflammation was affecting precursors of DCs in the bone marrow or that both proteins were required for the in vitro FLT3Ldriven development of DCs.
+PLD3 and PLD4 in hematopoietic cells prevent autoinflammation. To determine whether the immune system itself was the driver of the lethal inflammation in Pld3–/–Pld4–/– mice, we transplanted bone marrow from 19-day-old Pld3+/–Pld4–/–, Pld3–/–Pld4+/– or Pld3–/– Pld4–/– littermate donors into lethally irradiated 6-week-old wildtype CD45.1+ recipients. At 8 weeks after transfer, blood analysis revealed low platelet counts, anemia, elevated reticulocytes and leukopenia in the recipients that received Pld3–/–Pld4–/– bone marrow but not in recipients given bone marrow from littermates with a single wild-type allele of either Pld3 or Pld4 (Fig. 7a). Despite the overt splenomegaly of recipients of Pld3–/–Pld4–/– bone marrow, the number of splenic leukocytes recovered after erythrocyte lysis was lower in recipients of Pld3–/–Pld4–/– bone marrow than in mice receiving bone marrow expressing either PLD3 or PLD4 (Fig. 7b). Flow cytometry of CD45.2+ splenocytes revealed a marked reduction in the proportion and number of B cells when both Pld3 and Pld4 were absent, relative to their abundance when either gene was present (Fig. 7c,d). The total number of TCRβ+ CD4+ or CD8+ T
+cells was also lower in the spleen of recipients of Pld3–/–Pld4–/– bone marrow than in that of mice receiving bone marrow expressing either PLD3 or PLD4 (Fig. 7e); however, the majority of those CD8+ T cells exhibited an activated phenotype (CD44hiCD62Llo), and very few naive CD8+ T cells (CD44loCD62L+) were present (Fig. 7f,g). Consistent with the disease observed in Pld3–/–Pld4–/– mice, recipients of Pld3–/–Pld4–/– bone marrow had elevated expression of MHC class II (with CD86 expression similar to that of controls) on peritoneal macrophages, a greater abundance of blood monocytes, and a higher concentration of the cytokines CXCL10, IFN-γ, MCP3, IL-6 in serum compared to recipients of bone marrow in which either PLD3 or PLD4 was present, but IFN-α was not detected in serum (Supplementary Fig. 7d–k). We concluded that both PLD3 and PLD4 limited autoinflammation and that a single wild-type allele of either Pld3 or Pld4 was able to prevent the development of the inflammatory disease transferred via hematopoietic stem cells.
+Discussion
+We have presented evidence that the endolysosomal proteins PLD3 and PLD4 trimmed the 5′ end of single-stranded ODNs and thus degraded them and limited their ability to stimulate TLR9. Consistent with that conclusion, PLD3 and PLD4 are most active at an acidic pH (5–5.5) and are localized to endolysosomes15–17. Notably, neither enzyme seems to have phospholipase activity25,38. Human genome-wide association studies have linked polymorphisms of PLD3 and PLD4 to inflammatory diseases. In animals, spontaneous Pld4-null mutations have been linked to skin disease and runting. A mouse mutant identified on the BALB/c background strain thss (‘thin hair with small size’) seems to have abnormalities distinct from those of PLD4 deficiency on the C57BL/6 background that we have investigated here (http://www.informatics.jax.org/ reference/J:171492). A spontaneous PLD4-null mutation occurred in a herd of cattle, whereby homozygous calves were runts with skin lesions, respiratory- and digestive-tract inflammation and mild anemia39. It will be of interest to determine if these phenotypes are also connected to activation of TLR9. The similarities in the enzymatic activities of PLD3 and those of PLD4 and their partly overlapping expression patterns would suggest that they have redundant functions in key cell types. The RNA-profiling data indicated that PLD4 had a narrow tissue distribution, with high levels in DCs and myeloid cells, whereas PLD3 had a broad distribution and seemed to digest artificial substrates with greater efficiency than did PLD4. PLD3 enters the lysosome by an unusual sorting and ubiquitination pathway regulated by the ESCRT complex17, and other PLD3-deficient mice reportedly show no altered phenotype except for effects on the morphology of the lysosomal system16. The phenotype of our Pld3–/– mice also seemed more benign than that of Pld4–/–mice. This observation might be
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+explained by the high levels of PLD4 normally present in cells with high expression of TLR9. Although Pld4–/– mice had a relatively mild form of macrophage-activation syndrome, the residual PLD3 in myeloid cells probably provided protection from more-severe disease, as a single allele of either Pld3 or Pld4 protects mice against lethal inflammation early in life. Nucleic-acid sensors are endowed with a restricted fine specificity and affinity for ligands. Responses are limited by the quantity of ligands available and their intracellular localization. PLD3 and PLD4 provide DNAse activity directed against ssDNA in endolysosomes; it is probably no coincidence that they reside in the same compartment as active TLR9. Notably, PLD3 and PLD4 required DNA substrates with a non-phosphorylated 5′ end and the absence of secondary structure. Nucleic acids with such features are relatively rare in nature but are generated efficiently in endolysosomes by DNAse II, which cleaves dsDNA down to ssDNA fragments of ~10 nt carrying 3′ phosphate and 5′ hydroxyl groups36. DNAse II is also needed to process DNA hairpins, such as A-type CpG ligands, for recognition by TLR9. Published work has indicated that TLR9 has two binding sites: one that binds ssDNA with a CpG motif and another that binds short ssDNA carrying a 5′ hydroxyl
+group40. Thus, the short stimulatory ligands that TLR9 is predicted to encounter should also be good substrates for PLD3 and PLD4. Endosomal build-up of such short ssDNA in the absence of PLD3 or PLD4 would probably not trigger interferon responses mediated by STING–cGAS, as ssDNA greater than 21 nt in length is required and this might be prevented by the presence of TREX1 in the cytoplasm41,42. Although mild, the phenotype of Pld4–/– mice is reminiscent of human macrophage-activation syndrome, which is associated with elevated concentrations of IFN-γ, IL-12, CXCL9 and CXCL10, a low
+number of NK cells and an increase in liver CD68+ cells and can be mimicked in mice by repeated injection of a TLR9 ligand3,30,43,44. Notably, all of the features of the phenotype of Pld4–/– mice were absent from mice that also lacked TLR9, consistent with the hypothesis that defective degradation of ligands for TLR9 is central to the phenotype. That was further supported by evidence showing that Pld3–/– macrophages and HEK293-BluehTLR9 cells had exaggerated responses to particular ssDNA ligands of TLR9. Several features of the disease transferred via Pld3–/–Pld4–/– bone marrow into wildtype recipients mimicked dysregulated TLR9 signaling45. Mice that receive stem cells expressing a mutant TLR9 that does not require proteolytic activation or traffic normally to endolysosomes succumb to a DC-driven fatal inflammation characterized by profound anemia and a decreased abundance of splenic B cells45. The death of Pld3–/–Pld4–/– mice in early life reflects the important role of PLD3 and PLD4 in limiting autoinflammation, and although we predict that TLR9 signaling is required for the disease, this needs to be addressed by further mouse breeding. Beginning in infancy, the liver of children with primary hemophagocytic lymphohistiocytosis shows several features similar to that of Pld3–/–Pld4–/– mice, including giant-cell hepatitis, steatosis, necrosis and the namesake hemophagocytosis46. The high concentrations of ferritin and cytokine in serum and extensive hepatic infiltration by CD68+ cells in Pld3–/–Pld4–/– mice provide further similarities to primary hemophagocytic lymphohistiocytosis, although this disease is usually associated with mutations that result in defective cytotoxic granule contents of, or exocytosis from, NK cells and T cells47. PS linkages are used in synthetic ODNs to hinder their digestion by nucleases. B-type CpG ODNs (such as 1668PS) that are fully modified by PS linkages could drive TLR9-mediated secretion of IL-6 and IL-12 from macrophages and DCs independently of PLD3 or PLD4. However, PS linkages are by no means strictly artificial and are widely present in nature in the DNA of bacteria48. The finding that PLD3 and PLD4 digested ODNs carrying PS linkages or
+strings of guanine residues more slowly than they digested host DNA might favor innate recognition of bacteria or viruses. We found that PLD3 and PLD4 are 5′ exonucleases with properties strikingly similar to the enzymatic activity described many years ago as ‘spleen acid exonuclease’27,28. The bovine enzyme has an optimum pH of 5.5 and is specific for 5′ single strands; it has also been characterized as a non-processive nuclease that is inhibited by 5′ phosphate and generates 3′-nucleotide monophosphate
+products27,49. The degradation of ssDNA substrates by PLD3 and PLD4 was similarly non-processive and blocked by 5′ phosphate and generated 3′ nucleotide monophosphates, and the digestion was able to proceed to completion, generating mononucleotides and nucleosides, as does the spleen exonuclease34. Although the gene encoding spleen exonuclease has never been cloned, the enzymatic activity of spleen exonuclease has been described in humans, rats, cows and pigs, whose predicted PLD3 proteins are highly conserved (93–96% identical between species). The similarities among bovine, mouse and human PLD3 in enzymatic features and the considerable amino-acid identity suggest that PLD3 might have activity identical to the spleen-phosphodiesterase activity previously described, although PLD4 cannot be excluded as a contributor to this activity, as it is also conserved among these species (>70% identical) and has a very similar enzymatic activity.
+Methods
+Methods, including statements of data availability and any associated accession codes and references, are available at https://doi. org/10.1038/s41590-018-0179-y.
+Received: 6 April 2018; Accepted: 28 June 2018; Published: xx xx xxxx
+References
+1. Schlee, M. & Hartmann, G. Discriminating self from non-self in nucleic acid sensing. Nat. Rev. Immunol. 16, 566–580 (2016). 2. Barbalat, R., Ewald, S. E., Mouchess, M. L. & Barton, G. M. Nucleic acid recognition by the innate immune system. Annu. Rev. Immunol. 29, 185–214 (2011). 3. Rigby, R. E., Leitch, A. & Jackson, A. P. Nucleic acid-mediated inflammatory diseases. BioEssays 30, 833–842 (2008). 4. Al-Mayouf, S. M. et al. Loss-of-function variant in DNASE1L3 causes a familial form of systemic lupus erythematosus. Nat. Genet. 43, 1186–1188 (2011). 5. Napirei, M. et al. Features of systemic lupus erythematosus in Dnase1deficient mice. Nat. Genet. 25, 177–181 (2000). 6. Yasutomo, K. et al. Mutation of DNASE1 in people with systemic lupus erythematosus. Nat. Genet. 28, 313–314 (2001). 7. Kawane, K. et al. Requirement of DNase II for definitive erythropoiesis in the mouse fetal liver. Science 292, 1546–1549 (2001). 8. Rodero, M. P. et al. Type I interferon-mediated autoinflammation due to DNase II deficiency. Nat. Commun. 8, 2176 (2017). 9. Morita, M. et al. Gene-targeted mice lacking the Trex1 (DNase III) 3′–>5′ DNA exonuclease develop inflammatory myocarditis. Mol. Cell. Biol. 24, 6719–6727 (2004). 10. Lee-Kirsch, M. A. et al. Mutations in the gene encoding the 3′-5′ DNA exonuclease TREX1 are associated with systemic lupus erythematosus. Nat. Genet. 39, 1065–1067 (2007). 11. Rice, G. et al. Heterozygous mutations in TREX1 cause familial chilblain lupus and dominant Aicardi-Goutieres syndrome. Am. J. Hum. Genet. 80, 811–815 (2007). 12. Ipsaro, J. J., Haase, A. D., Knott, S. R., Joshua-Tor, L. & Hannon, G. J. The structural biochemistry of Zucchini implicates it as a nuclease in piRNA biogenesis. Nature 491, 279–283 (2012). 13. Waite, M. The PLD superfamily: insights into catalysis. Biochim. Biophys. Acta 1439, 187–197 (1999). 14. McDermott, M., Wakelam, M. J. & Morris, A. J. Phospholipase D. Biochem. Cell Biol. 82, 225–253 (2004).
+15. Otani, Y. et al. PLD$ is involved in phagocytosis of microglia: expression and localization changes of PLD4 are correlated with activation state of microglia. PLoS One 6, e27544 (2011). 16. Fazzari, P. et al. PLD3 gene and processing of APP. Nature 541, E1–E2 (2017). 17. Gonzalez, A. C. et al. Unconventional trafficking of mammalian phospholipase D3 to lysosomes. Cell Rep. 22, 1040–1053 (2018).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+18. Terao, C. et al. PLD4 as a novel susceptibility gene for systemic sclerosis in a Japanese population. Arthritis Rheum. 65, 472–480 (2013). 19. Okada, Y. et al. Meta-analysis identifies nine new loci associated with rheumatoid arthritis in the Japanese population. Nat. Genet. 44, 511–516 (2012). 20. Chen, W. C. et al. rs2841277 (PLD4) is associated with susceptibility and rs4672495 is associated with disease activity in rheumatoid arthritis. Oncotarget 8, 64180–64190 (2017). 21. Cruchaga, C. et al. Rare coding variants in the phospholipase D3 gene confer risk for Alzheimer’s disease. Nature 505, 550–554 (2014). 22. Zhang, D. F. et al. PLD3 in Alzheimer’s disease: a modest effect as revealed by updated association and expression analyses. Mol. Neurobiol. 53, 4034–4045 (2016). 23. Hooli, B. V. et al. PLD3 gene variants and Alzheimer’s disease. Nature 520, E7–E8 (2015). 24. Heilmann, S. et al. PLD3 in non-familial Alzheimer’s disease. Nature 520, E3–E5 (2015). 25. Yoshikawa, F. et al. Phospholipase D family member 4, a transmembrane glycoprotein with no phospholipase D activity, expression in spleen and early postnatal microglia. PLoS One 5, e13932 (2010). 26. Osisami, M., Ali, W. & Frohman, M. A. A role for phospholipase D3 in myotube formation. PLoS One 7, e33341 (2012). 27. Bernardi, A. & Bernardi, G. Studies on acid hydrolases. IV. Isolation and characterization of spleen exonuclease. Biochim. Biophys. Acta 155, 360–370 (1968). 28. Hilmoe, R. J. Purification and properties of spleen phosphodiesterase. J. Biol. Chem. 235, 2117–2121 (1960). 29. Willenborg, D. O., Fordham, S. A., Staykova, M. A., Ramshaw, I. A. & Cowden, W. B. IFN-γ is critical to the control of murine autoimmune encephalomyelitis and regulates both in the periphery and in the target tissue: a possible role for nitric oxide. J. Immunol. 163, 5278–5286 (1999). 30. Behrens, E. M. et al. Repeated TLR9 stimulation results in macrophage activation syndrome-like disease in mice. J. Clin. Invest. 121, 2264–2277 (2011). 31. Ferlazzo, G. et al. Distinct roles of IL-12 and IL-15 in human natural killer cell activation by dendritic cells from secondary lymphoid organs. Proc. Natl Acad. Sci. USA 101, 16606–16611 (2004). 32. Ma, X. et al. The interleukin 12 p40 gene promoter is primed by interferon γ in monocytic cells. J. Exp. Med. 183, 147–157 (1996). 33. Razzell, W. E. Tissue and intracellular distribution of two phosphodiesterases. J. Biol. Chem. 236, 3028–3030 (1961). 34. Ipata, P. L. & Felicioli, R. A. A convenient spectrophotometric assay for phosphodiesterases, using dinucleoside-monophosphates as substrates. Eur. J. Biochem. 8, 174–179 (1969). 35. Krieg, A. M. CpG motifs in bacterial DNA and their immune effects. Annu. Rev. Immunol. 20, 709–760 (2002).
+36. Chan, M. P. et al. DNase II-dependent DNA digestion is required for DNA sensing by TLR9. Nat. Commun. 6, 5853 (2015). 37. Tabeta, K. et al. The Unc93b1 mutation 3d disrupts exogenous antigen presentation and signaling via Toll-like receptors 3, 7 and 9. Nat. Immunol. 7, 156–164 (2006). 38. Pedersen, K. M., Finsen, B., Celis, J. E. & Jensen, N. A. Expression of a novel murine phospholipase D homolog coincides with late neuronal development in the forebrain. J. Biol. Chem. 273, 31494–31504 (1998). 39. Langenmayer, M. C. et al. Zinc deficiency-like syndrome in Fleckvieh calves: clinical and pathological findings and differentiation from bovine hereditary zinc deficiency. J. Vet. Intern. Med. 32, 853–859 (2018). 40. Ohto, U. et al. Toll-like receptor 9 contains two DNA binding sites that function cooperatively to promote receptor dimerization and activation. Immunity 48, 649–658 (2018). 41. Erdal, E., Haider, S., Rehwinkel, J., Harris, A. L. & McHugh, P. J. A prosurvival DNA damage-induced cytoplasmic interferon response is mediated by end resection factors and is limited by Trex1. Genes Dev. 31, 353–369 (2017).
+42. Luecke, S. et al. cGAS is activated by DNA in a length-dependent manner. EMBO Rep. 18, 1707–1715 (2017). 43. Canna, S. W. & Behrens, E. M. Not all hemophagocytes are created equally: appreciating the heterogeneity of the hemophagocytic syndromes. Curr. Opin. Rheumatol. 24, 113–118 (2012). 44. Bracaglia, C. et al. Elevated circulating levels of interferon-γ and interferon-γinduced chemokines characterise patients with macrophage activation syndrome complicating systemic juvenile idiopathic arthritis. Ann. Rheum. Dis. 76, 166–172 (2017). 45. Mouchess, M. L. et al. Transmembrane mutations in Toll-like receptor 9 bypass the requirement for ectodomain proteolysis and induce fatal inflammation. Immunity 35, 721–732 (2011). 46. Chen, J. H. et al. Pathology of the liver in familial hemophagocytic lymphohistiocytosis. Am. J. Surg. Pathol. 34, 852–867 (2010). 47. Sepulveda, F. E. & de Saint Basile, G. Hemophagocytic syndrome: primary forms and predisposing conditions. Curr. Opin. Immunol. 49, 20–26 (2017). 48. Wang, L. et al. DNA phosphorothioation is widespread and quantized in bacterial genomes. Proc. Natl Acad. Sci. USA 108, 2963–2968 (2011). 49. Bernardi, A. & Cantoni, G. L. Action of spleen exonuclease on transfer ribonucleic acid. J. Biol. Chem. 244, 1468–1476 (1969). 50. Mandecki, W. & Hayden, M. High-resolution polyacrylamide gel electrophoresis of oligonucleotides using L-histidine buffer. DNA 7, 57–62 (1988).
+Acknowledgements
+We thank B. Beutler (University of Texas Southwestern Medical Center) for Unc93b3d/3d mice; Y. Doyon (Centre Hospitalier Universitaire de Québec) for plasmid eSpCas9(1.1)51; and S. Kupriyanov and G. Martin (The Scripps Research Institute Genetics Core) and S. Head and P. Natarajan (The Scripps Research Institute NGS Core) for technical assistance. This project was supported by the US National Institutes of Health (R21AI126011, R21AI101692 and R37AI059714).
+Author contributions
+A.L.G. participated in many of the studies, identifying anomalies in PLD4- and PLD3deficient mice and their myeloid cell cytokine responses and in the preparation of PLD3 and PLD4 proteins; D.H. elucidated the enzymatic function of PLD3 and PLD4, carried out all studies in 293 cells, and contributed to other studies; C.H. generated the Pld4fl/fl and Pld4–/– mutant mice and characterized many features of their phenotypes; A.M. cloned Pld4 cDNA and characterized Pld4 expression in the B cell lineage; V.T. and B.R.L. participated in the analysis of experimental autoimmune encephalomyelitis in Pld4–/– mice; P.D.S., T.R.B. and T.C.T. provided technical support; K.O. provided histological analysis of liver pathology; H.S.C., F.K., P.K., A. Zeitjian, R.L.S., M.B. and S.R.S. were student interns who participated in generating constructs for CRISPR-Cas9 mutagenesis and site-directed mutagenesis of Pld3 and Pld4; A. Zarpellon provided assistance with blood analysis using the IDEX Procyte DX system; B.C. assisted C.H. in the search for potential phospholipase activity of PLD4; E.S.P., M.O.K. and H.H. provided advice and assistance with DC studies (Fig. 1l–n) and data in Fig. 4d; J.T. and J.C.d.l.T. provided advice and assistance with RNA virus studies; M.D. assisted with PLD3 reagents and antibodies; L.T. provided advice on and assistance with the expression of PLD4 protein; A.L.G. and D.N. co-directed these studies; and A.L.G., D.H. and D.N. wrote the paper.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information is available for this paper at https://doi.org/10.1038/ s41590-018-0179-y. Reprints and permissions information is available at www.nature.com/reprints. Correspondence and requests for materials should be addressed to D.N.
+Publisher’s note: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles
+NATuRe IMMuNoLoGy
+Methods
+Mice. Targeting of Pld4 was carried out in 129/J strain embryonic stem cells by the TSRI Mouse Genetics Core. The neor cassette was removed by breeding to mice expressing Flp recombinase to generate Pld4fl/+ mice. Subsequent breeding to EIIa-Cre mice generated Pld4+/– mice, and both Pld4fl/+ and Pld4+/– were subsequently backcrossed to C57BL/6J for>20 generations. Pld4-mutant mice were genotyped by PCR using the following primers #32- TTTGCCATACCACCATAGCA, #33- GTTGGGCAGCAAATCTTAGG, #34- CTGGATTCCCCAAGAGAACA, which generated product sizes of 300 bp (wild-type), 350 bp (Flox), and 420 bp (ablated) for the indicated alleles. The following mouse strains bred with Pld4–/– mice: B6.129S7-Rag1tm1Mom/J, B6.129P2-Lyz2tm1(cre)Ifo/J, B6.Cg-Tg(Itgaxcre)1-1Reiz/J, B6.129S7-Ifngtm1Ts/J, C57BL/6J-Tlr9M7Btlr/Mmjax (CpG11), from the Jackson Laboratory. Unc93b3d/3d mice were provided by B. Beutler, University of Texas Southwestern Medical Center. Mutation of Pld3 was carried out by nuclear injection of C57BL/6 J zygotes with plasmid eSpCas9(1.1)51 (a gift from Y. Doyon, Centre Hospitalier Universitaire de Québec, Addgene plasmid 79877) engineered to express the guide sequence GGACTGGCGGTCGCTGACCC targeting Pld3 exon 9, which encodes the first HKD motif. DNA (5 ng/μl) in Tris-HCl, pH 7.5, 10 mM, EDTA 0.1 mM and NaCl 50 mM was microinjected by the TSRI Mouse Genetics Core staff. Pld3–/– mice were genotyped by PCR using P3Ex5F-GCACATGCACACACACACAAAG and P3Ex6RTACAATGAGGGCCAGGTAAGTG, and the PCR product was digested with the restriction enzyme PshA1, as the PshA1 site is only present in the wild-type allele. Experiments were performed as approved by the TSRI IACUC Committee.
+DC generation, isolation, and stimulation. DC populations were expanded in
+vitro from bone marrow precursors using FLT3L as described52. Sorted splenic DCs were isolated essentially as described52. CD8α+ cDC (CD45RA–, CD11c+, CD11b+
+and CD8α+) cells were plated at a density of 1 × 106 cells per ml in round-bottomed plates in medium containing GM-CSF (10 ng/ml), mouse IL-4 (10 ng/ml) and rat IFN-γ (10 ng/ml). Stimuli were added, and the supernatant was collected 18–24 h later for cytokine analysis. VACV70 was purchased from InvivoGen and was added to the culture medium after being complexed with Lyovec at a concentration of 1 μg/ml. The following ODNs purchased from IDT or InvivoGen were also used directly: 2216PS (1 μM), 2216 (1 μM) 1668PS (0.25 μM) and 1668 (1 μM). 2216 subfragments were used at 1 μM. ELISA kits were used to measure the following cytokines: IL-12p70 (Duoset, R&D Systems), IL-6 (BD OptEIA, BD Biosciences), IFN-α (Lumikine, InvivoGen) and IFN-λ (mouse IL-28A/B, R&D Systems).
+Macrophage analysis. Macrophages were elicited in the peritoneal cavity by treatment with 2% thioglycolate broth as described53 and were stimulated essentially as described above. Ultrapure lipopolysaccharide from Salmonella minnesota R595 (InvivoGen) was used at 100 ng/ml. For the experiments described in Fig. 5h, thioglycolate-elicited macrophages (2 × 106) were stimulated for either 3.5 h or 8 h with the CpG-containing stimulus 2216–3′-biotin at 5 μM. Cells were washed twice with cold PBS before cell lysis with 0.5% NP40, 150 mM NaCl and 1 mM EDTA. Nuclei and cell debris were removed by centrifugation, and the supernatant was incubated with 20 μl streptavidin magnetic beads (Invitrogen) for 40 min at 4 °C with rotation. Beads were isolated using a magnet and were washed twice with lysis buffer and twice with T4 Polynucleotide Kinase (PNK) buffer (NEB). Bound DNA was labeled with [γ-32P]ATP (Perkin Elmer) with PNK for 30 min at 37 °C, and beads were washed twice with lysis buffer. Labeled DNA was then eluted with 95% formamide and 10 mM EDTA, was heated to 70 °C for 10 min and was loaded onto 20% TBE–urea acrylamide gels. Radiolabeled DNA was exposed to a phosphorimager screen, and the signal was visualized using a Molecular Dynamics Typhoon phosphorimager and was quantified using ImageQuant software. In some cases, bone marrow–derived macrophages were grown in 20% L929 supernatant–containing medium over 7 d and were stimulated as above.
+Protein purification and nuclease assay. The mouse and human forms of
+PLD3, PLD3-AA, PLD4 and PLD4-AA with deletion of the amino-terminal and transmembrane domain were cloned into vector pCEP4 (Thermo), followed by transfection into HEK293-EBNA cells (Invitrogen). The stable cell lines expressing appropriate proteins were generated by selection with G418 (0.25 mg/ml) and puromycin (0.5 μg/ml) in DMEM complete medium. After selection, cells were expanded in suspension culture in 293 Freestyle medium (Life Technologies) containing G418 (0.25 mg/ml) and puromycin (0.5 μg/ml) in a humidified 37 °C
+CO2 incubator (8%), rotating at 135 r.p.m., at a density of 1 × 106 to 2 × 106 cells per ml. Cells were harvested, centrifuged at 5,000 g for 20 min, and the supernatant was filtered using a 0.2-μm filter (Millipore). Protino Ni-NTA Agarose beads (Macherey-Nagel) were added to the supernatants, followed by rotation for 4 h at 4 °C. After incubation, the beads were washed three times in buffer (20 mM TrisHCl, pH 7.5, 250 mM NaCl and 10 mM imidazole) and eluted (20 mM Tris-HCl, pH 7.5, 250 mM NaCl and 200 mM imidazole). The eluted proteins were dialyzed overnight in PBS at 4 °C, and protein concentrations were determined using the BCA protein assay kit (Thermo). Proteins were analyzed for purity by SDS-PAGE stained with Coomassie Brilliant Blue. Nuclease assays for digestion of DNA and RNA were carried out for 2 h at 37 °C in 50 mM 2-(N-morpholino)ethanesulfonic
+acid (MES), pH 5.5, and 125 mM NaCl, with substrates at 2.5 μM and enzyme at 100 nM. For PS-modified substrates, the pH was.0, the enzyme concentration was 500 nM and the incubation time was 6 h, unless noted otherwise.
+Dinucleotide substrate assay. Enzymatic activity assay on dinucleotide substrates was performed as described34. Lyophilized bovine spleen phosphodiesterase II (PDII) and snake venom phosphodiesterase I (PDI) were diluted in water to 2.5 U/ml and 100 U/ml, respectively. Adenosine deaminase (ADA) was resuspended in 1 ml water, then was diluted to 20 μg/ml in 0.5 × PBS. All enzymes were purchased from Worthington. The dinucleotide substrates GpA and ApG were purchased from TriLink Biotechnologies. The final reaction condition for PLD3, PLD4 and bovine spleen PDII was 50 mM MES, pH 6.1, and 20 mM NaCl. The snake venom PDI enzyme reaction was performed in 50 mM Tris, pH 7.9, and 20 mM NaCl. Each reaction consisted of a total volume of 250 μl with dinucleotide substrate (60 μM), ADA enzyme (2 μg/ml) and one of the following: PLD3 (50 nM), PLD4 (50 nM), PDII (0.25 U/ml) or PDI (10 U/ml). The reaction was performed with the Nanodrop 3000 C in a heated quartz cuvette (37 °C), and absorbance at 265 nm was measured every 15 s. The phosphodiesterase to be tested was added after four initial absorbance readings (1 min), and absorbance measured for another 5 min. In the absence of an added phosphodiesterase, such as substrate alone, or ADA alone, no change in absorbance was observed throughout the 6 min of recording.
+Studies with HEK293 cells. HEK-BluehTLR9 cells (InvivoGen) were cultured and stimulated according to the manufacturer’s instructions. In brief, 100 μl cells per
+well at a density of 1 × 106 cells per ml were cultured in 96-well plates. Stimuli were added, and culture supernatants were harvested 16 h later for the detection of SEAP1 using a kit (InvivoGen). For PLD3-deficient cells, HEK-BluehTLR9 cells were transiently transfected with a CRISPR-Cas9 construct previously validated for efficacy that carried the guide RNA sequence TCCTCATTCTGGCGGTTGT. Single-cell clones were then isolated and individually screened by sequencing for homozygous mutation of PLD3. PLD3-deficient cells were transduced with lentivirus encoding human PLD4, human PLD4-AA, mouse PLD3 or mouse PLD3-AA and were cultured for several days before stimulation. ODN stimuli were purchased from InvivoGen or Integrated DNA Technologies. Cells were cultured with 2216–3′-biotin for 6 h at 37 °C, then were washed and lysed as described for macrophages. Streptavidin-precipitated DNA was radiolabeled at the 5′ end
+using polynucleotide kinase and [γ-32P]ATP. To achieve higher resolution of smaller oligonucleotide fragments, samples in formamide were loaded onto a 20% acrylamide denaturing gel (19:1 Accugel acrylamide (National Diagnostics)) in 50 mM histidine as described50.
+Blood analysis. Counts of monocytes, platelets, reticulocytes, red blood cells and white blood cells in whole blood from age-matched male and female mice were determined using an IDEX Procyte DX Machine for blood-subset analysis. Plasma concentrations of IFN-γ and CXCL10 in adult Pld4fl/fl and Pld4–/– mice were determined using FlowCytomix beads (eBioscience). Serum from 16- to 19-dayold mice was analyzed for cytokine concentrations using a kit (Flowcytomix, eBiosciences).
+Ferritin. The concentration of ferritin was determined in serum isolated from 12- to 21-day-old mice as outlined by the manufacturer of the ELISA kit (Alpco).
+Generation of bone marrow chimeras. Bone marrow from 16-day-old CD45.2+ Pld3–/–Pld4+/–, Pld3+/–Pld4–/– or Pld3–/–Pld4–/– littermates was injected intravenously into lethally irradiated (1,000 rads) 8-week-old sex-matched B6.SJL-CD45.1+ recipients. At 8 weeks after transfer, blood and spleen populations and serum cytokines were analyzed.
+Flow cytometry analysis of leukocyte compartments. Tissue suspensions were generated by mashing of tissue between frosted glass slides. Bone marrow was released from tibia and femurs by a mortar-and-pestle crushing method. Red blood cells were lysed with ammonium chloride (0.83%), and cells filtered to generate single-cell suspensions. Peritoneal-cavity cells were isolated by lavage. Cells were pre-incubated with Fc Block (2.4G2), at 1 μg per 1 × 106 cells, before staining with antibodies. The proportion of splenic NK cells was determined by flow cytometry of splenocytes from age- and sex-matched mice using the following gates: TCRβ– NK1.1+CD49b+. Flow cytometry of DCs was performed on cells from spleens treated with collagenase and DNase I, before separation on light density gradients (Nycodenz). The following gating strategies were used to identify and quantify various leukocyte subsets: pDCs (CD11c+CD45RA+SiglecH+CD19–TCRβ–); CD8+ cDCs
+(CD19–TCRβ–CD11c+CD45RA–CD11bloCD8α+); CD11b+ cDCs (CD19–TCRβ–
+CD11c+CD45RA–CD11bhiCD8α+); CD4+ cells (TCRβ+CD4+CD8α–);
+CD8+ cells (TCRβ+CD4–CD8α+); CD19+ B cells (CD19+B220+); transitional 1
+(TI) B cells (B220+CD93+IgM+CD23–); transitional 2 (T2) B cell (B220+CD93+IgM+CD23+); follicular B2 cells (B2) (CD19+B220+CD93– IgM+CD23+); marginal-zone B cells (CD19+ B220+CD93–CD23loIgM+CD21hi); germinal center (GC) cells (TCRβ–B220+FAS+ GL7+); plasma cells (PCs)
+(TCRβ–F480–IgD–CD138+); resident peritoneal B-1 cells
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+Articles NATuRe IMMuNoLoGy
+(B220loCD19+CD43+IgM+); resident peritoneal B-2 cells (B220hiCD19+CD43– IgM+); resident peritoneal macrophages (size, F4/80+CD11b+). Antibodies used in this study are idenitfied in Supplementary Table 3. Gating strategies used for DCs, peritoneal macrophages, and bone marrow chimera B cells and T cells are shown in Supplementary Fig. 8.
+Induction and monitoring of experimental autoimmune encephalomyelitis. Experimental autoimmune encephalomyelitis was induced by immunization with MOG35–55 peptide (myelin oligodendrocyte glycoprotein amino acids 35–55) emulsified in complete Freund’s adjuvant, followed by administration of pertussis toxin as outlined by the manufacturer (Hooke Laboratories), and scores were assigned according to the manufacturer’s instructions. Female mice over 8 weeks of age were used. In some cases, C57BL/6 mice congenic for expression of the marker CD45.1 (B6.CD45.1+) were lethally irradiated with two doses of 500 rads and were reconstituted with bone marrow from either Pld4fl/fl mice or Pld4–/– mice for 10 weeks before immunization.
+CD68+ liver stains. Livers from age- and sex-matched mice were frozen in optimal cutting temperature (O.C.T., Sakura). Then 7-μm sections were cut, fixed with acetone for 10 min and stained with anti-CD68 Alexa Fluor 647 (FA-11, BioLegend). After washing in PBS, nuclei were stained with Hoechst 33258 for 5 min before mounting in Prolong Diamond Antifade mounting medium (Invitrogen). Sections were imaged using a Keyence BZ-X710 fluorescence microscope. The frequency and area of CD68+ cells was determined using FIJI software54. In brief, color images were split into channels and a threshold set for each channel. The ‘analyze particles’ tool was used to estimate number of nuclei in image (Hoechst blue channel). The ‘analyze particle’ tool was then applied to the CD68+ channel (Red channel). The frequency was then calculated. The ‘measure’ tool was used to calculate the average area of the particles above the threshold in the CD68+ channel.
+Mass spectrometry. Phosphodiesterase II (Worthington Biochemical, Cat#: LS003602, LOT #: 36m16915) was fractionated on a Superdex 200 column in PBS, and two adjacent fractions with peak enzymatic activity were pooled. The solution sample was reduced (200 mM DTT), alkylated (200 mM iodoacetamide) and digested with trypsin overnight using an estimated enzyme/substrate ratio of 1:30 before analysis by nano-liquid chromatography–tandem mass spectrometry at the TSRI core facility. The tandem mass spectrometry raw data were searched against the custom sequence database, which included the sequence NP_001071509.1 (phospholipase D3 (Bos taurus) and the NCBInr database. Bovine PLD3 protein was identified with seven peptides and 17% sequence coverage, and the sequence XP_024837982.1 (PREDICTED phospholipase D4 isoform X2 (Bos taurus)) was not identified. Other proteins also identified with at least five different peptides are provided in Supplementary Fig. 4.
+RNA-expression analysis and sequencing. The RNA-expression data in Fig. 4c were from the BioGPS MOE430 Gene Atlas Dataset55,56. For the sequencing analysis in Fig. 1k, total RNA was isolated from splenocytes using a kit (RNA easy, Qiagen). RNA was prepared into RNA-seq libraries using the NEBNext
+Ultra Directional RNA Library Prep Kit for Illumina following the manufacturer’s recommended protocol. The libraries were then amplified by PCR for 15 cycles using barcoded PCR primers and were purified and size selected using AMPure XP Beads before loading onto an Illumina NextSeq500 for 75-base single-read sequencing. A total of 16.3–19.6 million ‘passed filter’ reads were obtained for each of the six samples. Reads were compared to the mouse genome build mm10 and were quantitated using the program Salmon. The DC RNA-seq data reported in Fig. 4d were generated as follows. DC subsets were purified from spleens of 10–14 C57BL/6 mice per sample as described57. In brief, cell sorting was performed on a BD Influx machine. RNA was extracted using an RNeasy Mini Kit (Qiagen), and residual genomic DNA removed using RNase-free DNase (Qiagen). Sequencing libraries were prepared using the Illumina TruSeq Stranded mRNA kit, and sequencing was carried out by Micromon using High-Output SBS on the Illumina NextSeq 500. RNA-seq data analysis was performed in Degust (http://degust.erc. monash.edu/; version 3.1.0) by the Monash Bioinformatics platform personnel, D.R Powell and A. Barugahare.
+Statistical analysis. Analysis of differential gene expression was carried out using the program Edge. Other data comparisons used the program Prism (Graph Pad), with correction for multiple comparisons. When two groups were compared, an unpaired, two-tailed t-test was used. Actual P values are provided in Supplementary Table 4.
+Reporting Summary. Further information on experimental design is available in the Nature Research Reporting Summary linked to this article.
+Data availability. The data that support the findings of this study are available from the corresponding author upon reasonable request.
+References
+51. Slaymaker, I. M. et al. Rationally engineered Cas9 nucleases with improved specificity. Science 351, 84–88 (2016). 52. Vremec, D. & Shortman, K. The isolation and identification of murine dendritic cell populations from lymphoid tissues and their production in culture. Methods Mol. Biol. 415, 163–178 (2008). 53. Zhang, X., Goncalves, R. & Mosser, D.M. The isolation and characterization of murine macrophages. Curr. Prot. Immunol. (eds. Coligan, J.E. et al.) Ch. 14, Unit 14 11 (Wiley, Hoboken, NJ, USA, 2008). 54. Schindelin, J. et al. Fiji: an open-source platform for biological-image analysis. Nat. Methods 9, 676–682 (2012). 55. Lattin, J. E. et al. Expression analysis of G protein-coupled receptors in mouse macrophages. Immunome Res. 4, 5 (2008). 56. Wu, C., Jin, X., Tsueng, G., Afrasiabi, C. & Su, A. I. BioGPS: building your own mash-up of gene annotations and expression profiles. Nucleic Acids Res. 44, D313–D316 (2016). 57. Lauterbach, H. et al. Mouse CD8α + DCs and human BDCA3 + DCs are major producers of IFN-λ in response to poly IC. J. Exp. Med. 207, 2703–2717 (2010).
+NATuRE IMMuNOLOGy | www.nature.com/natureimmunology
+
+
+1
+nature research | reporting summary April 2018
+Corresponding author(s): David Nemazee
+Reporting Summary
+Nature Research wishes to improve the reproducibility of the work that we publish. This form provides structure for consistency and transparency in reporting. For further information on Nature Research policies, see Authors & Referees and the Editorial Policy Checklist.
+Statistical parameters
+When statistical analyses are reported, confirm that the following items are present in the relevant location (e.g. figure legend, table legend, main text, or Methods section).
+n/a Confirmed
+The exact sample size (n) for each experimental group/condition, given as a discrete number and unit of measurement
+An indication of whether measurements were taken from distinct samples or whether the same sample was measured repeatedly
+The statistical test(s) used AND whether they are one- or two-sided
+Only common tests should be described solely by name; describe more complex techniques in the Methods section.
+A description of all covariates tested
+A description of any assumptions or corrections, such as tests of normality and adjustment for multiple comparisons
+A full description of the statistics including central tendency (e.g. means) or other basic estimates (e.g. regression coefficient) AND variation (e.g. standard deviation) or associated estimates of uncertainty (e.g. confidence intervals)
+For null hypothesis testing, the test statistic (e.g. F, t, r) with confidence intervals, effect sizes, degrees of freedom and P value noted Give P values as exact values whenever suitable.
+For Bayesian analysis, information on the choice of priors and Markov chain Monte Carlo settings
+For hierarchical and complex designs, identification of the appropriate level for tests and full reporting of outcomes
+Estimates of effect sizes (e.g. Cohen's d, Pearson's r), indicating how they were calculated
+Clearly defined error bars
+State explicitly what error bars represent (e.g. SD, SE, CI)
+Our web collection on statistics for biologists may be useful.
+Software and code
+Policy information about availability of computer code
+Data collection Flow sorting data was collected using BD Diva software. Flow cytometry data was collected LSRII flow cytometer. Serum cytokine analysis using FlowCytomix beads was acquired by LSRII flow cytometer. Cytokine ELISA data was collected using Softmax Pro.
+Data analysis Flow cytometry data was analyzed using FloJo software. RNA-seq data was analyzed using either Salmon, (Figure 1k and Supplementary Table 1, or Degust (http://degust.erc.monash.edu/ 790 Version: 3.1.0) for Figure 4d. CD68+ macrophages were enumerated from images using FIJI (Image J version 2.0.0-rc-65/1.5u). Serum cytokine analysis using FlowCytomix beads was acquired by LSRII flow cytometer and mean fluorescence values generated using FlowJo. Mean fluorescence values were converted to pg/ml using standards and calculations using Prism standard curve interpolation.
+For manuscripts utilizing custom algorithms or software that are central to the research but not yet described in published literature, software must be made available to editors/reviewers upon request. We strongly encourage code deposition in a community repository (e.g. GitHub). See the Nature Research guidelines for submitting code & software for further information.
+
+
+2
+nature research | reporting summary April 2018
+Data
+Policy information about availability of data All manuscripts must include a data availability statement. This statement should provide the following information, where applicable: - Accession codes, unique identifiers, or web links for publicly available datasets - A list of figures that have associated raw data - A description of any restrictions on data availability
+The data that support the findings of this study are available from the corresponding author upon reasonable request.
+Field-specific reporting
+Please select the best fit for your research. If you are not sure, read the appropriate sections before making your selection.
+Life sciences Behavioural & social sciences Ecological, evolutionary & environmental sciences
+For a reference copy of the document with all sections, see nature.com/authors/policies/ReportingSummary-flat.pdf
+Life sciences study design
+All studies must disclose on these points even when the disclosure is negative.
+Sample size In determining the number of mice to be used in these experiments, we referred to "Statistical aspects of planning and design of immunological experiments", Elton, R.A. and McBride, W.H. In The Handbook of Experimental Immunology 4th edition, 1986, Vol 4, Chapter 131, pp131.1-131.6, Blackwell, Oxford. To provide a p<0.05 with 80% power in comparing two means with similar sample sizes and normal distributions, the formula used is: n= 20(S.D.)^2 where n, S.D., and d are the sample size, standard deviation of d^2 measurements and the differences in the experimental and control means. The referenced text notes that, for added stringency, 20 would be replaced by 30. Because in measurements of relevant parameters of leukocyte function the standard deviation approximates the mean, in order to detect a two-fold difference between experimental groups a sample size of 5-7 mice is needed per group. Usually, additional redundancy was added, such as independent experiments. We also carried out independent comparisons of Pld4+/- vs Pld4-/- littermates, Pld3+/- vs Pld3-/- littermates, and separate analysis of cohorts of Pld4-fl/fl vs age matched Pld4-/-, or Tlr9-/- vs Tlr9-/- Pld4-/- mice.
+Data exclusions No data were excluded from any analysis with the exception of a single animal in Fig 7. One animal (out of a total of 4) receiving Pld3-/-Pld4-/BM was excluded because it had only 10%CD45.2+ cells in the bone marrow and spleen, indicating incomplete bone marrow reconstitution with donor bone marrow.
+Replication Figure 1. Spleen weights were determined from age and sex matched animals over four experiments and pooled into one figure. MHC II expression levels were determined once for some genotypes (Pld4fl/fl LysMCre, Pld4fl/fl CD11cCre, RAG-/- PLD4-/-, RAG -/- PLD4+/-), twice for (IFNg-/- and IFNg-/- PLD4-/-,) and four times for PLD4fl/fl and PLD4-/- which were combined into one figure). Blood monocytes, IFNg and CXCL10 levels from blood were determined from age and sex matched animals with two different age ranges. Each point is derived from an individual animal. RNA was isolated from three different RAG1-/- (WT) or Pld4-/-RAG1-/- (KO) spleens and analyzed for gene expression. Splenic DCs were sorted and stimulated in triplicate cultures. These experiments were performed 4 times with similar results. Figure 2. Analysis of CD68+ macrophages in frozen liver sections was performed on a total of 3 Pld4fl/fl, 4 Pld4-/-, 4Tlr9-/- and 4Tlr9-/-Pld4-/mice. Figure 3. DNA or RNA oligonucleotides were digested with PLD4 or PLD3 proteins at least 4 times with similar results. Digestion of dinucleotide substrates with recombinant PLD3 or PLD4 and commercial phosphodiesterases was performed twice. Figure 4. Peritoneal macrophages from Pld3-/- and control mice were plated in triplicate and each experiment performed at least 3 times. Spleen weight, NK cell proportions, and MHCII levels of macrophages of Pld3-/- and control mice was performed twice with similar results, with a single experiment shown in Fig S1l-n. Figure 5 FLT3L DC cultures and thioglycolate elicited macrophages of each genotype were plated in triplicates and stimulated with various 2216 subfragments. These experiments were performed at least 4 times with similar results (DC and macrophages) and 3 times with HEK293 PLD3 deficient cells. (h) Recovery and identification of 2216 fragments from macrophage lysates by electrophoresis was performed twice. The similar recovery experiment (i) using HEK293 PLD3 deficient line with or without reconstitution with PLD3 or PLD4 proteins was performed once. Figure 6. Six Pld3-/-Pld4-/- animals were identified and a summary table outlining liver pathology for these animals is given in Supplementary Table 2. Sera from a total of 12 Pld3-/-Pld4-/- animals was tested for cytokines and compared to 10 C57BL/6, and ranges of 5-7 each littermate genotype controls. Bone marrow macrophages from control or Pld3-/-Pld4-/- were plated in triplicate and stimulated with various TLR ligands. This experiment was repeated three times with similar results. A total of four individual sera from Pld3-/-Pld4-/- animals were compared with controls for ferritin levels in a single elisa. Figure 7. Blood, spleen data from individual recipients 8 weeks after receiving bone marrow from Pld3-/-Pld4-/- mice or littermate controls. This experiment was done once.
+Randomization Both male and female animals of either Pld4fl/fl, Pld4-/-, C57BL/6, Tlr9-/-Pld4-/-, Tlr9-/-, Pld3-/- and Pld3-/-Pld4-/- genotypes were used in experiments. They were always age and sex matched with each other in each experiment. In some experiments, Pld3+/-Pld4+/-, Pld3-/-Pld4+/or Pld3+/-Pld4-/- genotypes (littermates) were used as controls for Pld3-/-Pld4-/- animals (not always sex matched).
+Blinding Genotypes were blinded in the liver histology pathology analysis summarized in Supplementary Table 2. Genotypes were not blinded in the other experiments because the quantitative data obtained were not subject to observer bias.
+
+
+3
+nature research | reporting summary April 2018
+Reporting for specific materials, systems and methods
+Materials & experimental systems
+n/a Involved in the study
+Unique biological materials
+Antibodies
+Eukaryotic cell lines
+Palaeontology
+Animals and other organisms
+Human research participants
+Methods
+n/a Involved in the study
+ChIP-seq
+Flow cytometry
+MRI-based neuroimaging
+Unique biological materials
+Policy information about availability of materials
+Obtaining unique materials Unique materials in this manuscript include Pld4 deficient mouse lines and anti Pld4 monoclonal antibodies, Pld3 deficient mice and HEK293hTLR9 Pld3 deficient cells. These will be made available to the scientific community upon request.
+Antibodies
+Antibodies used A table listing the clones and catalog numbers of monoclonal antibodies used has been provided in Supplementary Data.
+Validation Pld4 mAb staining was confirmed for specificity by staining cells from Pld4-/- compared to Pld4 WT mice.
+Eukaryotic cell lines
+Policy information about cell lines
+Cell line source(s) The eukaryotic cell line 293EBNA was used to generate recombinant soluble PLD3 and PLD4 in this study. This cell line was purchased from Invitrogen. HEK293 Blue hTLR9 cells were purchased from Invivogen.
+Authentication The 293EBNA cell line was grown in media containing 0.5mg/ml G418. The HEK293 Blue hTLR9 cell line responded to 2006 PS TLR9 stimuli by the production of SEAP as described by Invivogen. No genetic authentication was performed. PLD3 deficient clones generated from parental HEK293 Blue hTLR9 cell line were confirmed by sequencing of PCR products derived from genomic DNA.
+Mycoplasma contamination The 293 EBNA cell line and the HEK293 Blue hTLR9 cell line have not been tested for mycoplasma.
+Commonly misidentified lines (See ICLAC register)
+The 293 EBNA cell line is a derivative of HEK293 cells listed in the commonly misidentified cell line database. Growth in G418 should maintain the EBNA episome to promote EBNA-1 mediated gene replication. This cell line was used to produce recombinant proteins that were later purified, so the genetic origin of the cell line should have little influence on the characteristics of the purified protein used. HEK293 Blue hTLR9 cell line was used to generate PLD3 deficient human cells that could be tested for TLR9 responses. The genetic origin of the cell line should have little influence on the interpretation of the results, as all sub-lines were derived from original parent line purchased from Invivogen.
+Animals and other organisms
+Policy information about studies involving animals; ARRIVE guidelines recommended for reporting animal research
+Laboratory animals The following laboratory animal strains were used. Pld4-/- and Pld4fl/fl animals were generated in a 129/Ev strain ES cell and backcrossed to C57BL/6J. Pld3-/- mice were generated on the C57BL/6J background. Tlr9 deficient and Unc93b3d/3d mice were generated by ENU mutagenesis on the C57BL/6 background. The following mouse strains bred with Pld4-/- mice including B6.129S7-Rag1tm1Mom/J, B6.129P2-Lyz2tm1(cre)Ifo/J, B6.Cg-Tg(Itgax-cre)1-1Reiz/J, B6.129S7-Ifngtm1Ts/J, C57BL/6JTlr9M7Btlr/ Mmjax (CpG11) were from the Jackson Laboratory. Unc93b3d/3d mice were obtained from Dr Bruce Beutler. Both male and female mice of ages ranging from 1.5 month to 8 months were used. Pld3-/-Pld4-/- mice or their littermates were generated by interbreeding the Pld3-/- and Pld4-/- lines and were studied between 12 and 21 days of age.
+Wild animals No wild animals were used.
+Field-collected samples No field-collected samples were used.
+
+
+4
+nature research | reporting summary April 2018
+Flow Cytometry
+Plots
+Confirm that:
+The axis labels state the marker and fluorochrome used (e.g. CD4-FITC).
+The axis scales are clearly visible. Include numbers along axes only for bottom left plot of group (a 'group' is an analysis of identical markers).
+All plots are contour plots with outliers or pseudocolor plots.
+A numerical value for number of cells or percentage (with statistics) is provided.
+Methodology
+Sample preparation Peritoneal macrophages were isolated by flushing the peritoneal cavity with 5 mls of Advanced DMEM media. Tissue suspensions were generated by mashing between frosted glass slides. Bone marrow was released from tibia and femurs by a mortar and pestle crushing method. Red blood cells were lysed with ammonium chloride (0.83%) and cells filtered to generate single cell suspensions. Isolated cells were washed with FACS Buffer (1xPBS with 1%BSA, 10mM HEPES pH8, 1mM EDTA) prior to incubation with 1ug 2.4G2 antibody (Fc block) on ice for 15 minutes before staining.
+Instrument Data collection was performed using BD LSRII analyzers.
+Software Flow cytometry data was acquired on BD LSRII machines using BD Diva software. Data analysis was performed using Flow Jo (Treestar) software or FCS Express 6.
+Cell population abundance DC cell subsets were sorted on a BD FACS Aria machine. Post sort samples were analyzed on the same FACS Aria machine indicating greater than 98% purity for sorted subsets.
+Gating strategy Samples were gated to exclude doublets based on FSC-A vs FSC-W. Plasmacytoid DCs were sorted for CD45RA+CD11c+. CD8+ cDCs were sorted based on being CD45RA-CD11c+,CD8a+,SIRPa-. Peritoneal macrophages were gated to exclude doublets, then based on high FSC, and high levels of F4/80 stain. Peritoneal B1 cells were gated to exclude doublets, then gated on small leukocytes by FSC. B1 cells were determined by B220 lo CD19 hi (IgM+) vs B2 cells which were B220hiCD19hi (IgM+). Bone marrow reconstituted recipients were initially gated on FSCA-vs FSC-W to exclude doublets, followed by size for lymphocyte gates. Only CD45.2+ cells were included for further analysis of B cells (B220+IgM+) or T cells (TCRb+). T cells were further characterized by CD4 or CD8 staining, and CD44 and CD62L staining. These gates are outlined in Fig. S8.
+Tick this box to confirm that a figure exemplifying the gating strategy is provided in the Supplementary Information.

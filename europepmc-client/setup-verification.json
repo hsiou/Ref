@@ -1,0 +1,211 @@
+{
+  "pmcid": "PMC12856354",
+  "pmid": "41575444",
+  "include_supplementary": true,
+  "files": [
+    {
+      "kind": "xml",
+      "path": "F:\\Github\\01_Projects\\Ref\\europepmc-client\\downloads\\PMC12856354\\PMC12856354.xml",
+      "bytes": 113080,
+      "sha256": "ffb653e520db192fa0768fe6772bb8b260e04657fe6d7d8d0157e3039f03d3b6",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856354/fullTextXML",
+      "reused_existing": true,
+      "title": "Neutrophil Extracellular Trap Components Are Present in the Aqueous Humor of Glaucoma Patients"
+    },
+    {
+      "kind": "pdf",
+      "path": "F:\\Github\\01_Projects\\Ref\\europepmc-client\\downloads\\PMC12856354\\PMC12856354.pdf",
+      "bytes": 3056308,
+      "sha256": "bf0fd6e99e3384ea8704708ec8545e7184362a38a2060dc9347afdd0752c861b",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12856354.1/PMC12856354.1.pdf",
+      "reused_existing": true,
+      "pages": 13
+    },
+    {
+      "kind": "supplementary",
+      "path": "F:\\Github\\01_Projects\\Ref\\europepmc-client\\downloads\\PMC12856354\\PMC12856354_supplementary.zip",
+      "bytes": 917518,
+      "sha256": "690c59060d14524a3443633debd9c03ac6be94b231e36ef669f202b987a68f5f",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856354/supplementaryFiles",
+      "reused_existing": true,
+      "members": [
+        {
+          "name": "tvst-15-1-29-f006.jpg",
+          "bytes": 41392
+        },
+        {
+          "name": "tvst-15-1-29-f004.gif",
+          "bytes": 5304
+        },
+        {
+          "name": "tvst-15-1-29-f004.jpg",
+          "bytes": 31345
+        },
+        {
+          "name": "tvst-15-1-29_s001.pdf",
+          "bytes": 580167
+        },
+        {
+          "name": "tvst-15-1-29-f003.jpg",
+          "bytes": 143800
+        },
+        {
+          "name": "tvst-15-1-29-f006.gif",
+          "bytes": 6011
+        },
+        {
+          "name": "tvst-15-1-29-f003.gif",
+          "bytes": 6144
+        },
+        {
+          "name": "tvst-15-1-29-f001.gif",
+          "bytes": 5119
+        },
+        {
+          "name": "tvst-15-1-29-f002.gif",
+          "bytes": 5773
+        },
+        {
+          "name": "tvst-15-1-29-f005.gif",
+          "bytes": 5584
+        },
+        {
+          "name": "tvst-15-1-29-f001.jpg",
+          "bytes": 51881
+        },
+        {
+          "name": "tvst-15-1-29-f002.jpg",
+          "bytes": 57904
+        },
+        {
+          "name": "tvst-15-1-29-f005.jpg",
+          "bytes": 59653
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "kind": "xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856354/fullTextXML",
+      "status": 200,
+      "content_type": "application/xml"
+    },
+    {
+      "kind": "pdf",
+      "url": "https://europepmc.org/articles/PMC12856354?pdf=render",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "error": "403 Client Error: Forbidden for url: https://europepmc.org/articles/PMC12856354?pdf=render"
+    },
+    {
+      "kind": "supplementary",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856354/supplementaryFiles",
+      "status": 200,
+      "content_type": "application/zip"
+    }
+  ],
+  "title": "Neutrophil Extracellular Trap Components Are Present in the Aqueous Humor of Glaucoma Patients",
+  "supplementary_members": [
+    {
+      "name": "tvst-15-1-29-f006.jpg",
+      "bytes": 41392
+    },
+    {
+      "name": "tvst-15-1-29-f004.gif",
+      "bytes": 5304
+    },
+    {
+      "name": "tvst-15-1-29-f004.jpg",
+      "bytes": 31345
+    },
+    {
+      "name": "tvst-15-1-29_s001.pdf",
+      "bytes": 580167
+    },
+    {
+      "name": "tvst-15-1-29-f003.jpg",
+      "bytes": 143800
+    },
+    {
+      "name": "tvst-15-1-29-f006.gif",
+      "bytes": 6011
+    },
+    {
+      "name": "tvst-15-1-29-f003.gif",
+      "bytes": 6144
+    },
+    {
+      "name": "tvst-15-1-29-f001.gif",
+      "bytes": 5119
+    },
+    {
+      "name": "tvst-15-1-29-f002.gif",
+      "bytes": 5773
+    },
+    {
+      "name": "tvst-15-1-29-f005.gif",
+      "bytes": 5584
+    },
+    {
+      "name": "tvst-15-1-29-f001.jpg",
+      "bytes": 51881
+    },
+    {
+      "name": "tvst-15-1-29-f002.jpg",
+      "bytes": 57904
+    },
+    {
+      "name": "tvst-15-1-29-f005.jpg",
+      "bytes": 59653
+    }
+  ],
+  "cloud_metadata": {
+    "pmcid": "PMC12856354",
+    "version": 1,
+    "pmid": 41575444,
+    "doi": "10.1167/tvst.15.1.29",
+    "mid": null,
+    "title": "Neutrophil Extracellular Trap Components Are Present in the Aqueous Humor of Glaucoma Patients",
+    "citation": "Transl Vis Sci Technol. 2026 Jan 23;15(1):29. doi: 10.1167/tvst.15.1.29",
+    "is_pmc_openaccess": true,
+    "is_manuscript": false,
+    "is_historical_ocr": false,
+    "is_retracted": false,
+    "license_code": "CC BY-NC-ND",
+    "text_url": "s3://pmc-oa-opendata/PMC12856354.1/PMC12856354.1.txt?md5=f4fd009b92a71c2b2db450088ee91f3f",
+    "pdf_url": "s3://pmc-oa-opendata/PMC12856354.1/PMC12856354.1.pdf?md5=d76b8cbd13a6c787c50bf77448a076a9",
+    "xml_url": "s3://pmc-oa-opendata/PMC12856354.1/PMC12856354.1.xml?md5=b36d43abb3878514a144b3d73a2c5f9f",
+    "media_urls": [
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f001.jpg?md5=1045e0c6cfced7bb24d9895cba561268",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f002.jpg?md5=2a96d8d8aee604191ac67aac8664216d",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f003.jpg?md5=582bbfa2f33fd92bfe05cf471c38f2c7",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f004.jpg?md5=11bc397ab187fd2a39445ac7716b080b",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f005.jpg?md5=341e06c245c22074de0906cc297bd339",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29-f006.jpg?md5=7ab5f23aed98ffa95d423e50eb99232f",
+      "s3://pmc-oa-opendata/PMC12856354.1/tvst-15-1-29_s001.pdf?md5=fae77ac6b9584dde860697a2f2cd5075"
+    ]
+  },
+  "status": "complete",
+  "extracted_supplements": [
+    "F:\\Github\\01_Projects\\Ref\\europepmc-client\\downloads\\PMC12856354\\SupportingInformation\\tvst-15-1-29_s001.pdf"
+  ],
+  "pdf_verification": {
+    "main_pdf_pages": 13,
+    "main_pdf_title_match": true,
+    "supplement_pdf": "tvst-15-1-29_s001.pdf",
+    "supplement_pdf_pages": 3
+  },
+  "checks": {
+    "unit_tests_passed": 7,
+    "pip_check": "passed",
+    "identifiers_verified": [
+      "PMID",
+      "PMCID",
+      "DOI"
+    ],
+    "default_include_supplementary": true,
+    "repeated_download": "passed",
+    "file_sha256": "passed"
+  }
+}

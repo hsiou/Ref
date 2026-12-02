@@ -1,0 +1,235 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1042/BST20190629\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "31754705",
+        "source": "MED",
+        "pmid": "31754705",
+        "doi": "10.1042/bst20190629",
+        "title": "The double-edged role of neutrophil extracellular traps in inflammation.",
+        "authorString": "Euler M, Hoffmann MH.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Euler M",
+              "lastName": "Euler",
+              "firstName": "Maximilien",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine 3, Rheumatology and Immunology, Friedrich Alexander-University Erlangen-Nürnberg and Universitätsklinikum Erlangen, 91054 Erlangen, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hoffmann MH",
+              "lastName": "Hoffmann",
+              "firstName": "Markus H",
+              "initials": "MH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9698-9922"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine 3, Rheumatology and Immunology, Friedrich Alexander-University Erlangen-Nürnberg and Universitätsklinikum Erlangen, 91054 Erlangen, Germany."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9698-9922"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "47",
+          "journalIssueId": 2893688,
+          "dateOfPublication": "2019 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Biochem Soc Trans",
+            "title": "Biochemical Society transactions",
+            "essn": "1470-8752",
+            "issn": "0300-5127",
+            "isoabbreviation": "Biochem Soc Trans",
+            "nlmid": "7506897"
+          },
+          "printPublicationDate": "2019-12-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "1921-1930",
+        "abstractText": "While there are numerous studies showing that neutrophil extracellular traps (NETs) contribute to autoimmune inflammation and cause bystander tissue injury, human individuals with genetic impairments in NET formation curiously often suffer from exacerbated autoimmune diseases and/or chronic inflammatory conditions. These findings are confirmed in some mouse models of systemic lupus erythematosus (SLE) and gouty arthritis, where an absence of neutrophils or impairment of NET formation leads to exacerbation of autoimmunity and chronic inflammation. Thus, aside from their role as archetypical pro-inflammatory cells, neutrophils in general, and NETs in particular, can also interrupt the self-amplifying loop of cell activation and cell recruitment that characterizes neutrophilic inflammation. Here, we review the current state-of-the-science regarding anti-inflammatory and immune-regulatory action of NETs. We give an overview about the mechanistic involvement of NET-associated neutrophil serine proteases and suggest how tailored induction of NET formation could be exploited for the treatment of chronic autoinflammatory disorders.",
+        "affiliation": "Department of Internal Medicine 3, Rheumatology and Immunology, Friedrich Alexander-University Erlangen-Nürnberg and Universitätsklinikum Erlangen, 91054 Erlangen, Germany.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lupus Erythematosus, Systemic",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chronic Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Extracellular Traps",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Reactive oxygen species",
+            "Inflammation",
+            "Gout",
+            "neutrophil",
+            "Neutrophil Extracellular Traps",
+            "Aminoferrocene"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1042/BST20190629"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 56,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-02-26",
+        "dateOfCreation": "2019-11-23",
+        "dateOfRevision": "2020-02-26",
+        "firstPublicationDate": "2019-12-01",
+        "firstIndexDate": "2019-11-23",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

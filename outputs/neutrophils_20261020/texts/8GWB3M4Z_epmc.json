@@ -1,0 +1,793 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.immuni.2025.07.011\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "40763729",
+        "source": "MED",
+        "pmid": "40763729",
+        "doi": "10.1016/j.immuni.2025.07.011",
+        "title": "From complexity to consensus: A roadmap for neutrophil classification.",
+        "authorString": "Ng LG, Ballesteros I, Cassatella MA, Egeblad M, Fridlender ZG, Gabrilovich D, Gao Q, Granot Z, Grieshaber-Bouyer R, Grimes HL, Hedrick CC, Hidalgo A, Kaplan MJ, Kubes P, Ling GS, Lu L, Luo HR, Mayadas TN, Moutsopoulos NM, Ng M, Nigrovic PA, Ostuni R, Pittet MJ, Quail DF, Silvestre-Roig C, Soehnlein O, Udalova IA, Xue R, Zhang N, Kwok I.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ng LG",
+              "lastName": "Ng",
+              "firstName": "Lai Guan",
+              "initials": "LG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Medicine, Westlake University, Hangzhou, Zhejiang, China; Shanghai Immune Therapy Institute, Renji Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. Electronic address: laiguanng@westlake.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ballesteros I",
+              "lastName": "Ballesteros",
+              "firstName": "Ivan",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Neuroscience and Biomedical Sciences, Universidad Carlos Ⅲ de Madrid, Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cassatella MA",
+              "lastName": "Cassatella",
+              "firstName": "Marco A",
+              "initials": "MA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Section of General Pathology, University of Verona, Verona, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Egeblad M",
+              "lastName": "Egeblad",
+              "firstName": "Mikala",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3371-1445"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Sidney Kimmel Comprehensive Cancer Center, Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fridlender ZG",
+              "lastName": "Fridlender",
+              "firstName": "Zvi G",
+              "initials": "ZG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Pulmonary Medicine, Hadassah, Hebrew University Medical Center, Jerusalem, Israel; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gabrilovich D",
+              "lastName": "Gabrilovich",
+              "firstName": "Dmitry",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICC, Early Oncology, AstraZeneca, Gaithersburg, MD, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gao Q",
+              "lastName": "Gao",
+              "firstName": "Qiang",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Liver Surgery and Transplantation and Key Laboratory of Carcinogenesis and Cancer Invasion, Ministry of Education, Liver Cancer Institute, Zhongshan Hospital, Fudan University, Shanghai 200032, China; Institutes of Biomedical Sciences, Fudan University, Shanghai 200032, China; State Key Laboratory of Genetic Engineering, Fudan University, Shanghai 200433, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Granot Z",
+              "lastName": "Granot",
+              "firstName": "Zvi",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Developmental Biology and Cancer Research, Institute for Medical Research Israel-Canada, Hebrew University Hadassah Medical School, 9112102 Jerusalem, Israel."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Grieshaber-Bouyer R",
+              "lastName": "Grieshaber-Bouyer",
+              "firstName": "Ricardo",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Deutsches Zentrum Immuntherapie, Friedrich-Alexander-Universität Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany; Department of Internal Medicine 3, Rheumatology and Immunology, Friedrich-Alexander-Universität Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Grimes HL",
+              "lastName": "Grimes",
+              "firstName": "H Leighton",
+              "initials": "HL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8162-6758"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Immunobiology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA; Department of Pediatrics, University of Cincinnati, Cincinnati, OH, USA; Division of Experimental Hematology and Cancer Biology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hedrick CC",
+              "lastName": "Hedrick",
+              "firstName": "Catherine C",
+              "initials": "CC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Immunology Center of Georgia, Augusta University, Augusta, GA, USA; Georgia Cancer Center, Augusta University, Augusta, GA, USA; Department of Medicine, Medical College of Georgia, Augusta University, Augusta, GA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hidalgo A",
+              "lastName": "Hidalgo",
+              "firstName": "Andrés",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vascular Biology and Therapeutics Program and Department of Immunobiology, Yale University School of Medicine, New Haven, CT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaplan MJ",
+              "lastName": "Kaplan",
+              "firstName": "Mariana J",
+              "initials": "MJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Systemic Autoimmunity Branch, National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health (NIH), Bethesda, MD, USA; Lupus Clinical Trials Unit, NIAMS, NIH, Bethesda, MD, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kubes P",
+              "lastName": "Kubes",
+              "firstName": "Paul",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Calvin, Phoebe, and Joan Snyder Institute for Chronic Diseases, Cumming School of Medicine, University of Calgary, Calgary, AB T2N 1N4, Canada; Department of Physiology and Pharmacology, Cumming School of Medicine, University of Calgary, Calgary, AB T2N 1N4, Canada; Department of Microbiology, Immunology, and Infectious Diseases, Cumming School of Medicine, University of Calgary, Calgary, AB T2N 1N4, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ling GS",
+              "lastName": "Ling",
+              "firstName": "Guang Sheng",
+              "initials": "GS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Biomedical Sciences, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong, China; State Key Laboratory of Liver Research, The University of Hong Kong, Hong Kong, China; Department of Medicine, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu L",
+              "lastName": "Lu",
+              "firstName": "Liming",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Medicine, Westlake University, Hangzhou, Zhejiang, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Luo HR",
+              "lastName": "Luo",
+              "firstName": "Hongbo R",
+              "initials": "HR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Dana-Farber/Harvard Cancer Center, PhD Program in Immunology, Harvard Medical School, Boston, MA 02115, USA; Department of Pathology, Mass General Brigham, Boston, MA 02115, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mayadas TN",
+              "lastName": "Mayadas",
+              "firstName": "Tanya N",
+              "initials": "TN",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Moutsopoulos NM",
+              "lastName": "Moutsopoulos",
+              "firstName": "Niki M",
+              "initials": "NM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Human Barrier Immunity Section, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA; National Institute of Dental and Craniofacial Research, NIH, Bethesda, MD 20892, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ng M",
+              "lastName": "Ng",
+              "firstName": "Melissa",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Singapore Immunology Network (SIgN), Agency for Science, Technology and Research (A(∗)STAR), 8A Biomedical Grove, Immunos, Singapore 138648, Republic of Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nigrovic PA",
+              "lastName": "Nigrovic",
+              "firstName": "Peter A",
+              "initials": "PA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Immunology, Boston Children's Hospital, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ostuni R",
+              "lastName": "Ostuni",
+              "firstName": "Renato",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vita-Salute San Raffaele University, Milan, Italy; San Raffaele-Telethon Institute for Gene Therapy (SR-Tiget), IRCCS San Raffaele Scientific Institute, Milan, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pittet MJ",
+              "lastName": "Pittet",
+              "firstName": "Mikael J",
+              "initials": "MJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2060-4691"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology and Immunology, and Center for Translational Oncohaematology Research, University of Geneva, Geneva, Switzerland; AGORA Cancer Research Center, and Swiss Cancer Center Leman, Lausanne, Switzerland; Ludwig Institute for Cancer Research, Lausanne, Switzerland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Quail DF",
+              "lastName": "Quail",
+              "firstName": "Daniela F",
+              "initials": "DF",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Rosalind and Morris Goodman Cancer Institute, McGill University, Montreal, QC, Canada; Department of Physiology, Faculty of Medicine, McGill University, Montreal, QC, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Silvestre-Roig C",
+              "lastName": "Silvestre-Roig",
+              "firstName": "Carlos",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Experimental Pathology (ExPat), Center for Molecular Biology of Inflammation (ZMBE), University of Münster, Münster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Soehnlein O",
+              "lastName": "Soehnlein",
+              "firstName": "Oliver",
+              "initials": "O",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Experimental Pathology (ExPat), Center for Molecular Biology of Inflammation (ZMBE), University of Münster, Münster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Udalova IA",
+              "lastName": "Udalova",
+              "firstName": "Irina A",
+              "initials": "IA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kennedy Institute of Rheumatology, University of Oxford, Old Road Campus Research Build, Roosevelt Dr., Headington, Oxford OX3 7DQ, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xue R",
+              "lastName": "Xue",
+              "firstName": "Ruidong",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Yunnan Baiyao International Medical Research Center, International Cancer Institute, State Key Laboratory of Molecular Oncology, and MOE Frontiers Science Center for Cancer Integrative Omics, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang N",
+              "lastName": "Zhang",
+              "firstName": "Ning",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Yunnan Baiyao International Medical Research Center, International Cancer Institute, State Key Laboratory of Molecular Oncology, and MOE Frontiers Science Center for Cancer Integrative Omics, Peking University, Beijing, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kwok I",
+              "lastName": "Kwok",
+              "firstName": "Immanuel",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Singapore Immunology Network (SIgN), Agency for Science, Technology and Research (A(∗)STAR), 8A Biomedical Grove, Immunos, Singapore 138648, Republic of Singapore. Electronic address: immanuel_kwok@a-star.edu.sg."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8162-6758"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2060-4691"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3371-1445"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "58",
+          "journalIssueId": 3998058,
+          "dateOfPublication": "2025 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Immunity",
+            "title": "Immunity",
+            "essn": "1097-4180",
+            "issn": "1074-7613",
+            "isoabbreviation": "Immunity",
+            "nlmid": "9432918"
+          },
+          "printPublicationDate": "2025-08-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "1890-1903",
+        "abstractText": "Neutrophils, previously considered a homogeneous immune cell population, exhibit substantial heterogeneity. Their diverse phenotypic and functional states are shaped by tissue microenvironments and disease-specific signals. However, the lack of robust fate-mapping methods and standardized classification criteria has led to overlapping and ambiguous descriptions of neutrophil heterogeneity. The growing number of neutrophil subpopulations reported in recent years highlights the need for a standardized framework to report how they might relate to each other. Here, we propose a framework that integrates maturation, tissue localization, and functional adaptations. This standardized system aims to harmonize research efforts, foster clearer cross-disciplinary communication, and accelerate both fundamental discoveries in neutrophil biology and the development of targeted therapies.",
+        "affiliation": "School of Medicine, Westlake University, Hangzhou, Zhejiang, China; Shanghai Immune Therapy Institute, Renji Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. Electronic address: laiguanng@westlake.edu.cn.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Consensus Statement",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Beijing Nova Program",
+              "grantId": "20230434854",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "CFU342",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministero della Salute",
+              "grantId": "GR-2021-12374094",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Research Council",
+              "acronym": "ERC_",
+              "grantId": "IG 31053",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "grantId": "P30AR072577",
+              "orderIn": 0
+            },
+            {
+              "agency": "Canadian Institutes of Health Research",
+              "grantId": "PJT-195760",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "SO876/16-1",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministry of Science and Technology of the People&amp;apos;s Republic of China",
+              "grantId": "2023YFC2306300",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Research Council",
+              "acronym": "ERC_",
+              "grantId": "ERC-CoG 101088887",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Research Council",
+              "acronym": "ERC_",
+              "grantId": "ERC-PoC 101158288",
+              "orderIn": 0
+            },
+            {
+              "agency": "Lupus Research Alliance",
+              "grantId": "P01 HL152958",
+              "orderIn": 0
+            },
+            {
+              "agency": "Fondation ISREC",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "grantId": "R01AR075906",
+              "orderIn": 0
+            },
+            {
+              "agency": "Interdisziplinäres Zentrum für Klinische Forschung, Universitätsklinikum Würzburg",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pfizer",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rheumatology Research Foundation",
+              "orderIn": 0
+            },
+            {
+              "agency": "Peabody Foundation",
+              "grantId": "82173035",
+              "orderIn": 0
+            },
+            {
+              "agency": "Beijing Nova Program",
+              "grantId": "SRIS_JRG_2003",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "TRR332",
+              "orderIn": 0
+            },
+            {
+              "agency": "Natural Science Foundation of Beijing Municipality",
+              "grantId": "Z240016",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "orderIn": 0
+            },
+            {
+              "agency": "Israel Science Foundation",
+              "grantId": "1708/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministry of Science and Technology of the People&amp;apos;s Republic of China",
+              "grantId": "2023YFC2506400",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Research Council",
+              "acronym": "ERC_",
+              "grantId": "5\\u00D71000 22737",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "CRC TRR332",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "grantId": "ZIA AR041199",
+              "orderIn": 0
+            },
+            {
+              "agency": "Telethon",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Key Research and Development Program of China",
+              "grantId": "2022YFC3400902",
+              "orderIn": 0
+            },
+            {
+              "agency": "Else Kroner-Fresenius Foundation",
+              "grantId": "2022_EKEA.72",
+              "orderIn": 0
+            },
+            {
+              "agency": "Peabody Foundation",
+              "grantId": "2024ZD0525000",
+              "orderIn": 0
+            },
+            {
+              "agency": "Associazione Italiana per la Ricerca sul Cancro",
+              "grantId": "IG-27613",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Medical Research Council",
+              "grantId": "MOH-OFYIRG24jan-0012",
+              "orderIn": 0
+            },
+            {
+              "agency": "Beijing Nova Program",
+              "grantId": "MOH-OFYIRG24jan-0032",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "grantId": "P30AR070253",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "PT-103132",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Cancer Institute",
+              "grantId": "R01CA297338",
+              "orderIn": 0
+            },
+            {
+              "agency": "U.S. Department of Health and Human Services",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "92374205",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cancer Research Society",
+              "grantId": "CRC1123",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ludwig Institute for Cancer Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "grantId": "2R01AR065538",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82322047",
+              "orderIn": 0
+            },
+            {
+              "agency": "German Research Foundation",
+              "grantId": "GR 5979/2-1",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ministry of Health -Singapore",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Allergy and Infectious Diseases",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CL",
+                    "qualifierName": "classification"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Consensus Statement",
+            "Mdscs",
+            "Tans",
+            "Neutrophil Adaptation",
+            "Neutrophil Classification Framework",
+            "Neutrophil Heterogeneity",
+            "Neutrophil Maturation"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.immuni.2025.07.011"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 40,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2025-08-26",
+        "dateOfCreation": "2025-08-05",
+        "dateOfRevision": "2026-08-11",
+        "electronicPublicationDate": "2025-08-04",
+        "firstPublicationDate": "2025-08-04",
+        "firstIndexDate": "2025-08-07",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

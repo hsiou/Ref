@@ -1,0 +1,354 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3390/ijms21041502\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32098334",
+        "source": "MED",
+        "pmid": "32098334",
+        "pmcid": "PMC7073024",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7073024"
+          ]
+        },
+        "doi": "10.3390/ijms21041502",
+        "title": "ERM Proteins at the Crossroad of Leukocyte Polarization, Migration and Intercellular Adhesion.",
+        "authorString": "García-Ortiz A, Serrador JM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "García-Ortiz A",
+              "lastName": "García-Ortiz",
+              "firstName": "Almudena",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5345-7990"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Interactions with the Environment Program, Immune System Development and Function Unit, Centro de Biología Molecular \"Severo Ochoa\" (CBMSO). CSIC-UAM, 28049 Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Serrador JM",
+              "lastName": "Serrador",
+              "firstName": "Juan Manuel",
+              "initials": "JM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4710-3077"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Interactions with the Environment Program, Immune System Development and Function Unit, Centro de Biología Molecular \"Severo Ochoa\" (CBMSO). CSIC-UAM, 28049 Madrid, Spain."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5345-7990"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4710-3077"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "21",
+          "journalIssueId": 2913287,
+          "dateOfPublication": "2020 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Int J Mol Sci",
+            "title": "International journal of molecular sciences",
+            "essn": "1422-0067",
+            "issn": "1422-0067",
+            "nlmid": "101092791",
+            "isoabbreviation": "Int J Mol Sci"
+          },
+          "printPublicationDate": "2020-02-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "E1502",
+        "abstractText": "Ezrin, radixin and moesin proteins (ERMs) are plasma membrane (PM) organizers that link the actin cytoskeleton to the cytoplasmic tail of transmembrane proteins, many of which are adhesion receptors, in order to regulate the formation of F-actin-based structures (e.g., microspikes and microvilli). ERMs also effect transmission of signals from the PM into the cell, an action mainly exerted through the compartmentalized activation of the small Rho GTPases Rho, Rac and Cdc42. Ezrin and moesin are the ERMs more highly expressed in leukocytes, and although they do not always share functions, both are mainly regulated through phosphatidylinositol 4,5-bisphosphate (PIP<sub>2</sub>) binding to the N-terminal band 4.1 protein-ERM (FERM) domain and phosphorylation of a conserved Thr in the C-terminal ERM association domain (C-ERMAD), exerting their functions through a wide assortment of mechanisms. In this review we will discuss some of these mechanisms, focusing on how they regulate polarization and migration in leukocytes, and formation of actin-based cellular structures like the phagocytic cup-endosome and the immune synapse in macrophages/neutrophils and lymphocytes, respectively, which represent essential aspects of the effector immune response.",
+        "affiliation": "Interactions with the Environment Program, Immune System Development and Function Unit, Centro de Biología Molecular \"Severo Ochoa\" (CBMSO). CSIC-UAM, 28049 Madrid, Spain.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Ministerio de Ciencia, Innovación y Universidades",
+              "grantId": "RTI2018-100815-B-100",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Leukocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phagosomes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Microfilament Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cytoskeletal Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Membrane Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Adhesion",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Movement",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Actin Cytoskeleton",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ezrin"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Leukocytes",
+            "Actin",
+            "Moesin",
+            "Polarization",
+            "Ezrin",
+            "Immune Synapse"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "ezrin",
+              "registryNumber": "0"
+            },
+            {
+              "name": "moesin",
+              "registryNumber": "144131-77-1"
+            },
+            {
+              "name": "radixin",
+              "registryNumber": "144517-21-5"
+            },
+            {
+              "name": "Membrane Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Cytoskeletal Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Microfilament Proteins",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.mdpi.com/1422-0067/21/4/1502/pdf?version=1582603523"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3390/ijms21041502"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7073024"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7073024?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 54,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-11-30",
+        "dateOfCreation": "2020-02-27",
+        "dateOfRevision": "2026-01-27",
+        "electronicPublicationDate": "2020-02-22",
+        "firstPublicationDate": "2020-02-22",
+        "firstIndexDate": "2020-02-27",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

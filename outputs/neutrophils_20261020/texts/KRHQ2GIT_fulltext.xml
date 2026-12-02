@@ -1,0 +1,579 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="review-article" xml:lang="en" dtd-version="1.4"><?da-xref-anchor-style autodetect?><front><journal-meta><journal-id journal-id-type="nlm-ta">Eur J Clin Invest</journal-id><journal-id journal-id-type="iso-abbrev">Eur. J. Clin. Invest</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0245331</journal-id><journal-id journal-id-type="publisher-id">ECI</journal-id><journal-title-group><journal-title>European Journal of Clinical Investigation</journal-title></journal-title-group><issn pub-type="ppub">0014-2972</issn><issn pub-type="epub">1365-2362</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6767022</article-id><article-id pub-id-type="pmcid-ver">PMC6767022.1</article-id><article-id pub-id-type="pmcaid">6767022</article-id><article-id pub-id-type="pmcaiid">6767022</article-id><article-id pub-id-type="pmid">29734477</article-id><article-id pub-id-type="doi">10.1111/eci.12949</article-id><article-id pub-id-type="publisher-id">ECI12949</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Neutrophils. Guest Editor: Dirk Roos</subject><subj-group subj-group-type="heading"><subject>Reviews</subject></subj-group></subj-group></article-categories><title-group><article-title>
+<styled-content style="fixed-case">CXCR</styled-content>4, the master regulator of neutrophil trafficking in homeostasis and disease</article-title><alt-title alt-title-type="left-running-head">DE FILIPPO and RANKIN</alt-title></title-group><contrib-group><contrib id="eci12949-cr-0001" contrib-type="author"><name name-style="western"><surname>De Filippo</surname><given-names initials="K">Katia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-2863-8888</contrib-id><xref ref-type="aff" rid="eci12949-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="eci12949-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Rankin</surname><given-names initials="SM">Sara M.</given-names></name><xref ref-type="aff" rid="eci12949-aff-0001">
+<sup>1</sup>
+</xref><address><email>s.rankin@imperial.ac.uk</email></address></contrib></contrib-group><aff id="eci12949-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">IRD Section</named-content>
+<named-content content-type="organisation-division">Respiratory Division</named-content>
+<named-content content-type="organisation-division">NHLI</named-content>
+<named-content content-type="organisation-division">Faculty of Medicine</named-content>
+<institution>Imperial College London</institution>
+<named-content content-type="city">London</named-content>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Sara M. Rankin, IRD Section, Respiratory Division, NHLI, Faculty of Medicine, Imperial College London, London, UK.<break/>
+Email: <email>s.rankin@imperial.ac.uk</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>23</day><month>5</month><year>2018</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2018</year></pub-date><volume>48</volume><issue>Suppl Suppl 2</issue><issue-id pub-id-type="pmc-issue-id">342935</issue-id><issue-id pub-id-type="doi">10.1111/eci.2018.48.issue-S2</issue-id><issue-title content-type="special-issue-title">Neutrophils</issue-title><elocation-id>e12949</elocation-id><history><date date-type="received"><day>01</day><month>2</month><year>2018</year></date><date date-type="accepted"><day>30</day><month>4</month><year>2018</year></date></history><pub-history><event event-type="pmc-release"><date><day>30</day><month>09</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>01</day><month>10</month><year>2019</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2020-02-06 14:56:34.137"><day>06</day><month>02</month><year>2020</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2018 The Authors. <italic toggle="yes">European Journal of Clinical Investigation</italic> published by John Wiley &amp; Sons Ltd on behalf of Stichting European Society for Clinical Investigation Journal Foundation</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ECI-48-na.pdf"><?pdf-name ECI-48-na.pdf?><?pdf-size 418096?><?pdf-md5 0ab0465807f0a97ed77456b720fc89a4?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:57b9/6767022/0ab0465807f0/ECI-48-na.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ECI-48-na.pdf"/><abstract id="eci12949-abs-0001"><title>Abstract</title><sec id="eci12949-sec-0001"><title>Background</title><p>Chemokines play a critical role in orchestrating the distribution and trafficking of neutrophils in homeostasis and disease.</p></sec><sec id="eci12949-sec-0002"><title>Results</title><p>The <styled-content style="fixed-case">CXCR</styled-content>4/<styled-content style="fixed-case">CXCL</styled-content>12 chemokine axis has been identified as a central regulator of these processes.</p></sec><sec id="eci12949-sec-0003"><title>Conclusion</title><p>In this review, we focus on the role of <styled-content style="fixed-case">CXCR</styled-content>4/<styled-content style="fixed-case">CXCL</styled-content>12 chemokine axis in regulating neutrophil release from the bone marrow and the trafficking of senescent neutrophils back to the bone marrow for clearance under homeostasis and disease. We also discuss the role of <styled-content style="fixed-case">CXCR</styled-content>4 in fine‐tuning neutrophil responses in the context of inflammation.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="eci12949-kwd-0001">clearance</kwd><kwd id="eci12949-kwd-0002"><styled-content style="fixed-case">CXCR</styled-content>4</kwd><kwd id="eci12949-kwd-0003">mobilization</kwd><kwd id="eci12949-kwd-0004">neutrophils</kwd><kwd id="eci12949-kwd-0005">retention</kwd></kwd-group><funding-group><award-group><funding-source>Wellcome Trust</funding-source><award-id>201356/Z/16/Z</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="0"/><page-count count="8"/><word-count count="5213"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>eci12949</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2018</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:5.6.9 mode:remove_FC converted:30.09.2019</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="eci12949-cit-1001">
+<string-name name-style="western">
+<surname>De Filippo</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>CXCR4, the master regulator of neutrophil trafficking in homeostasis and disease</article-title>. <source xml:lang="en">Eur J Clin Invest</source>. <year>2018</year>;<volume>48</volume>(Suppl. 2):<elocation-id>e12949</elocation-id>
+<pub-id pub-id-type="doi">10.1111/eci.12949</pub-id>
+<pub-id pub-id-type="pmid">29734477</pub-id><pub-id pub-id-type="pmcid">PMC6767022</pub-id></mixed-citation>
+</p></notes></front><body><sec id="eci12949-sec-0004"><label>1</label><title>CXCR4</title><p>CXCL12 was first identified as a chemoattractant for lymphocytes produced by cultures of bone marrow stromal cells—hence its original name, stromal‐derived factor‐1 (SDF‐1).<xref rid="eci12949-bib-0001" ref-type="ref">1</xref> CXCR4 was later identified as the receptor for CXCL12 and for many years was thought to be its sole receptor.<xref rid="eci12949-bib-0002" ref-type="ref">2</xref> Initial studies showed that genetic deletion of CXCR4 in mice was embryonically lethal and prevented the trafficking of haematopoietic stem cells from the yolk sac to the bone marrow, indicating a critical role for CXCR4 in development and the establishment of the haematopoietic system in the bone marrow.<xref rid="eci12949-bib-0003" ref-type="ref">3</xref> Later work identified CXCR4 as a key regulator in development in the context of zebrafish.<xref rid="eci12949-bib-0004" ref-type="ref">4</xref> CXCR4 expressed by lymphocytes was shown to play a critical role in their trafficking under homoeostatic conditions, but of potentially important therapeutic relevance, CXCR4 was identified as one of the chemokine receptors hijacked by HIV for entry into lymphocytes.<xref rid="eci12949-bib-0005" ref-type="ref">5</xref> This finding prompted work to develop specific CXCR4 antagonists. The first such antagonist to be taken into humans was AMD3100, or Plerixafor.</p></sec><sec id="eci12949-sec-0005"><label>2</label><title>CXCL12</title><p>From the original tissue expression studies, the bone marrow was identified as a key source of CXCL12 under homeostasis in mice and man; however, its function was unknown.<xref rid="eci12949-bib-0001" ref-type="ref">1</xref> G‐CSF is a granulocyte colony‐stimulating factor, and when administered to mice or humans stimulates a significant increase in circulating neutrophil numbers. Elegant work from Daniel Link's laboratory showed that this was due not only to the ability of G‐CSF to stimulate neutrophil proliferation and maturation in the bone marrow, but also to stimulate the egress of neutrophils from the bone marrow into the blood.<xref rid="eci12949-bib-0006" ref-type="ref">6</xref> In a seminal paper Link determined that G‐CSF in mice acted indirectly to stimulate neutrophil mobilisation and noted a reduction in CXCL12 mRNA in the bone marrow following G‐CSF administration.<xref rid="eci12949-bib-0006" ref-type="ref">6</xref> This was the first link between CXCL12 levels in the bone marrow and neutrophil numbers in the blood; however, it was unclear what the mechanistic link was, as in the original studies it was reported that neutrophils did not migrate in response to CXCL12.<xref rid="eci12949-bib-0001" ref-type="ref">1</xref>
+</p></sec><sec id="eci12949-sec-0006"><label>3</label><title>CXCR4 AND NEUTROPHIL RETENTION IN THE BONE MARROW</title><p>A large storage pool of mature neutrophils is retained within the haematopoietic compartment of the bone marrow for up to 4‐6 days, constituting the bone marrow reserve both in humans and in mice. In mouse, it is estimated that the ratio between bone marrow and blood for mature neutrophils is 300:1. This reflects the known fact that neutrophils can be rapidly mobilised, increasing circulating levels in under an hour, for example in response to tissue injury or infection, as discussed in more detail below. The mechanisms underlying the retention of mature neutrophils in the bone marrow were unknown for many years.</p><p>AMD3100 is a selective CXCR4‐competitive antagonist. While originally developed as an HIV antagonist, phase‐I clinical studies indicated that this drug causes a rapid rise in circulating leucocytes, the majority of which were neutrophils.<xref rid="eci12949-bib-0007" ref-type="ref">7</xref>, <xref rid="eci12949-bib-0008" ref-type="ref">8</xref>, <xref rid="eci12949-bib-0009" ref-type="ref">9</xref>, <xref rid="eci12949-bib-0010" ref-type="ref">10</xref> In mice, AMD3100 was shown to stimulate an increase in circulating neutrophil numbers within a matter of hours, following ip injection.<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> Subsequent studies performed by cannulating the murine femoral artery and vein in situ, such that the femoral bone marrow could be selectively perfused, showed directly that infusion of the CXCR4 antagonist led to the mobilisation of mature neutrophils and HSCs from the bone marrow into the vasculature.<xref rid="eci12949-bib-0011" ref-type="ref">11</xref>, <xref rid="eci12949-bib-0012" ref-type="ref">12</xref> This suggested that the CXCL12:CXCR4 axis was involved in the retention of mature neutrophils in the bone marrow (Figure <xref rid="eci12949-fig-0001" ref-type="fig">1</xref>). This was initially surprising, because neutrophils were not thought to express CXCR4. However, our studies revealed that neutrophils freshly isolated from the mouse bone marrow exhibited high intracellular levels of CXCR4.<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> Moreover, when placed in medium lacking CXCL12, they quickly upregulated CXCR4 levels within a matter of hours.<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> CXCR4, like other chemokine receptors, is internalised following ligand binding and receptor activation. Our interpretation of these observations is that the low levels of CXCR4 on the cell surface of neutrophils in the bone marrow, or those freshly isolated from the bone marrow, may be the result of down‐regulation of the receptor due to its continuous activation by high basal levels of CXCL12 produced locally in the bone marrow. Therefore, neutrophils in the bone marrow receive a retention signal. Further studies in human neutrophils showed a rapid upregulation of CXCR4 within a matter of hours when placed in CXCL12‐free medium (Figure <xref rid="eci12949-fig-0002" ref-type="fig">2</xref>). These data also show that neutrophils can respond robustly to CXCL12 when they express very low levels of CXCR4.</p><fig fig-type="Figure" xml:lang="en" id="eci12949-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>The <styled-content style="fixed-case">CXCL</styled-content>12/<styled-content style="fixed-case">CXCR</styled-content>4 neutrophil retention axis. There is a substantial storage pool of mature neutrophils in the bone marrow termed the bone marrow reserve. Under homeostasis, neutrophils are retained in the bone marrow due to the constitutive production of <styled-content style="fixed-case">CXCL</styled-content>12 by stromal cells and expression of <styled-content style="fixed-case">CXCR</styled-content>4 by neutrophils. Genetic deletion of <styled-content style="fixed-case">CXCR</styled-content>4 in myeloid cells (<styled-content style="fixed-case">CXCR</styled-content>4<styled-content style="fixed-case">MKO</styled-content>) results in depletion of the bone marrow reserve with a rise in circulating neutrophil numbers. In <styled-content style="fixed-case">WHIM</styled-content> syndrome, a genetic mutation of <styled-content style="fixed-case">CXCR</styled-content>4 increases the activity of the receptor, thereby enhancing neutrophil retention in the bone marrow and reducing numbers in the blood</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="ECI-48-na-g001.jpg"><?image-name ECI-48-na-g001.jpg?><?image-size 73340?><?image-md5 49587491e3726c6027b7a8a2893d7765?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 618?><?image-original-width 1064?><?image-scaled-height 412?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/57b9/6767022/49587491e372/ECI-48-na-g001.jpg?><?thumb-name ECI-48-na-g001.gif?><?thumb-size 8669?><?thumb-md5 edef60c88e9617cc14248b918bd39285?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 137?><?thumb-cloudpmc-urn urn:cdn:blobs/57b9/6767022/edef60c88e96/ECI-48-na-g001.gif?></graphic></fig><fig fig-type="Figure" xml:lang="en" id="eci12949-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Upregulation of <styled-content style="fixed-case">CXCR</styled-content>4 on human blood neutrophils in <styled-content style="fixed-case">CXCL</styled-content>12‐free medium occurs rapidly, preceding apoptosis. Human neutrophils isolated from the blood of healthy volunteers were placed in culture in <styled-content style="fixed-case">CXCL</styled-content>12‐free medium at 37°C and 5%<styled-content style="fixed-case">CO</styled-content>
+<sub>2</sub>. Levels of <styled-content style="fixed-case">CXCR</styled-content>4 annexin V and <styled-content style="fixed-case">PI</styled-content> were determined by flow cytometry, and migration to <styled-content style="fixed-case">CXCL</styled-content>12 was assessed in a transwell chemotaxis assay (unpublished data courtesy of Coralie Martin and Andrew Scourfield). *<italic toggle="yes">P</italic> &lt; .05</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="ECI-48-na-g002.jpg"><?image-name ECI-48-na-g002.jpg?><?image-size 26708?><?image-md5 001150191fbe5800a8d51c2c44c42f67?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 241?><?image-original-width 1064?><?image-scaled-height 161?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/57b9/6767022/001150191fbe/ECI-48-na-g002.jpg?><?thumb-name ECI-48-na-g002.gif?><?thumb-size 6582?><?thumb-md5 8eb81c9b111a4b51c85570e2edf9e1e4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 45?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/57b9/6767022/8eb81c9b111a/ECI-48-na-g002.gif?></graphic></fig></sec><sec id="eci12949-sec-0007"><label>4</label><title>GENETIC MUTATION OF CXCR4 AFFECTING NEUTROPHIL RETENTION IN THE BONE MARROW</title><p>Mice with a myeloid lineage‐restricted deletion of CXCR4 (MKO), present with a neutrophilia in peripheral blood and a marked increase in the splenic pool of neutrophils, consistent with the concept that the CXCR4/CXCL12 axis is critical for neutrophil retention in the bone marrow (Figure <xref rid="eci12949-fig-0001" ref-type="fig">1</xref>).<xref rid="eci12949-bib-0013" ref-type="ref">13</xref> The fact that MKO mice fail to mobilise neutrophils in response to G‐CSF or KC has been interpreted as providing evidence that neutrophil release from bone marrow is dependent on CXCR4 signalling.<xref rid="eci12949-bib-0013" ref-type="ref">13</xref> However, 1 caveat of this interpretation is that the neutrophil reserve in the bone marrow of the MKO mice is severely depleted (0.6 × 10<sup>7</sup>neutrophils/femur in the MKO mice as compared to 1.2 × 10<sup>7</sup> neutrophils/femur in the WT) which will naturally limit numbers that can be mobilised.</p><p>Recently, studies of neutrophil trafficking in zebra fish showed that mutation of CXCR4 or CXCL12 led to an increase in circulating neutrophils with a concomitant reduction in numbers in the caudal hematopoietic tissue, effectively recapitulating the data in mice.<xref rid="eci12949-bib-0014" ref-type="ref">14</xref>
+</p></sec><sec id="eci12949-sec-0008"><label>5</label><title>WHIM SYNDROME AND ABNORMAL NEUTROPHIL RETENTION</title><p>WHIM syndrome is an autosomal dominant human disorder caused by heterozygous mutations in the gene coding for CXCR4. WHIM‐associated mutations of CXCR4 result in the production of a C‐terminal truncated receptor that displays impaired internalisation and enhanced signalling, resulting in abnormal neutrophil retention in the bone marrow (myelokathexis) and a consequent chronic blood neutropenia (Figure <xref rid="eci12949-fig-0001" ref-type="fig">1</xref>).<xref rid="eci12949-bib-0015" ref-type="ref">15</xref>, <xref rid="eci12949-bib-0016" ref-type="ref">16</xref> Therefore, despite having normal numbers of mature neutrophils in the bone marrow, some WHIM patients exhibit a blood neutropenia. This severe neutropenia causes recurrent respiratory bacterial infections.</p><p>Administration of G‐CSF to WHIM patients, by lowering CXCL12 levels in the bone marrow, is sufficient to cause an increase of circulating neutrophils lasting for hours after the treatment.<xref rid="eci12949-bib-0017" ref-type="ref">17</xref> Pharmacologic antagonism of CXCR4 represents a novel approach for the treatment of WHIM patients.<xref rid="eci12949-bib-0018" ref-type="ref">18</xref> Indeed, a single dose of AMD3100 can rapidly and transiently increase neutrophil numbers for 1‐9 hours and lasting up to 24 hours in some patients.<xref rid="eci12949-bib-0019" ref-type="ref">19</xref> This therapeutic use of AMD3100 in WHIM patients was shown to considerably reduce infection frequency and wart burden.<xref rid="eci12949-bib-0020" ref-type="ref">20</xref>
+</p></sec><sec id="eci12949-sec-0009"><label>6</label><title>MECHANISM OF ACTION OF AMD3100</title><p>It was originally thought that AMD3100 stimulated neutrophil mobilisation due to direct antagonism of CXCR4 expressed by neutrophils, thereby disrupting the CXCL12‐CXCR4 retention axis in the bone marrow. It was subsequently shown in mice that CXCR4 expressed by the bone marrow endothelium (BME) was involved in the translocation of CXCL12 across the BME, and that AMD3100 enhanced this process, resulting in a rapid rise of CXCL12 in the blood and reduced levels in the bone marrow.<xref rid="eci12949-bib-0021" ref-type="ref">21</xref> As such, it was proposed that by reversing the gradient of CXCL12 across the BME neutrophils would exit the bone marrow in a CXCR4‐dependent manner, migrating towards the highest concentration of CXCL12 in the blood.<xref rid="eci12949-bib-0021" ref-type="ref">21</xref>, <xref rid="eci12949-bib-0022" ref-type="ref">22</xref> To test this hypothesis, we made use of chalcone 4‐phosphate, a CXCL12‐neutralising ligand. Our studies revealed that chalcone 4‐phosphate, when administered alone, had no effect on circulating numbers of murine neutrophils; however, it significantly suppressed the mobilisation of neutrophils by AMD3100.<xref rid="eci12949-bib-0023" ref-type="ref">23</xref> This is consistent with a model whereby the AMD3100‐induced rise in circulating CXCL12 is critical for neutrophil mobilisation (Figure <xref rid="eci12949-fig-0003" ref-type="fig">3</xref>). In contrast, KRH3955, a distinct CXCR4 antagonist, does not reverse the CXCL12 gradient across the BME, but still efficiently mobilises neutrophils from the bone marrow, implying that KRH3955 disrupting the CXR4/CXCL12 retention axis directly is sufficient for mobilisation under homeostasis (Figure <xref rid="eci12949-fig-0003" ref-type="fig">3</xref>).<xref rid="eci12949-bib-0023" ref-type="ref">23</xref> To understand why these 2 CXCR4 antagonists have different physiological mechanisms of action, we need to consider how they interact with CXCR4 at the molecular level. CXCL12 normally binds to CXCR4 in a stepwise manner, with the β‐sheet and 50‐s loop of CXCL12 first interacting with the extracellular region of CXCR4 and secondly the N‐terminal domain of CXCL12 interacting with the transmembrane region of CXCR4.<xref rid="eci12949-bib-0024" ref-type="ref">24</xref> Studies of the molecular interaction of AMD3100 with CXCR4 predict that AMD3100 intercalates in the transmembrane region of CXCR4; thus, it is thought that CXCL12 can then still bind to the extracellular region of CXCR4.<xref rid="eci12949-bib-0021" ref-type="ref">21</xref>, <xref rid="eci12949-bib-0024" ref-type="ref">24</xref>, <xref rid="eci12949-bib-0025" ref-type="ref">25</xref>, <xref rid="eci12949-bib-0026" ref-type="ref">26</xref> What is not clear is the mechanism whereby the translocation of CXCL12 across the BME is enhanced due to the binding of AMD3100 in the transmembrane region of CXCR4. In contrast, KRH3955, a distinct CXCR4 antagonist, binds to the extracellular domain of CXCR4 and thus completely blocks CXCL12 interacting with CXCR4.<xref rid="eci12949-bib-0026" ref-type="ref">26</xref> Unlike AMD3100, KRH3955 does not reverse the CXCL12 gradient across the BME, but still mobilises neutrophils from the bone marrow, implying that in the case of KRH3955, directly disrupting the CXCL12/CXCR4 retention axis is sufficient to stimulate neutrophil mobilisation. These data indicate that there are alternative mechanisms underlying the ability of CXCR4 antagonists to stimulate neutrophil mobilisation from the bone marrow, dependent on their site of binding to CXCR4.</p><fig fig-type="Figure" xml:lang="en" id="eci12949-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Neutrophil mobilisation by <styled-content style="fixed-case">CXCR</styled-content>4 antagonists. Two <styled-content style="fixed-case">CXCR</styled-content>4 antagonists <styled-content style="fixed-case">AMD</styled-content>3100 and <styled-content style="fixed-case">KRH</styled-content>3955, both stimulate neutrophil mobilisation into the blood, but by distinct mechanisms of action in vivo. <styled-content style="fixed-case">AMD</styled-content>3100 interacts with the transmembrane domain of <styled-content style="fixed-case">CXCR</styled-content>4 and stimulates the translocation of <styled-content style="fixed-case">CXCL</styled-content>12 from the bone marrow stroma across the sinusoidal endothelium, increasing <styled-content style="fixed-case">CXCL</styled-content>12 levels in the blood with a concomitant reduction in <styled-content style="fixed-case">CXCL</styled-content>12 levels in the bone marrow. Neutrophils migrate in response to increased levels of <styled-content style="fixed-case">CXCL</styled-content>12 in the blood. In contrast <styled-content style="fixed-case">KRH</styled-content>3955 binds to the extracellular domain of <styled-content style="fixed-case">CXCR</styled-content>4 and blocks binding of <styled-content style="fixed-case">CXCL</styled-content>12 to the receptor, thereby directly disrupting the <styled-content style="fixed-case">CXCL</styled-content>12/<styled-content style="fixed-case">CXCR</styled-content>2 neutrophil retention axis in the bone marrow</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="ECI-48-na-g003.jpg"><?image-name ECI-48-na-g003.jpg?><?image-size 54358?><?image-md5 1e6f7631dca540f6ee472b4dbbd8d34d?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 603?><?image-original-width 1064?><?image-scaled-height 402?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/57b9/6767022/1e6f7631dca5/ECI-48-na-g003.jpg?><?thumb-name ECI-48-na-g003.gif?><?thumb-size 7886?><?thumb-md5 e5c7abd3537f741a7823b8cf076f3592?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 141?><?thumb-cloudpmc-urn urn:cdn:blobs/57b9/6767022/e5c7abd3537f/ECI-48-na-g003.gif?></graphic></fig></sec><sec id="eci12949-sec-0010"><label>7</label><title>TISSUE ORIGIN OF NEUTROPHILS MOBILISED INTO THE BLOOD WITH AMD3100</title><p>In contrast to the original studies discussed above, in a manuscript published by Devi et al,<xref rid="eci12949-bib-0027" ref-type="ref">27</xref> data were presented showing that AMD3100 administration prompted the demargination of murine neutrophils from the lung microvascular bed and suggested that the observed increases in circulating neutrophil numbers following AMD3100 treatment were due to release from the lung microvasculature combined with an inhibition of aged neutrophils trafficking back to the bone marrow. Further in intravital microscopy IVM studies of the murine skull bone marrow, it was reported that administration of AMD3100 did not stimulate an observable mobilisation of neutrophils from the bone marrow.<xref rid="eci12949-bib-0027" ref-type="ref">27</xref> However, subsequent thorough analysis of neutrophil redistribution following AMD3100 administration did not support these findings.<xref rid="eci12949-bib-0026" ref-type="ref">26</xref> Thus, Liu Q. reported an increase as opposed to a decrease in numbers of murine neutrophils in the lung microvasculature following AMD3100 treatment and a decrease in bone marrow numbers, consistent with the original data showing that neutrophils were being mobilised from the BM by AMD3100.<xref rid="eci12949-bib-0011" ref-type="ref">11</xref>, <xref rid="eci12949-bib-0028" ref-type="ref">28</xref> More recently, IVM of the murine lung microvasculature has identified 2 distinct neutrophil migratory behaviours, with some neutrophils engaging with the endothelium and crawling, while others are simply transported with the flow of blood<xref rid="eci12949-bib-0029" ref-type="ref">29</xref> (K. De Filippo, unpublished observation). In our own studies in mice, we saw a similar pattern of neutrophil behaviour, and up to 2.5 hours following administration of AMD3100 we did not observe a decrease in number of neutrophils engaging with the endothelium. We also observed an increase in free‐flowing neutrophils in the lung microvasculature following AMD3100 administration, consistent with the results of Liu (K. De Filippo, unpublished observation). Likewise, in another independent recent report, AMD3100 was shown to increase activated tissue reverse transmigrated neutrophil numbers in the lung and reduce numbers in the bone marrow, in a model of mouse sterile liver injury.<xref rid="eci12949-bib-0030" ref-type="ref">30</xref> Thus, on balance, the data reported thus far support the hypothesis that AMD3100 increases the circulating number of neutrophils by stimulating their mobilisation from the bone marrow reserve, as opposed to demargination from the lung microvasculature.</p></sec><sec id="eci12949-sec-0011"><label>8</label><title>THE POTENTIAL ROLE OF THE CXCR4/CXCL12 AXIS IN NEUTROPHIL RETENTION IN THE SPLEEN</title><p>After the bone marrow, murine spleen is reported to express the highest levels of CXCL12 under homeostasis.<xref rid="eci12949-bib-0031" ref-type="ref">31</xref> Whether CXCL12 expressed in the spleen plays any role in neutrophil trafficking or retention in this tissue is currently relatively unexplored. However, it has been shown that numbers of neutrophils in the spleen are not reduced following AMD3100 administration, suggesting that CXCL12 expressed in murine spleen is not regulating neutrophil retention in this tissue.<xref rid="eci12949-bib-0028" ref-type="ref">28</xref> Moreover, AMD3100‐induced mobilisation of neutrophils was not suppressed in splenectomised mice; indeed, the rise in circulating neutrophils by AMD3100 was almost 3‐fold higher in splenectomised mice.<xref rid="eci12949-bib-0028" ref-type="ref">28</xref> Consistent with this finding is our observation that when murine neutrophil trafficking in the spleen is observed by IVM, AMD3100 administration substantially increased the number of neutrophils observed trafficking through the spleen (K. de Filippo, unpublished observation). These current data thus suggest that neutrophils are not actively retained in the spleen via CXCL12/CXCR4.</p></sec><sec id="eci12949-sec-0012"><label>9</label><title>CXCR4 AND NEUTROPHIL CLEARANCE</title><p>Neutrophils are short‐lived cells with an estimated half‐life of 6‐12 hours in mice. They are cleared from the blood under homeostasis via liver, spleen and bone marrow.<xref rid="eci12949-bib-0032" ref-type="ref">32</xref> Apoptotic neutrophils are phagocytosed by macrophages, and the presence of macrophages in the reticuloendothelial system would, in theory, allow for the direct clearance of apoptotic neutrophils from the circulation. In contrast, clearance via macrophages in the bone marrow would require aged neutrophils to transmigrate across the bone marrow endothelium. An upregulation of CXCR4 was originally reported on human neutrophils after ageing in culture for 20 hours, and it was shown that aged neutrophils could migrate towards CXCL12.<xref rid="eci12949-bib-0033" ref-type="ref">33</xref> In contrast, others have reported that CXCR4 expression is only observed on apoptotic human neutrophils and that these neutrophils do not migrate in response to CXCL12. Our studies show that functional levels of CXCR4 are expressed on murine and human neutrophils incubated ex vivo within a matter of hours<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> (Figure <xref rid="eci12949-fig-0002" ref-type="fig">2</xref>). Importantly, upregulation of functional levels of CXCR4 preceded enhanced binding of annexin V, a marker of neutrophil apoptosis (Figure <xref rid="eci12949-fig-0002" ref-type="fig">2</xref>). In our studies, such CXCR4<sup>hi</sup> annexin V<sup>−</sup> neutrophils could migrate in response to CXCL12, while neutrophils aged overnight that became CXCR4<sup>hi</sup> annexin V<sup>+</sup> apoptotic neutrophils did not migrate to CXCL12.<xref rid="eci12949-bib-0034" ref-type="ref">34</xref>
+</p><p>In vivo experiments showed that CXCR4<sup>hi</sup> aged murine neutrophils preferentially trafficked back to the bone marrow in a CXCR4‐dependent manner (Figure <xref rid="eci12949-fig-0004" ref-type="fig">4</xref>).<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> Further studies with <sup>111</sup>In labelled neutrophils allowed for quantification of absolute numbers of neutrophils cleared by different tissues and showed that the bone marrow, liver and spleen contributed equally to murine neutrophil clearance under homoeostatic conditions.<xref rid="eci12949-bib-0035" ref-type="ref">35</xref> A caveat of these studies was that the neutrophils were aged in vitro. That said, work by Casanova‐Acebes demonstrated the presence of a subpopulation of aged CXCR4<sup>hi</sup>CD62L<sup>lo</sup> murine neutrophils in the blood.<xref rid="eci12949-bib-0036" ref-type="ref">36</xref> CXCL12 levels in the bone marrow follow a circadian rhythm, regulated by the sympathetic nervous system.<xref rid="eci12949-bib-0037" ref-type="ref">37</xref> A recent murine study has shown that senescent CXCR4<sup>hi</sup> neutrophils are cleared from the blood when CXCL12 levels peak in the bone marrow.<xref rid="eci12949-bib-0036" ref-type="ref">36</xref> However, the studies by Casanova‐Acebes indicated that CXCR4 did not guide neutrophils back to the bone marrow but affected their subsequent anatomic localisation within the marrow tissue.<xref rid="eci12949-bib-0036" ref-type="ref">36</xref> In contrast, in an elegant study, Wang et al<xref rid="eci12949-bib-0030" ref-type="ref">30</xref> generated a genetically modified mouse in which the Ly6G+ neutrophils expressed photoactivable GFP. Sterile injury of the liver resulted in the recruitment of large numbers of neutrophils to the site of injury. These neutrophils at the injury site were photoactivated to investigate their site of clearance. Surprisingly, contra to current dogma that predicts clearance locally by tissue macrophages, the majority of GFP+ neutrophils were observed re‐entering the vasculature and subsequently trafficking selectively back to the bone marrow for clearance.<xref rid="eci12949-bib-0030" ref-type="ref">30</xref> Finally, it was shown that the GFP+ neutrophils were CXCR4<sup>hi</sup>, and trafficking back to the bone marrow was blocked by the CXCR4 antagonist AMD3100.<xref rid="eci12949-bib-0030" ref-type="ref">30</xref>, <xref rid="eci12949-bib-0036" ref-type="ref">36</xref> It is interesting that the bone marrow is the sole site of neutrophil destruction in this context, and the pathophysiological reason for this observation needs further investigation. Taken together, these studies suggest a role for CXCR4 in neutrophil clearance under homoeostatic condition and following trauma. Of note, while there is now considerable evidence for a CXCR4‐dependent pathway of clearance for neutrophils in the bone marrow in mice, it is currently not known whether a similar pathway operates in man.</p><fig fig-type="Figure" xml:lang="en" id="eci12949-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>
+<styled-content style="fixed-case">CXCR</styled-content>4‐dependent neutrophil clearance in the bone marrow upregulation of <styled-content style="fixed-case">CXCR</styled-content>4 on neutrophils as they age increases their trafficking back to the bone marrow, where they are phagocytosed by bone marrow macrophages</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="ECI-48-na-g004.jpg"><?image-name ECI-48-na-g004.jpg?><?image-size 63192?><?image-md5 005866c3763bbe5ce5e15df73914a8ad?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 948?><?image-original-width 1064?><?image-scaled-height 632?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/57b9/6767022/005866c3763b/ECI-48-na-g004.jpg?><?thumb-name ECI-48-na-g004.gif?><?thumb-size 6720?><?thumb-md5 021d4f80a43811e5c0985351f9e95205?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 89?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/57b9/6767022/021d4f80a438/ECI-48-na-g004.gif?></graphic></fig></sec><sec id="eci12949-sec-0013"><label>10</label><title>CXCR2/CXCR4 INTERPLAY IN INFLAMMATION</title><p>Under inflammatory conditions, both the mobilisation and recruitment into inflamed tissue are orchestrated by an interplay between Glu‐Leu‐Arg tripeptide‐containing (ELR<sup>+</sup>) CXC chemokines and CXCL12.<xref rid="eci12949-bib-0038" ref-type="ref">38</xref>, <xref rid="eci12949-bib-0039" ref-type="ref">39</xref>, <xref rid="eci12949-bib-0040" ref-type="ref">40</xref> Studies have shown that chemokines and G‐CSF generated remotely at sites of inflammation act systemically to stimulate murine neutrophil mobilisation from the bone marrow.<xref rid="eci12949-bib-0041" ref-type="ref">41</xref>, <xref rid="eci12949-bib-0042" ref-type="ref">42</xref> In this context, the mobilisation of neutrophils by ELR<sup>+</sup> CXC chemokines is tempered by the CXCL12/CXCR4 retention axis (Figure <xref rid="eci12949-fig-0005" ref-type="fig">5</xref>). This has been shown directly by the fact that CXCL2 and the CXCR4 antagonist AMD3100 act synergistically to mobilise neutrophils from the bone marrow,<xref rid="eci12949-bib-0011" ref-type="ref">11</xref> while G‐CSF mobilisation of neutrophils has been shown to be CXCR2 dependent, with G‐CSF stimulating the release of CXCL2 from the murine bone marrow endothelium.<xref rid="eci12949-bib-0043" ref-type="ref">43</xref>, <xref rid="eci12949-bib-0044" ref-type="ref">44</xref>
+</p><fig fig-type="Figure" xml:lang="en" id="eci12949-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>In response to inflammation, an increase in circulating <styled-content style="fixed-case">GCSF</styled-content> and <styled-content style="fixed-case">ELR</styled-content>+ <styled-content style="fixed-case">CXC</styled-content> chemokines drives neutrophil egress from the bone marrow reserve into the blood resulting in a rapid rise in circulating numbers of neutrophils</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="ECI-48-na-g005.jpg"><?image-name ECI-48-na-g005.jpg?><?image-size 65039?><?image-md5 81e1c48773f8018cb1f3cc01d5b3609f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 997?><?image-original-width 1064?><?image-scaled-height 664?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/57b9/6767022/81e1c48773f8/ECI-48-na-g005.jpg?><?thumb-name ECI-48-na-g005.gif?><?thumb-size 6856?><?thumb-md5 84c03d09375fcd9fb2d8ee98f01b5dd4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 94?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/57b9/6767022/84c03d09375f/ECI-48-na-g005.gif?></graphic></fig><p>At the site of infection/inflammation, CXCR4 plays a more nuanced role in modulating the immune response. Thus, in the context of the lung, 1 study in mice reported that CXCR4 is important in migration of neutrophils from within the lung tissue across the epithelium into the alveolar spaces.<xref rid="eci12949-bib-0045" ref-type="ref">45</xref> Another study in mice showed that a subpopulation of CXCR4<sup>hi</sup> neutrophils constituted the first line of defence by rapid migration to the site of inflammation during an acute inflammatory response.<xref rid="eci12949-bib-0046" ref-type="ref">46</xref> Further evidence was presented that these “experienced” neutrophils were able to phagocytose pathogens more efficiently compared with fresh, mature neutrophils.<xref rid="eci12949-bib-0046" ref-type="ref">46</xref> The fact that surface expression of CXCR4 on aged human neutrophils can be downregulated by stimuli such as IFN‐α, IFN‐γ, GM‐CSF and G‐CSF at the mRNA level suggests that there is scope for neutrophil responses to CXCL12 to be further fine‐tuned at the site of inflammation.<xref rid="eci12949-bib-0033" ref-type="ref">33</xref>
+</p></sec><sec id="eci12949-sec-0014"><label>11</label><title>HMGB‐1 AND CXCR4</title><p>During sterile inflammation or tissue trauma, damage‐associated molecular patterns (DAMPs) are actively or passively secreted by damaged cells to inform the immune system of tissue injury or damage. HMGB1 (High Mobility Group Box 1) is a prototypical DAMP released by the nucleus of necrotic cells.<xref rid="eci12949-bib-0047" ref-type="ref">47</xref> HMGB‐1 is a DAMP generated at sites of tissue damage. Studies in humans and mice have shown that HMGB‐1 interacts directly with CXCL12, and the resulting complex binds exclusively to CXCR4; the complex has enhanced potency as compared to CXCL12 alone.<xref rid="eci12949-bib-0048" ref-type="ref">48</xref> Moreover, by conditional ablation strategies in mice, it has been shown that epithelial HMGB1 triggers specific recruitment of neutrophils, but not macrophages, towards necrotic tissue.<xref rid="eci12949-bib-0049" ref-type="ref">49</xref>
+</p></sec><sec id="eci12949-sec-0015"><label>12</label><title>EPI‐X4 AN ENDOGENOUS CXCR4 ANTAGONIST</title><p>Recently, an endogenous peptide EPI‐X4 has been identified that is generated by proteolysis of serum albumin by cathepsins at acidic pH. EPI‐X4 has been shown to be a selective and potent CXCR4 antagonist.<xref rid="eci12949-bib-0050" ref-type="ref">50</xref> When administered ip in mice, it stimulates an increase in circulating neutrophils, much like AMD3100. It has been proposed that this peptide could be generated at sites of inflammation, where the microenvironment is known to be acidic. Its function in this context is unknown, but one possibility is that it allows CXCR4<sup>hi</sup> neutrophils at sites of inflammation to reverse‐migrate back into the circulation, by reducing their retention in the tissue.</p></sec><sec id="eci12949-sec-0016"><label>13</label><title>CONCLUSION</title><p>From original studies suggesting that neutrophils did not express CXCR4 and did not migrate in response to SDF, work over the last 16 years has revealed a critical role for the CXCL12/CXCR4 chemokine axis in neutrophil biology. CXCR4 has been shown to be a master regulator of neutrophil retention in the bone marrow and mobilisation during inflammatory responses in mouse at least and unexpectedly also in neutrophil clearance. Moreover, the identification of human CXCR4 mutations in WHIM patients has led to the use of a CXCR4 antagonist, originally developed as an HIV antagonist, for treatment of these neutropenic patients as an alternative to G‐CSF treatment.</p></sec></body><back><ref-list content-type="cited-references" id="eci12949-bibl-0001"><title>REFERENCES</title><ref id="eci12949-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="eci12949-cit-0001">
+<string-name name-style="western">
+<surname>Bleul</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuhlbrigge</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casasnovas</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aiuti</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Springer</surname>
+<given-names>TA</given-names>
+</string-name>. <article-title>A highly efficacious lymphocyte chemoattractant, stromal cell‐derived factor 1 (SDF‐1)</article-title>. <source xml:lang="en">J Exp Med</source>. <year>1996</year>;<volume>184</volume>:<fpage>1101</fpage>‐<lpage>1109</lpage>.<pub-id pub-id-type="pmid">9064327</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.184.3.1101</pub-id><pub-id pub-id-type="pmcid">PMC2192798</pub-id></mixed-citation></ref><ref id="eci12949-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="eci12949-cit-0002">
+<string-name name-style="western">
+<surname>Oberlin</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amara</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bachelerie</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>The CXC chemokine SDF‐1 is the ligand for LESTR/fusin and prevents infection by T‐cell‐line‐adapted HIV‐1</article-title>. <source xml:lang="en">Nature</source>. <year>1996</year>;<volume>382</volume>:<fpage>833</fpage>‐<lpage>835</lpage>.<pub-id pub-id-type="pmid">8752281</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/382833a0</pub-id></mixed-citation></ref><ref id="eci12949-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="eci12949-cit-0003">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borghesani</surname>
+<given-names>PR</given-names>
+</string-name>, et al. <article-title>Impaired B‐lymphopoiesis, myelopoiesis, and derailed cerebellar neuron migration in CXCR4‐ and SDF‐1‐deficient mice</article-title>. <source xml:lang="en">Proc Natl Acad Sci USA</source>. <year>1998</year>;<volume>95</volume>:<fpage>9448</fpage>‐<lpage>9453</lpage>.<pub-id pub-id-type="pmid">9689100</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.95.16.9448</pub-id><pub-id pub-id-type="pmcid">PMC21358</pub-id></mixed-citation></ref><ref id="eci12949-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="eci12949-cit-0004">
+<string-name name-style="western">
+<surname>Boldajipour</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doitsidou</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarbashevich</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Cxcl12 evolution–subfunctionalization of a ligand through altered interaction with the chemokine receptor</article-title>. <source xml:lang="en">Development</source>. <year>2011</year>;<volume>138</volume>:<fpage>2909</fpage>‐<lpage>2914</lpage>.<pub-id pub-id-type="pmid">21693511</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/dev.068379</pub-id></mixed-citation></ref><ref id="eci12949-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="eci12949-cit-0005">
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broder</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berger</surname>
+<given-names>EA</given-names>
+</string-name>. <article-title>HIV‐1 entry cofactor: functional cDNA cloning of a seven‐transmembrane, G protein‐coupled receptor</article-title>. <source xml:lang="en">Science</source>. <year>1996</year>;<volume>272</volume>:<fpage>872</fpage>‐<lpage>877</lpage>.<pub-id pub-id-type="pmid">8629022</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.272.5263.872</pub-id></mixed-citation></ref><ref id="eci12949-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="eci12949-cit-0006">
+<string-name name-style="western">
+<surname>Semerad</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gregory</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stumpf</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Link</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>G‐CSF is an essential regulator of neutrophil trafficking from the bone marrow to the blood</article-title>. <source xml:lang="en">Immunity</source>. <year>2002</year>;<volume>17</volume>:<fpage>413</fpage>‐<lpage>423</lpage>.<pub-id pub-id-type="pmid">12387736</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1074-7613(02)00424-7</pub-id></mixed-citation></ref><ref id="eci12949-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="eci12949-cit-0007">
+<string-name name-style="western">
+<surname>De Clercq</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamamoto</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pauwels</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Highly potent and selective inhibition of human immunodeficiency virus by the bicyclam derivative JM3100</article-title>. <source xml:lang="en">Antimicrob Agents Chemother</source>. <year>1994</year>;<volume>38</volume>:<fpage>668</fpage>‐<lpage>674</lpage>.<pub-id pub-id-type="pmid">7913308</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/aac.38.4.668</pub-id><pub-id pub-id-type="pmcid">PMC284523</pub-id></mixed-citation></ref><ref id="eci12949-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="eci12949-cit-0008">
+<string-name name-style="western">
+<surname>Hendrix</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flexner</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacFarland</surname>
+<given-names>RT</given-names>
+</string-name>, et al. <article-title>Pharmacokinetics and safety of AMD‐3100, a novel antagonist of the CXCR‐4 chemokine receptor, in human volunteers</article-title>. <source xml:lang="en">Antimicrob Agents Chemother</source>. <year>2000</year>;<volume>44</volume>:<fpage>1667</fpage>‐<lpage>1673</lpage>.<pub-id pub-id-type="pmid">10817726</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/aac.44.6.1667-1673.2000</pub-id><pub-id pub-id-type="pmcid">PMC89930</pub-id></mixed-citation></ref><ref id="eci12949-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="eci12949-cit-0009">
+<string-name name-style="western">
+<surname>Liles</surname>
+<given-names>WC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Broxmeyer</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodger</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Mobilization of hematopoietic progenitor cells in healthy volunteers by AMD3100, a CXCR4 antagonist</article-title>. <source xml:lang="en">Blood</source>. <year>2003</year>;<volume>102</volume>:<fpage>2728</fpage>‐<lpage>2730</lpage>.<pub-id pub-id-type="pmid">12855591</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2003-02-0663</pub-id></mixed-citation></ref><ref id="eci12949-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="eci12949-cit-0010">
+<string-name name-style="western">
+<surname>Broxmeyer</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orschell</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clapp</surname>
+<given-names>DW</given-names>
+</string-name>, et al. <article-title>Rapid mobilization of murine and human hematopoietic stem and progenitor cells with AMD3100, a CXCR4 antagonist</article-title>. <source xml:lang="en">J Exp Med</source>. <year>2005</year>;<volume>201</volume>:<fpage>1307</fpage>‐<lpage>1318</lpage>.<pub-id pub-id-type="pmid">15837815</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.20041385</pub-id><pub-id pub-id-type="pmcid">PMC2213145</pub-id></mixed-citation></ref><ref id="eci12949-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="eci12949-cit-0011">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burdon</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bridger</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Ramos</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Chemokines acting via CXCR2 and CXCR4 control the release of neutrophils from the bone marrow and their return following senescence</article-title>. <source xml:lang="en">Immunity</source>. <year>2003</year>;<volume>19</volume>:<fpage>583</fpage>‐<lpage>593</lpage>.<pub-id pub-id-type="pmid">14563322</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1074-7613(03)00263-2</pub-id></mixed-citation></ref><ref id="eci12949-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="eci12949-cit-0012">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bridger</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Structural analogues of AMD3100 mobilise haematopoietic progenitor cells from bone marrow in vivo according to their ability to inhibit CXCL12 binding to CXCR4 in vitro</article-title>. <source xml:lang="en">Br J Haematol</source>. <year>2006</year>;<volume>134</volume>:<fpage>326</fpage>‐<lpage>329</lpage>.<pub-id pub-id-type="pmid">16787495</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2141.2006.06181.x</pub-id></mixed-citation></ref><ref id="eci12949-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="eci12949-cit-0013">
+<string-name name-style="western">
+<surname>Eash</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Means</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Link</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>CXCR4 is a key regulator of neutrophil release from the bone marrow under basal and stress granulopoiesis conditions</article-title>. <source xml:lang="en">Blood</source>. <year>2009</year>;<volume>113</volume>:<fpage>4711</fpage>‐<lpage>4719</lpage>.<pub-id pub-id-type="pmid">19264920</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2008-09-177287</pub-id><pub-id pub-id-type="pmcid">PMC2680371</pub-id></mixed-citation></ref><ref id="eci12949-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="eci12949-cit-0014">
+<string-name name-style="western">
+<surname>Paredes‐Zúñiga</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morales</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muñoz‐Sánchez</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>CXCL12a/CXCR4b acts to retain neutrophils in caudal hematopoietic tissue and to antagonize recruitment to an injury site in the zebrafish larva</article-title>. <source xml:lang="en">Immunogenetics</source>. <year>2017</year>;<volume>69</volume>:<fpage>341</fpage>‐<lpage>349</lpage>.<pub-id pub-id-type="pmid">28220184</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00251-017-0975-9</pub-id></mixed-citation></ref><ref id="eci12949-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="eci12949-cit-0015">
+<string-name name-style="western">
+<surname>Hernandez</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorlin</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lukens</surname>
+<given-names>JN</given-names>
+</string-name>, et al. <article-title>Mutations in the chemokine receptor gene CXCR4 are associated with WHIM syndrome, a combined immunodeficiency disease</article-title>. <source xml:lang="en">Nat Genet</source>. <year>2003</year>;<volume>34</volume>:<fpage>70</fpage>‐<lpage>74</lpage>.<pub-id pub-id-type="pmid">12692554</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng1149</pub-id></mixed-citation></ref><ref id="eci12949-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="eci12949-cit-0016">
+<string-name name-style="western">
+<surname>Gulino</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moratto</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sozzani</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Altered leukocyte response to CXCL12 in patients with warts hypogammaglobulinemia, infections, myelokathexis (WHIM) syndrome</article-title>. <source xml:lang="en">Blood</source>. <year>2004</year>;<volume>104</volume>:<fpage>444</fpage>‐<lpage>452</lpage>.<pub-id pub-id-type="pmid">15026312</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2003-10-3532</pub-id></mixed-citation></ref><ref id="eci12949-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="eci12949-cit-0017">
+<string-name name-style="western">
+<surname>Hess</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ganser</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schnürch</surname>
+<given-names>HG</given-names>
+</string-name>, et al. <article-title>Myelokathexis treated with recombinant human granulocyte‐macrophage colony‐stimulating factor (rhGM‐CSF)</article-title>. <source xml:lang="en">Br J Haematol</source>. <year>1992</year>;<volume>80</volume>:<fpage>254</fpage>‐<lpage>256</lpage>.<pub-id pub-id-type="pmid">1550786</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2141.1992.tb08910.x</pub-id></mixed-citation></ref><ref id="eci12949-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="eci12949-cit-0018">
+<string-name name-style="western">
+<surname>Gulino</surname>
+<given-names>AV</given-names>
+</string-name>. <article-title>WHIM syndrome: a genetic disorder of leukocyte trafficking</article-title>. <source xml:lang="en">Curr Opin Allergy Clin Immunol</source>. <year>2003</year>;<volume>3</volume>:<fpage>443</fpage>‐<lpage>450</lpage>.<pub-id pub-id-type="pmid">14612668</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00130832-200312000-00005</pub-id></mixed-citation></ref><ref id="eci12949-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="eci12949-cit-0019">
+<string-name name-style="western">
+<surname>Dale</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolyard</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelley</surname>
+<given-names>ML</given-names>
+</string-name>, et al. <article-title>The CXCR4 antagonist plerixafor is a potential therapy for myelokathexis, WHIM syndrome</article-title>. <source xml:lang="en">Blood</source>. <year>2011</year>;<volume>118</volume>:<fpage>4963</fpage>‐<lpage>4966</lpage>.<pub-id pub-id-type="pmid">21835955</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2011-06-360586</pub-id><pub-id pub-id-type="pmcid">PMC3673761</pub-id></mixed-citation></ref><ref id="eci12949-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="eci12949-cit-0020">
+<string-name name-style="western">
+<surname>McDermott</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Velez</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>A phase 1 clinical trial of long‐term, low‐dose treatment of WHIM syndrome with the CXCR4 antagonist plerixafor</article-title>. <source xml:lang="en">Blood</source>. <year>2014</year>;<volume>123</volume>:<fpage>2308</fpage>‐<lpage>2316</lpage>.<pub-id pub-id-type="pmid">24523241</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2013-09-527226</pub-id><pub-id pub-id-type="pmcid">PMC3983611</pub-id></mixed-citation></ref><ref id="eci12949-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="eci12949-cit-0021">
+<string-name name-style="western">
+<surname>Dar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schajnovitz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lapid</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Rapid mobilization of hematopoietic progenitors by AMD3100 and catecholamines is mediated by CXCR4‐dependent SDF‐1 release from bone marrow stromal cells</article-title>. <source xml:lang="en">Leukemia</source>. <year>2011</year>;<volume>25</volume>:<fpage>1286</fpage>‐<lpage>1296</lpage>.<pub-id pub-id-type="pmid">21494253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/leu.2011.62</pub-id><pub-id pub-id-type="pmcid">PMC4175714</pub-id></mixed-citation></ref><ref id="eci12949-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="eci12949-cit-0022">
+<string-name name-style="western">
+<surname>Dar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goichberg</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinder</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Chemokine receptor CXCR4‐dependent internalization and resecretion of functional chemokine SDF‐1 by bone marrow endothelial and stromal cells</article-title>. <source xml:lang="en">Nat Immunol</source>. <year>2005</year>;<volume>6</volume>:<fpage>1038</fpage>‐<lpage>1046</lpage>.<pub-id pub-id-type="pmid">16170318</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ni1251</pub-id></mixed-citation></ref><ref id="eci12949-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="eci12949-cit-0023">
+<string-name name-style="western">
+<surname>Redpath</surname>
+<given-names>AN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>François</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonnet</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Two distinct CXCR4 antagonists mobilize progenitor cells in mice by different mechanisms</article-title>. <source xml:lang="en">Blood Adv</source>. <year>2017</year>;<volume>1</volume>:<fpage>1934</fpage>‐<lpage>1943</lpage>.<pub-id pub-id-type="pmid">29296840</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/bloodadvances.2017006064</pub-id><pub-id pub-id-type="pmcid">PMC5728142</pub-id></mixed-citation></ref><ref id="eci12949-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="eci12949-cit-0024">
+<string-name name-style="western">
+<surname>Kofuku</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshiura</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Structural basis of the interaction between chemokine stromal cell‐derived factor‐1/CXCL12 and its G‐protein‐coupled receptor CXCR4</article-title>. <source xml:lang="en">J Biol Chem</source>. <year>2009</year>;<volume>284</volume>:<fpage>35240</fpage>‐<lpage>35250</lpage>.<pub-id pub-id-type="pmid">19837984</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M109.024851</pub-id><pub-id pub-id-type="pmcid">PMC2787383</pub-id></mixed-citation></ref><ref id="eci12949-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="eci12949-cit-0025">
+<string-name name-style="western">
+<surname>Rosenkilde</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gerlach</surname>
+<given-names>LO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jakobsen</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skerlj</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bridger</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwartz</surname>
+<given-names>TW</given-names>
+</string-name>. <article-title>Molecular mechanism of AMD3100 antagonism in the CXCR4 receptor: transfer of binding site to the CXCR3 receptor</article-title>. <source xml:lang="en">J Biol Chem</source>. <year>2004</year>;<volume>279</volume>:<fpage>3033</fpage>‐<lpage>3041</lpage>.<pub-id pub-id-type="pmid">14585837</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M309546200</pub-id></mixed-citation></ref><ref id="eci12949-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="eci12949-cit-0026">
+<string-name name-style="western">
+<surname>Murakami</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumakura</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamazaki</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>The novel CXCR4 antagonist KRH‐3955 is an orally bioavailable and extremely potent inhibitor of human immunodeficiency virus type 1 infection: comparative studies with AMD3100</article-title>. <source xml:lang="en">Antimicrob Agents Chemother</source>. <year>2009</year>;<volume>53</volume>:<fpage>2940</fpage>‐<lpage>2948</lpage>.<pub-id pub-id-type="pmid">19451305</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AAC.01727-08</pub-id><pub-id pub-id-type="pmcid">PMC2704660</pub-id></mixed-citation></ref><ref id="eci12949-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="eci12949-cit-0027">
+<string-name name-style="western">
+<surname>Devi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew</surname>
+<given-names>WK</given-names>
+</string-name>, et al. <article-title>Neutrophil mobilization via plerixafor‐mediated CXCR4 inhibition arises from lung demargination and blockade of neutrophil homing to the bone marrow</article-title>. <source xml:lang="en">J Exp Med</source>. <year>2013</year>;<volume>210</volume>:<fpage>2321</fpage>‐<lpage>2336</lpage>.<pub-id pub-id-type="pmid">24081949</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.20130056</pub-id><pub-id pub-id-type="pmcid">PMC3804935</pub-id></mixed-citation></ref><ref id="eci12949-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="eci12949-cit-0028">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>CXCR4 antagonist AMD3100 redistributes leukocytes from primary immune organs to secondary immune organs, lung, and blood in mice</article-title>. <source xml:lang="en">Eur J Immunol</source>. <year>2015</year>;<volume>45</volume>:<fpage>1855</fpage>‐<lpage>1867</lpage>.<pub-id pub-id-type="pmid">25801950</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/eji.201445245</pub-id><pub-id pub-id-type="pmcid">PMC4461468</pub-id></mixed-citation></ref><ref id="eci12949-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="eci12949-cit-0029">
+<string-name name-style="western">
+<surname>Yipp</surname>
+<given-names>BG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lima</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>The lung is a host defense niche for immediate neutrophil‐mediated vascular protection</article-title>. <source xml:lang="en">Sci Immunol</source>. <year>2017</year>;<volume>2</volume>:<fpage>1</fpage>‐<lpage>13</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/sciimmunol.aam8929</pub-id><pub-id pub-id-type="pmcid">PMC5472445</pub-id><pub-id pub-id-type="pmid">28626833</pub-id></mixed-citation></ref><ref id="eci12949-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="eci12949-cit-0030">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hossain</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thanabalasuriar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunzer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meininger</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kubes</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Visualizing the function and fate of neutrophils in sterile injury and repair</article-title>. <source xml:lang="en">Science</source>. <year>2017</year>;<volume>358</volume>:<fpage>111</fpage>‐<lpage>116</lpage>.<pub-id pub-id-type="pmid">28983053</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aam9690</pub-id></mixed-citation></ref><ref id="eci12949-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="eci12949-cit-0031">
+<string-name name-style="western">
+<surname>Hargreaves</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hyman</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>TT</given-names>
+</string-name>, et al. <article-title>A coordinated change in chemokine responsiveness guides plasma cell movements</article-title>. <source xml:lang="en">J Exp Med</source>. <year>2001</year>;<volume>194</volume>:<fpage>45</fpage>‐<lpage>56</lpage>.<pub-id pub-id-type="pmid">11435471</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.194.1.45</pub-id><pub-id pub-id-type="pmcid">PMC2193440</pub-id></mixed-citation></ref><ref id="eci12949-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="eci12949-cit-0032">
+<string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>The bone marrow: a site of neutrophil clearance</article-title>. <source xml:lang="en">J Leukoc Biol</source>. <year>2010</year>;<volume>88</volume>:<fpage>241</fpage>‐<lpage>251</lpage>.<pub-id pub-id-type="pmid">20483920</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1189/jlb.0210112</pub-id></mixed-citation></ref><ref id="eci12949-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="eci12949-cit-0033">
+<string-name name-style="western">
+<surname>Nagase</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyamasu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamaguchi</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Cytokine‐mediated regulation of CXCR4 expression in human neutrophils</article-title>. <source xml:lang="en">J Leukoc Biol</source>. <year>2002</year>;<volume>71</volume>:<fpage>711</fpage>‐<lpage>717</lpage>.<pub-id pub-id-type="pmid">11927659</pub-id></mixed-citation></ref><ref id="eci12949-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="eci12949-cit-0034">
+<string-name name-style="western">
+<surname>Wolach</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Laan</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maianski</surname>
+<given-names>NA</given-names>
+</string-name>, et al. <article-title>Growth factors G‐CSF and GM‐CSF differentially preserve chemotaxis of neutrophils aging in vitro</article-title>. <source xml:lang="en">Exp Hematol</source>. <year>2007</year>;<volume>35</volume>:<fpage>541</fpage>‐<lpage>550</lpage>.<pub-id pub-id-type="pmid">17379064</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.exphem.2006.12.008</pub-id></mixed-citation></ref><ref id="eci12949-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="eci12949-cit-0035">
+<string-name name-style="western">
+<surname>Furze</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>The role of the bone marrow in neutrophil clearance under homeostatic conditions in the mouse</article-title>. <source xml:lang="en">FASEB J</source>. <year>2008</year>;<volume>22</volume>:<fpage>3111</fpage>‐<lpage>3119</lpage>.<pub-id pub-id-type="pmid">18509199</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.08-109876</pub-id><pub-id pub-id-type="pmcid">PMC2593561</pub-id></mixed-citation></ref><ref id="eci12949-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="eci12949-cit-0036">
+<string-name name-style="western">
+<surname>Casanova‐Acebes</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pitaval</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weiss</surname>
+<given-names>LA</given-names>
+</string-name>, et al. <article-title>Rhythmic modulation of the hematopoietic niche through neutrophil clearance</article-title>. <source xml:lang="en">Cell</source>. <year>2013</year>;<volume>153</volume>:<fpage>1025</fpage>‐<lpage>1035</lpage>.<pub-id pub-id-type="pmid">23706740</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2013.04.040</pub-id><pub-id pub-id-type="pmcid">PMC4128329</pub-id></mixed-citation></ref><ref id="eci12949-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="eci12949-cit-0037">
+<string-name name-style="western">
+<surname>Katayama</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Battista</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kao</surname>
+<given-names>WM</given-names>
+</string-name>, et al. <article-title>Signals from the sympathetic nervous system regulate hematopoietic stem cell egress from bone marrow</article-title>. <source xml:lang="en">Cell</source>. <year>2006</year>;<volume>124</volume>:<fpage>407</fpage>‐<lpage>421</lpage>.<pub-id pub-id-type="pmid">16439213</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2005.10.041</pub-id></mixed-citation></ref><ref id="eci12949-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="eci12949-cit-0038">
+<string-name name-style="western">
+<surname>Burdon</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Migration across the sinusoidal endothelium regulates neutrophil mobilization in response to ELR + CXC chemokines</article-title>. <source xml:lang="en">Br J Haematol</source>. <year>2008</year>;<volume>142</volume>:<fpage>100</fpage>‐<lpage>108</lpage>.<pub-id pub-id-type="pmid">18477053</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2141.2008.07018.x</pub-id></mixed-citation></ref><ref id="eci12949-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="eci12949-cit-0039">
+<string-name name-style="western">
+<surname>De Filippo</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dudeck</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hasenberg</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Mast cell and macrophage chemokines CXCL1/CXCL2 control the early stage of neutrophil recruitment during tissue inflammation</article-title>. <source xml:lang="en">Blood</source>. <year>2013</year>;<volume>121</volume>:<fpage>4930</fpage>‐<lpage>4937</lpage>.<pub-id pub-id-type="pmid">23645836</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2013-02-486217</pub-id></mixed-citation></ref><ref id="eci12949-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="eci12949-cit-0040">
+<string-name name-style="western">
+<surname>Strydom</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Regulation of circulating neutrophil numbers under homeostasis and in disease</article-title>. <source xml:lang="en">J Innate Immun</source>. <year>2013</year>;<volume>5</volume>:<fpage>304</fpage>‐<lpage>314</lpage>.<pub-id pub-id-type="pmid">23571274</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000350282</pub-id><pub-id pub-id-type="pmcid">PMC6741587</pub-id></mixed-citation></ref><ref id="eci12949-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="eci12949-cit-0041">
+<string-name name-style="western">
+<surname>Wengner</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pitchford</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furze</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rankin</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>The coordinated action of G‐CSF and ELR + CXC chemokines in neutrophil mobilization during acute inflammation</article-title>. <source xml:lang="en">Blood</source>. <year>2008</year>;<volume>111</volume>:<fpage>42</fpage>‐<lpage>49</lpage>.<pub-id pub-id-type="pmid">17928531</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2007-07-099648</pub-id><pub-id pub-id-type="pmcid">PMC2575836</pub-id></mixed-citation></ref><ref id="eci12949-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="eci12949-cit-0042">
+<string-name name-style="western">
+<surname>De Filippo</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neill</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mathies</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>A new protective role for S100A9 in regulation of neutrophil recruitment during invasive pneumococcal pneumonia</article-title>. <source xml:lang="en">FASEB J</source>. <year>2014</year>;<volume>28</volume>:<fpage>3600</fpage>‐<lpage>3608</lpage>.<pub-id pub-id-type="pmid">24776746</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.13-247460</pub-id></mixed-citation></ref><ref id="eci12949-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="eci12949-cit-0043">
+<string-name name-style="western">
+<surname>Eash</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greenbaum</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gopalan</surname>
+<given-names>PK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Link</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>CXCR2 and CXCR4 antagonistically regulate neutrophil trafficking from murine bone marrow</article-title>. <source xml:lang="en">J Clin Invest</source>. <year>2010</year>;<volume>120</volume>:<fpage>2423</fpage>‐<lpage>2431</lpage>.<pub-id pub-id-type="pmid">20516641</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI41649</pub-id><pub-id pub-id-type="pmcid">PMC2898597</pub-id></mixed-citation></ref><ref id="eci12949-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="eci12949-cit-0044">
+<string-name name-style="western">
+<surname>Köhler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Filippo</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hasenberg</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>G‐CSF‐mediated thrombopoietin release triggers neutrophil motility and mobilization from bone marrow via induction of Cxcr2 ligands</article-title>. <source xml:lang="en">Blood</source>. <year>2011</year>;<volume>117</volume>:<fpage>4349</fpage>‐<lpage>4357</lpage>.<pub-id pub-id-type="pmid">21224471</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2010-09-308387</pub-id><pub-id pub-id-type="pmcid">PMC3087483</pub-id></mixed-citation></ref><ref id="eci12949-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="eci12949-cit-0045">
+<string-name name-style="western">
+<surname>Yamada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kubo</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>The increase in surface CXCR4 expression on lung extravascular neutrophils and its effects on neutrophils during endotoxin‐induced lung injury</article-title>. <source xml:lang="en">Cell Mol Immunol</source>. <year>2011</year>;<volume>8</volume>:<fpage>305</fpage>‐<lpage>314</lpage>.<pub-id pub-id-type="pmid">21460863</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/cmi.2011.8</pub-id><pub-id pub-id-type="pmcid">PMC4002449</pub-id></mixed-citation></ref><ref id="eci12949-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="eci12949-cit-0046">
+<string-name name-style="western">
+<surname>Uhl</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vadlau</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuchtriegel</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Aged neutrophils contribute to the first line of defense in the acute inflammatory response</article-title>. <source xml:lang="en">Blood</source>. <year>2016</year>;<volume>128</volume>:<fpage>2327</fpage>‐<lpage>2337</lpage>.<pub-id pub-id-type="pmid">27609642</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2016-05-718999</pub-id><pub-id pub-id-type="pmcid">PMC5122310</pub-id></mixed-citation></ref><ref id="eci12949-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="eci12949-cit-0047">
+<string-name name-style="western">
+<surname>Tsung</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tohme</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Billiar</surname>
+<given-names>TR</given-names>
+</string-name>. <article-title>High‐mobility group box‐1 in sterile inflammation</article-title>. <source xml:lang="en">J Intern Med</source>. <year>2014</year>;<volume>276</volume>:<fpage>425</fpage>‐<lpage>443</lpage>.<pub-id pub-id-type="pmid">24935761</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/joim.12276</pub-id></mixed-citation></ref><ref id="eci12949-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="eci12949-cit-0048">
+<string-name name-style="western">
+<surname>Schiraldi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raucci</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muñoz</surname>
+<given-names>LM</given-names>
+</string-name>, et al. <article-title>HMGB1 promotes recruitment of inflammatory cells to damaged tissues by forming a complex with CXCL12 and signaling via CXCR4</article-title>. <source xml:lang="en">J Exp Med</source>. <year>2012</year>;<volume>209</volume>:<fpage>551</fpage>‐<lpage>563</lpage>.<pub-id pub-id-type="pmid">22370717</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.20111739</pub-id><pub-id pub-id-type="pmcid">PMC3302219</pub-id></mixed-citation></ref><ref id="eci12949-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="eci12949-cit-0049">
+<string-name name-style="western">
+<surname>Huebener</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pradere</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernandez</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>The HMGB1/RAGE axis triggers neutrophil‐mediated injury amplification following necrosis</article-title>. <source xml:lang="en">J Clin Invest</source>. <year>2015</year>;<volume>125</volume>:<fpage>539</fpage>‐<lpage>550</lpage>.<pub-id pub-id-type="pmid">25562324</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI76887</pub-id><pub-id pub-id-type="pmcid">PMC4319429</pub-id><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="expression-of-concern" ext-link-type="pmc" xlink:href="PMC6436855"/></mixed-citation></ref><ref id="eci12949-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="eci12949-cit-0050">
+<string-name name-style="western">
+<surname>Zirafi</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ständker</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Discovery and characterization of an endogenous CXCR4 antagonist</article-title>. <source xml:lang="en">Cell Rep</source>. <year>2015</year>;<volume>11</volume>:<fpage>737</fpage>‐<lpage>747</lpage>.<pub-id pub-id-type="pmid">25921529</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.celrep.2015.03.061</pub-id></mixed-citation></ref></ref-list></back></article>

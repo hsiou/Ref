@@ -1,0 +1,467 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.celrep.2021.109160\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "34038722",
+        "source": "MED",
+        "pmid": "34038722",
+        "pmcid": "PMC8182757",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC8182757"
+          ]
+        },
+        "doi": "10.1016/j.celrep.2021.109160",
+        "title": "Suppressive neutrophils require PIM1 for metabolic fitness and survival during chronic viral infection.",
+        "authorString": "Volberding PJ, Xin G, Kasmani MY, Khatun A, Brown AK, Nguyen C, Stancill JS, Martinez E, Corbett JA, Cui W.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Volberding PJ",
+              "lastName": "Volberding",
+              "firstName": "Peter J",
+              "initials": "PJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xin G",
+              "lastName": "Xin",
+              "firstName": "Gang",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbial Infection and Immunity, The Ohio State University College of Medicine, 370 W. 9(th) Ave., Columbus, OH 43210, USA; Pelotonia Institute for Immuno-Oncology, The James Comprehensive Cancer Center, The Ohio State University, 460 W. 10(th) Ave., Columbus, OH 43210, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kasmani MY",
+              "lastName": "Kasmani",
+              "firstName": "Moujtaba Y",
+              "initials": "MY",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5753-5335"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Khatun A",
+              "lastName": "Khatun",
+              "firstName": "Achia",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brown AK",
+              "lastName": "Brown",
+              "firstName": "Ashley K",
+              "initials": "AK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1320-9327"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nguyen C",
+              "lastName": "Nguyen",
+              "firstName": "Christine",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5750-8134"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Stancill JS",
+              "lastName": "Stancill",
+              "firstName": "Jennifer S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1612-4695"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Martinez E",
+              "lastName": "Martinez",
+              "firstName": "Eli",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8954-9590"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Corbett JA",
+              "lastName": "Corbett",
+              "firstName": "John A",
+              "initials": "JA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cui W",
+              "lastName": "Cui",
+              "firstName": "Weiguo",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1562-9218"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA. Electronic address: wecui@mcw.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8954-9590"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1320-9327"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1612-4695"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5750-8134"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5753-5335"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1562-9218"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "35",
+          "journalIssueId": 3175976,
+          "dateOfPublication": "2021 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2021,
+          "journal": {
+            "medlineAbbreviation": "Cell Rep",
+            "title": "Cell reports",
+            "essn": "2211-1247",
+            "issn": "2211-1247",
+            "isoabbreviation": "Cell Rep",
+            "nlmid": "101573691"
+          },
+          "printPublicationDate": "2021-05-01"
+        },
+        "pubYear": "2021",
+        "pageInfo": "109160",
+        "abstractText": "The immune response to a chronic viral infection is uniquely tailored to balance viral control and immunopathology. The role of myeloid cells in shaping the response to chronic viral infection, however, is poorly understood. We perform single-cell RNA sequencing of myeloid cells during acute and chronic lymphocytic choriomeningitis virus (LCMV) infection to address this question. Our analysis identifies a cluster of suppressive neutrophils that is enriched in chronic infection. Furthermore, suppressive neutrophils highly express the gene encoding Proviral integration site for Moloney murine leukemia virus-1 (PIM1), a kinase known to promote mitochondrial fitness and cell survival. Pharmacological inhibition of PIM1 selectively diminishes suppressive neutrophil-mediated immunosuppression without affecting the function of monocytic myeloid-derived suppressor cells (M-MDSCs). Decreased accumulation of suppressive neutrophils leads to increased CD8 T cell function and viral control. Mechanistically, PIM kinase activity is required for maintaining fused mitochondrial networks in suppressive neutrophils, but not in M-MDSCs, and loss of PIM kinase function causes increased suppressive neutrophil apoptosis.",
+        "affiliation": "Versiti Blood Research Institute, 8727 West Watertown Plank Rd., Milwaukee, WI 53213, USA; Department of Microbiology and Immunology, Medical College of Wisconsin, 8701 West Watertown Plank Rd., Milwaukee, WI 53226, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "T32 HL134643",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "F30 DK132807",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI044458",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL153397",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "F30 DK127526",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "R01 DK052194",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "T32 GM080202",
+              "orderIn": 0
+            },
+            {
+              "agency": "American Cancer Society",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI148403",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI125741",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Virus Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chronic Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proto-Oncogene Proteins c-pim-1",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Metabolism",
+            "Mitochondrial Dynamics",
+            "T Cell Function",
+            "Lcmv",
+            "Pmn-mdsc",
+            "Chronic Viral Infection",
+            "Pim1",
+            "Single-cell Rna Sequencing",
+            "Suppressive Neutrophil"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Proto-Oncogene Proteins c-pim-1",
+              "registryNumber": "EC 2.7.11.1"
+            },
+            {
+              "name": "PIM1 protein, human",
+              "registryNumber": "EC 2.7.11.1"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.celrep.2021.109160"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8182757"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8182757?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 24,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS1708603",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo",
+            "gen",
+            "cellosaurus"
+          ]
+        },
+        "dateOfCompletion": "2022-02-10",
+        "dateOfCreation": "2021-05-26",
+        "dateOfRevision": "2024-02-07",
+        "firstPublicationDate": "2021-05-01",
+        "firstIndexDate": "2021-05-28",
+        "fullTextReceivedDate": "2025-02-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

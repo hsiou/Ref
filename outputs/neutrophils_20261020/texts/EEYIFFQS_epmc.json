@@ -1,0 +1,241 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41590-024-02006-5\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39567761",
+        "source": "MED",
+        "pmid": "39567761",
+        "doi": "10.1038/s41590-024-02006-5",
+        "title": "The diverse roles of neutrophils from protection to pathogenesis.",
+        "authorString": "Herro R, Grimes HL.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Herro R",
+              "lastName": "Herro",
+              "firstName": "Rana",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7456-5328"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Immunobiology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA. rana.herro@cchmc.org."
+                  },
+                  {
+                    "affiliation": "Department of Pediatrics, University of Cincinnati, Cincinnati, OH, USA. rana.herro@cchmc.org."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Grimes HL",
+              "lastName": "Grimes",
+              "firstName": "H Leighton",
+              "initials": "HL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8162-6758"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Immunobiology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA. lee.grimes@cchmc.org."
+                  },
+                  {
+                    "affiliation": "Department of Pediatrics, University of Cincinnati, Cincinnati, OH, USA. lee.grimes@cchmc.org."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7456-5328"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8162-6758"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "12",
+          "volume": "25",
+          "journalIssueId": 3859909,
+          "dateOfPublication": "2024 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Nat Immunol",
+            "title": "Nature immunology",
+            "essn": "1529-2916",
+            "issn": "1529-2908",
+            "isoabbreviation": "Nat Immunol",
+            "nlmid": "100941354"
+          },
+          "printPublicationDate": "2024-12-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "2209-2219",
+        "abstractText": "Neutrophil granulocytes are the most abundant leukocytes in the blood and constitute a critical arm of innate immunity. They are generated in the bone marrow, and under homeostatic conditions enter the bloodstream to patrol tissues and scout for potential pathogens that they quickly destroy through phagocytosis, intracellular degradation, release of granules and formation of extracellular traps. Thus, neutrophils are important effector cells involved in antibacterial defense. However, neutrophils can also be pathogenic. Emerging data suggest they have critical functions related to tissue repair and fibrosis. Moreover, similarly to other innate immune cells, neutrophil cell states are affected by their microenvironment. Notably, this includes tumors that co-opt neutrophils. Neutrophils can undergo transcriptional and epigenetic reprogramming, thus causing or modulating inflammation and injury. It is also possible that distinct neutrophil subsets are generated with designated functions in the bone marrow. Understanding neutrophil plasticity and alternative cell states will help resolve their contradictive roles. This Review summarizes the most recent key findings surrounding protective versus pathogenic functions of neutrophils; elaborating on phenotype-specific subsets of neutrophils and their involvement in homeostasis and disease.",
+        "affiliation": "Division of Immunobiology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA. rana.herro@cchmc.org.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "U.S. Department of Health &amp; Human Services | NIH | National Heart, Lung, and Blood Institute",
+              "grantId": "R01HL122661",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI177359",
+              "orderIn": 0
+            },
+            {
+              "agency": "Division of Intramural Research, National Institute of Allergy and Infectious Diseases",
+              "grantId": "R01AI177359",
+              "orderIn": 0
+            },
+            {
+              "agency": "U.S. Department of Health & Human Services | NIH | National Heart, Lung, and Blood Institute (NHLBI)",
+              "grantId": "R01HL122661",
+              "orderIn": 0
+            },
+            {
+              "agency": "Division of Intramural Research, National Institute of Allergy and Infectious Diseases (Division of Intramural Research of the NIAID)",
+              "grantId": "R01AI177359",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Homeostasis"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Immunity, Innate"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41590-024-02006-5"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 120,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-11-26",
+        "dateOfCreation": "2024-11-20",
+        "dateOfRevision": "2026-10-10",
+        "electronicPublicationDate": "2024-11-20",
+        "firstPublicationDate": "2024-11-20",
+        "firstIndexDate": "2024-11-21",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.kint.2026.01.024\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41724376",
+        "source": "MED",
+        "pmid": "41724376",
+        "doi": "10.1016/j.kint.2026.01.024",
+        "title": "The splenic norepinephrine-β2-adrenergic receptor axis aggravates sepsis-associated acute kidney injury via neutrophil-mediated immunosuppression.",
+        "authorString": "Ma S, Hu X, Deng B, Wan Y, Meng W, Wu Z, Liu J, Li X, Shao L, Yang X, Ding F, Lin Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ma S",
+              "lastName": "Ma",
+              "firstName": "Shuai",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Nephrology, Shanghai Ninth People's Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China; Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China. Electronic address: mashuai0777@qq.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hu X",
+              "lastName": "Hu",
+              "firstName": "Xiaoqian",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Infectious Diseases, Huashan Hospital, Fudan University, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Deng B",
+              "lastName": "Deng",
+              "firstName": "Bo",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Nephrology, Shanghai Ninth People's Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wan Y",
+              "lastName": "Wan",
+              "firstName": "Yaqi",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Meng W",
+              "lastName": "Meng",
+              "firstName": "Wenchang",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu Z",
+              "lastName": "Wu",
+              "firstName": "Zhihao",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu J",
+              "lastName": "Liu",
+              "firstName": "Juan",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Research Center, Longhua Hospital, Shanghai University of Traditional Chinese Medicine, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li X",
+              "lastName": "Li",
+              "firstName": "Xuezhu",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Nephrology, Shanghai Ninth People's Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shao L",
+              "lastName": "Shao",
+              "firstName": "Lingyun",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Infectious Diseases, Huashan Hospital, Fudan University, Shanghai, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yang X",
+              "lastName": "Yang",
+              "firstName": "Xuguang",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Research Center, Longhua Hospital, Shanghai University of Traditional Chinese Medicine, Shanghai, China. Electronic address: xuguangyang11@fudan.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ding F",
+              "lastName": "Ding",
+              "firstName": "Feng",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Nephrology, Shanghai Ninth People's Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China. Electronic address: dingfeng@sjtu.edu.cn."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lin Y",
+              "lastName": "Lin",
+              "firstName": "Yuli",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8779-2471"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China. Electronic address: yulilin@fudan.edu.cn."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8779-2471"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "109",
+          "journalIssueId": 4200314,
+          "dateOfPublication": "2026 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Kidney Int",
+            "title": "Kidney international",
+            "essn": "1523-1755",
+            "issn": "0085-2538",
+            "nlmid": "0323470",
+            "isoabbreviation": "Kidney Int"
+          },
+          "printPublicationDate": "2026-06-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "1188-1203",
+        "abstractText": "<h4>Introduction</h4>Sepsis-associated acute kidney injury (SA-AKI) is frequently complicated by immune paralysis and kidney infection. Despite the spleen's critical immunological role, the neural mechanisms regulating the splenic immune responses during SA-AKI remain unclear.<h4>Methods</h4>To examine this, we used splenic denervation, continuous intrasplenic infusion, single-cell sequencing and neutrophil-specific β<sub>2-</sub>adrenergic receptor Adrb2 knockout mice to define the role of the splenic norepinephrine-β2-adrenergic receptor (NE/β2-AR) axis in SA-AKI.<h4>Results</h4>Our findings indicate that pre-emptive splenic denervation in mice mitigates sepsis-induced kidney injury, whereas local intrasplenic norepinephrine infusion exacerbates kidney damage in a cecal ligation/puncture (CLP) mouse model. Targeted blockade of splenic β2-adrenergic receptor (β2-AR) signaling enhances survival and attenuates kidney damage in CLP mice. Local splenic depletion of neutrophil and neutrophil-specific conditional knockout of Adrb2 demonstrate that NE/β2-AR signaling influences splenic neutrophils, thereby driving the progression of acute sepsis. Mechanistic investigations reveal that splenic NE/β2-AR signaling enhances neutrophil prostaglandin E<sub>2</sub> synthesis via the cAMP-response element binding protein pathway, thereby suppressing T helper 1 cell activation, increasing local bacterial infections, and aggravating SA-AKI.<h4>Conclusions</h4>These findings clarify the role of splenic NE/β2-AR signaling in modulating neutrophil-mediated immunosuppression, thereby driving sepsis progression and aggravating kidney damage.",
+        "affiliation": "Department of Nephrology, Shanghai Ninth People's Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China; Department of Immunology of School of Basic Medical Sciences, Shanghai Medical College, Fudan University, Shanghai, China; Center for Medical Research and Innovation of Shanghai Pudong Hospital, Shanghai Medical College, Fudan University, Shanghai, China. Electronic address: mashuai0777@qq.com.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "81972627",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82200747",
+              "orderIn": 0
+            },
+            {
+              "agency": "Shanghai Lingjun Program",
+              "grantId": "20YF1423400",
+              "orderIn": 0
+            },
+            {
+              "agency": "Shanghai Rising-Star Program",
+              "grantId": "23QA1401600",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82271800",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82471775",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82372802",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82200748",
+              "orderIn": 0
+            },
+            {
+              "agency": "Shanghai Rising-Star Program",
+              "grantId": "23ZR1413000",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82070789",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82470712",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Kidney",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Spleen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IR",
+                    "qualifierName": "innervation"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Inbred C57BL"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sepsis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CO",
+                    "qualifierName": "complications"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Norepinephrine",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "AD",
+                    "qualifierName": "administration & dosage"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Dinoprostone",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Receptors, Adrenergic, beta-2",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immune Tolerance"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Acute Kidney Injury",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ET",
+                    "qualifierName": "etiology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Sepsis",
+            "Acute Kidney Injury",
+            "Β(2)-adrenergic Receptor",
+            "Immune Paralysis",
+            "Splenic Neutrophil"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Receptors, Adrenergic, beta-2",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Norepinephrine",
+              "registryNumber": "X4W3ENH1CV"
+            },
+            {
+              "name": "Dinoprostone",
+              "registryNumber": "K7Q1JQR04M"
+            },
+            {
+              "name": "ADRB2 protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.kint.2026.01.024"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 1,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-07-08",
+        "dateOfCreation": "2026-02-22",
+        "dateOfRevision": "2026-09-25",
+        "electronicPublicationDate": "2026-02-20",
+        "firstPublicationDate": "2026-02-20",
+        "firstIndexDate": "2026-02-23",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

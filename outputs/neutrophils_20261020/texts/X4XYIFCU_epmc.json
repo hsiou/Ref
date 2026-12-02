@@ -1,0 +1,511 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.7150/thno.93812\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38646647",
+        "source": "MED",
+        "pmid": "38646647",
+        "pmcid": "PMC11024851",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11024851"
+          ]
+        },
+        "doi": "10.7150/thno.93812",
+        "title": "Siglec-F&lt;sup&gt;+&lt;/sup&gt; neutrophils in the spleen induce immunosuppression following acute infection.",
+        "authorString": "Liao C, Luo S, Liu X, Zhang L, Xie P, Zhou W, Lu Y, Zhong H, Zhang X, Xiong Z, Huang X, Mo G, Ma D, Tang J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Liao C",
+              "lastName": "Liao",
+              "firstName": "Chaoxiong",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Luo S",
+              "lastName": "Luo",
+              "firstName": "Shuhua",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu X",
+              "lastName": "Liu",
+              "firstName": "Xiaolei",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang L",
+              "lastName": "Zhang",
+              "firstName": "Lina",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xie P",
+              "lastName": "Xie",
+              "firstName": "Pengyun",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou W",
+              "lastName": "Zhou",
+              "firstName": "Wending",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu Y",
+              "lastName": "Lu",
+              "firstName": "Yue",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhong H",
+              "lastName": "Zhong",
+              "firstName": "Hanhui",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang X",
+              "lastName": "Zhang",
+              "firstName": "Xuedi",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xiong Z",
+              "lastName": "Xiong",
+              "firstName": "Ziying",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huang X",
+              "lastName": "Huang",
+              "firstName": "Xiao",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  },
+                  {
+                    "affiliation": "Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mo G",
+              "lastName": "Mo",
+              "firstName": "Guixi",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ma D",
+              "lastName": "Ma",
+              "firstName": "Daqing",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Anaesthetics, Pain Medicine and Intensive Care, Department of Surgery and Cancer, Faculty of Medicine, Imperial College London, Chelsea and Westminster Hospital, London, UK."
+                  },
+                  {
+                    "affiliation": "Children's hospital, Zhejiang University School of Medicine, National Clinical Research Center for Child Health, Hangzhou, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tang J",
+              "lastName": "Tang",
+              "firstName": "Jing",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "14",
+          "journalIssueId": 3759387,
+          "dateOfPublication": "2024 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Theranostics",
+            "title": "Theranostics",
+            "essn": "1838-7640",
+            "issn": "1838-7640",
+            "isoabbreviation": "Theranostics",
+            "nlmid": "101552395"
+          },
+          "printPublicationDate": "2024-01-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "2589-2604",
+        "abstractText": "<b>Background:</b> The mechanisms underlying the increased mortality of secondary infections during the immunosuppressive phase of sepsis remain elusive. <b>Objectives:</b> We sought to investigate the role of Siglec-F<sup>+</sup> neutrophils on splenic T lymphocytes in the immunosuppressed phase of sepsis and on secondary infection in PICS mice, and to elucidate the underlying mechanisms. <b>Methods:</b> We established a mouse model of sepsis-induced immunosuppression followed by secondary infection with LPS or <i>E. coli.</i> The main manifestation of immunosuppression is the functional exhaustion of splenic T lymphocytes. Treg depletion reagent Anti-IL-2, IL-10 blocker Anti-IL-10R, macrophage depletion reagent Liposomes, neutrophil depletion reagent Anti-Ly6G, neutrophil migration inhibitor SB225002, Siglec-F depletion reagent Anti-Siglec-F are all used on PICS mice. The function of neutrophil subsets was investigated by adoptive transplantation and the experiments in vitro. <b>Results:</b> Compared to other organs, we observed a significant reduction in pro-inflammatory cytokines in the spleen, accompanied by a marked increase in IL-10 production, primarily by infiltrating neutrophils. These infiltrating neutrophils in the spleen during the immunosuppressive phase of sepsis undergo phenotypic change in the local microenvironment, exhibiting high expression of neutrophil biomarkers such as Siglec-F, Ly6G, and Siglec-E. Depletion of neutrophils or specifically targeting Siglec-F leads to enhance the function of T lymphocytes and a notable improvement in the survival of mice with secondary infections. <b>Conclusions:</b> We identified Siglec-F<sup>+</sup> neutrophils as the primary producers of IL-10, which significantly contributed to T lymphocyte suppression represents a novel finding with potential therapeutic implications.",
+        "affiliation": "Department of Anesthesiology, Affiliated hospital of Guangdong Medical University, Zhanjiang 524000, Guangdong, China.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Spleen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Escherichia coli Infections",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sepsis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Interleukin-10",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cytokines",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "T-Lymphocytes, Regulatory",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sialic Acid Binding Immunoglobulin-like Lectins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunosuppression Therapy"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "T lymphocytes",
+            "Neutrophils",
+            "Sepsis",
+            "IL-10",
+            "immunosuppression",
+            "Siglec-f",
+            "Secondary Challenge"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Cytokines",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Interleukin-10",
+              "registryNumber": "130068-27-8"
+            },
+            {
+              "name": "Sialic Acid Binding Immunoglobulin-like Lectins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Siglecf protein, mouse",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.7150/thno.93812"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11024851"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11024851?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 26,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo",
+            "uniprot",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2024-04-23",
+        "dateOfCreation": "2024-04-22",
+        "dateOfRevision": "2025-06-05",
+        "electronicPublicationDate": "2024-04-08",
+        "firstPublicationDate": "2024-04-08",
+        "firstIndexDate": "2024-04-22",
+        "fullTextReceivedDate": "2024-04-22",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

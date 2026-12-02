@@ -1,0 +1,278 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41577-025-01237-3\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41233535",
+        "source": "MED",
+        "pmid": "41233535",
+        "doi": "10.1038/s41577-025-01237-3",
+        "title": "Shaping neutrophil morphology and function: the importance of a segmented nucleus.",
+        "authorString": "van Grinsven E, Mukherjee AK, Udalova IA.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "van Grinsven E",
+              "lastName": "van Grinsven",
+              "firstName": "Erinke",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kennedy Institute of Rheumatology, University of Oxford, Oxford, UK. erinke.vangrinsven@kennedy.ox.ac.uk."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mukherjee AK",
+              "lastName": "Mukherjee",
+              "firstName": "Ananda Kishore",
+              "initials": "AK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3082-6749"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kennedy Institute of Rheumatology, University of Oxford, Oxford, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Udalova IA",
+              "lastName": "Udalova",
+              "firstName": "Irina A",
+              "initials": "IA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6716-2528"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kennedy Institute of Rheumatology, University of Oxford, Oxford, UK. irina.udalova@kennedy.ox.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3082-6749"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6716-2528"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "26",
+          "journalIssueId": 4168024,
+          "dateOfPublication": "2026 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Nat Rev Immunol",
+            "title": "Nature reviews. Immunology",
+            "essn": "1474-1741",
+            "issn": "1474-1733",
+            "nlmid": "101124169",
+            "isoabbreviation": "Nat Rev Immunol"
+          },
+          "printPublicationDate": "2026-04-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "269-283",
+        "abstractText": "Since the discovery of the segmented shape of the neutrophil nucleus, scientists have pondered its physiological relevance. Yet, to this day, neither the functional relevance nor the molecular mechanisms underlying the segmentation of the neutrophil nucleus are fully understood. Some experimental evidence supports a role of nuclear segmentation in efficient neutrophil migration but its impact on key neutrophil functions, such as phagocytosis, degranulation or production of reactive oxygen species, remains unclear. Nonetheless, the role of nuclear shape in remodelling chromatin and regulating gene expression has high potential for biological and translational relevance. This Review aims to compile and connect the current studies on the neutrophil nucleus, while also discussing studies in other cell types that could inform us about the relevance or mechanisms of nuclear segmentation.",
+        "affiliation": "Kennedy Institute of Rheumatology, University of Oxford, Oxford, UK. erinke.vangrinsven@kennedy.ox.ac.uk.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CY",
+                    "qualifierName": "cytology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Nucleus",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reactive Oxygen Species",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Movement"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phagocytosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Degranulation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Nucleus Shape"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Reactive Oxygen Species",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41577-025-01237-3"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "42426423",
+              "reference": "Nat Rev Immunol. 2026 Aug;26(8):627. doi: 10.1038/s41577-026-01339-6.",
+              "type": "Erratum in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 10,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-04-01",
+        "dateOfCreation": "2025-11-13",
+        "dateOfRevision": "2026-10-10",
+        "electronicPublicationDate": "2025-11-13",
+        "firstPublicationDate": "2025-11-13",
+        "firstIndexDate": "2025-11-14",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

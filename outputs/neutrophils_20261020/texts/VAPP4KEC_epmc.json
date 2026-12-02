@@ -1,0 +1,269 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1007/s12026-018-8988-5\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "29508205",
+        "source": "MED",
+        "pmid": "29508205",
+        "doi": "10.1007/s12026-018-8988-5",
+        "title": "Phagocytosis and oxycytosis: two arms of human innate immunity.",
+        "authorString": "Minasyan H.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Minasyan H",
+              "lastName": "Minasyan",
+              "firstName": "Hayk",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8252-7927"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": ", Yerevan, Armenia. haykminasyan@rambler.ru."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8252-7927"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "66",
+          "journalIssueId": 2673008,
+          "dateOfPublication": "2018 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Immunol Res",
+            "title": "Immunologic research",
+            "essn": "1559-0755",
+            "issn": "0257-277X",
+            "isoabbreviation": "Immunol Res",
+            "nlmid": "8611087"
+          },
+          "printPublicationDate": "2018-04-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "271-280",
+        "abstractText": "Human innate immunity operates in two compartments: extravascular (the tissues) and intravascular (the bloodstream). Physical conditions (fluid dynamics) in the compartments are different and, as a result, bactericidal mechanisms and involved cells are different as well. In relatively static media (the tissues, lymph nodes), bacteria are killed by phagocytes; in dynamic media (the bloodstream), bacteria are killed by erythrocytes. In the tissues and lymph nodes, resident macrophages and transmigrated from blood leukocytes (neutrophils and monocytes) recognize, engulf, kill, and digest bacteria; the clearance of the bloodstream from bacteria is performed by oxycytosis: erythrocytes catch bacteria by electric charge attraction and kill them by the oxygen released from oxyhemoglobin. Killed by erythrocytes, bacteria are decomposed and digested in the liver and the spleen. Phagocytosis by leukocytes in the tissues and oxycytosis by erythrocytes in the bloodstream are the main bactericidal mechanisms of human innate immunity.",
+        "affiliation": ", Yerevan, Armenia. haykminasyan@rambler.ru.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Liver",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Spleen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Erythrocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phagocytes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Bacteria",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Bacterial Infections",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Oxygen",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Oxyhemoglobins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phagocytosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Phagocytosis",
+            "bacteremia",
+            "innate immunity",
+            "Oxycytosis"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Oxyhemoglobins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Oxygen",
+              "registryNumber": "S88TT14065"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1007/s12026-018-8988-5"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 39,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-01-31",
+        "dateOfCreation": "2018-03-07",
+        "dateOfRevision": "2019-01-31",
+        "firstPublicationDate": "2018-04-01",
+        "firstIndexDate": "2018-03-07",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

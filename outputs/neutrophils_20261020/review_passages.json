@@ -1,0 +1,138 @@
+[
+  {
+    "key": "GYW3KHNC",
+    "source": "GYW3KHNC_fulltext.txt",
+    "passages": [
+      {
+        "position": 2482,
+        "text": "y indicating a new, specific population of cells with a characteristic antigen coat. Considering the wide range of neutrophil activities, it seems reasonable to look for subpopulations of these cells. First Reports on Neutrophil Subpopulations The search for neutrophil heterogeneity started in 1970–1980s. At the time research was focused on evaluating the functional differences of neutrophils, their density, and the biosynthesis of proteins/RNA (ribonucleic acid) (Broxmeyer et al. 1980; Harvath and Leonard 1982; Klempner and Gallin 1978; Pember et al. 1983; Ramsey 1972; Seligmann et al. 1981). It was found that different group"
+      },
+      {
+        "position": 3606,
+        "text": "ls which differed in MPO expression as well as size (to be published). The use of monoclonal antibodies made it possible to confirm the hypothesis about the existence of subpopulations of neutrophil granulocytes. This was shown by detecting a 5% population of neutrophils without the CALLA/CD10 antigen (common acute lymphoblastic leukaemia antigen) (Clement et al. 1983; McCormack et al. 1987). Other studies found that intravenous administration of endotoxins recruits only a “specific” population of blood marrow neutrophils (Brown et al. 1989). A little later, a hyperreactive subpopulation of neutrophils was identified in patien"
+      }
+    ]
+  },
+  {
+    "key": "9SXFLEE5",
+    "source": "9SXFLEE5_7I4QC4RU_local.txt",
+    "passages": [
+      {
+        "position": 5902,
+        "text": "rs with distinct gene and transcription factor signatures11. Complementary to these studies, cell cycle-based and multiparametric flow analyses revealed three neutrophil subsets within the mouse bone marrow: a committed proliferative precursor, termed a pre-neutrophil, which sequentially differentiates into non-proliferating immature and mature neutrophils12. In mice, pre-neutrophils do not express markers for other leukocyte lineages but express CD117 (also known as KIT), whereas differential expression of CXC-chemokine receptor 4 (CXCR4), CXCR2 and CD101 allows discrimination of immature neutrophils (which are CXCR2−C"
+      },
+      {
+        "position": 6485,
+        "text": "n of immature neutrophils (which are CXCR2−CD101−) and mature neutrophils (which are CXCR2+CD101+). On the other hand, human bone marrow neutrophils comprise three major subsets that are based on the absent expression of differentiated lineage markers and the expression of CD101, together with the presence of specific cell surface proteins, including CD66, CD15, CD33, CD10, CD16 and CD49d (see Fig. 2). Thus, several recent studies suggest that early-stage neutrophil precursor populations exist in human and mouse bone marrow12–14 (see Box 1). This refined definition of the developmental hierarchy of neutrophils in the bo"
+      }
+    ]
+  },
+  {
+    "key": "KRHQ2GIT",
+    "source": "KRHQ2GIT_fulltext.txt",
+    "passages": [
+      {
+        "position": 21837,
+        "text": " bone marrow upregulation of CXCR4 on neutrophils as they age increases their trafficking back to the bone marrow, where they are phagocytosed by bone marrow macrophages CXCR2/CXCR4 INTERPLAY IN INFLAMMATION Under inflammatory conditions, both the mobilisation and recruitment into inflamed tissue are orchestrated by an interplay between Glu‐Leu‐Arg tripeptide‐containing (ELR+) CXC chemokines and CXCL12.38, 39, 40 Studies have shown that chemokines and G‐CSF generated remotely at sites of inflammation act systemically to stimulate murine neutrophil mobilisation from the bone marrow.41, 42 In this context, the mobilisation of"
+      }
+    ]
+  },
+  {
+    "key": "96XCLTQQ",
+    "source": "96XCLTQQ_fulltext.txt",
+    "passages": [
+      {
+        "position": 7969,
+        "text": "al advancement, laying the foundation for modern leukocyte research.28 Discovery of chemoattractants The term “chemokine” is specifically used to describe those cytokine subpopulations that enable the migration of immune cells from one immune organ or site to another. Chemoattractants, derived from chemokines, are a class of biomolecules that can regulate the assembly, depolymerization, and contractility of cytoskeletal proteins, as well as the expression of protein adhesion molecules on the cell surface.29 Neutrophil chemoattractants in humans can be classified into four biochemically distinct subfamilies: formyl peptides, ch"
+      },
+      {
+        "position": 16875,
+        "text": "t to trace. Fridlender et al. demonstrated in 2009 that transforming growth factor-β (TGF-β) is responsible for the polarization of TAN phenotypes, classifying them into N1 and N2 types.67 N1 neutrophils display an anti-tumor profile, whereas N2 neutrophils exhibit a pro-tumor phenotype.67 TGF-β induces N2 neutrophil polarization, whereas type I interferon (IFN I) induces N1 polarization.67,68 Additionally, polymorphonuclear myeloid-derived suppressor cells (PMN-MDSCs), distinguished by pro-tumorigenic and immunosuppressive activities, have been identified in tumor tissues.69 Lectin-type oxidized low-density lipoprotein ("
+      }
+    ]
+  },
+  {
+    "key": "WT22K8V2",
+    "source": "WT22K8V2_fulltext.txt",
+    "passages": [
+      {
+        "position": 2559,
+        "text": "ecent research has elucidated the multifaceted nature of neutrophils, revealing that they not only serve as effective antibacterial cells but also exhibit phenotypic and functional heterogeneity in pathological contexts such as cancer [5, 6]. Consequently, the impact of neutrophils on tumors has emerged as a prominent area of investigation. In this work, we present a comprehensive overview of recent research advancements aimed at unraveling the dual mechanisms of neutrophils in tumor pathogenesis and their potential in immunotherapy. We specifically focus on various factors influencing the phenotypic alterations of tumor-associated neut"
+      },
+      {
+        "position": 6404,
+        "text": "luenced by growth factor-β (TGF-β) and type 1 interferon (IFN), respectively. After fulfilling their functions, neutrophils undergo senescence due to intrinsic programs (CXCR2 or CXCR4) and extrinsic factors (microbiota) and are subsequently cleared by macrophages in the bone marrow, spleen, liver, and lungs. Neutrophils also undergo programmed death to form neutrophil extracellular traps (NETs) The development, mobilization, and clearance of neutrophils in the tumor microenvironment. Hematopoietic progenitor stem cells (HSCs) in the bone marrow differentiate into common myeloid progenitor cells (CMPs), which give rise to gran"
+      }
+    ]
+  },
+  {
+    "key": "EEYIFFQS",
+    "source": "EEYIFFQS_VZ8N7YJG_local.txt",
+    "passages": [
+      {
+        "position": 3070,
+        "text": "us population of cells. It is now well recognized that neutrophils exhibit substantial phenotypic and functional diversity. This heterogeneity manifests through distinct subsets of neutrophils with unique phenotypic markers, transcriptional profiles and functional properties. Understanding their plasticity helps predict their protective versus pathogenic activities, shedding light on potential therapeutic targets and strategies for managing these complex diseases. Environmental factors can Received: 30 May 2024 Accepted: 7 October 2024 Published online: xx xx xxxx Check for updates 1Division of Immunobiology, Cincinnati"
+      },
+      {
+        "position": 4070,
+        "text": "hils unveiled the existence of eight distinct neutrophil populations distinguished by unique molecular signatures4. Notably, the three mature peripheral blood neutrophil subsets originate from discrete maturing bone marrow neutrophil subsets4. Guided by a combination of both known and uncharacterized transcription factors, neutrophils undergo a gradual acquisition of microbicidal capabilities as they traverse this transcriptional landscape, representing an intricately evolved mechanism for finely tuning an effective yet balanced neutrophil response5. Furthermore, bacterial infection induces significant alterations in th"
+      }
+    ]
+  },
+  {
+    "key": "YTKFZ2HN",
+    "source": "YTKFZ2HN_fulltext.txt",
+    "passages": []
+  },
+  {
+    "key": "8GWB3M4Z",
+    "source": "8GWB3M4Z_5Q2YD2I3_local.txt",
+    "passages": [
+      {
+        "position": 5219,
+        "text": "ing their molecular landscape through gene and protein expression studies at the single-cell level. They have also illuminated the mechanisms driving this phenotypic and functional heterogeneity. Recent findings have demonstrated that neutrophils can adopt a myriad of functional states, shaped by tissue microenvironments and specific diseases. These states reflect not only their role in acute defense but also their contributions to chronic disease progression. Despite efforts to establish frameworks for neutrophil characterization, existing studies often describe different aspects of neutrophil heterogeneity without sufficient cross-map"
+      },
+      {
+        "position": 6211,
+        "text": "earch groups to adopt a standardized approach to report neutrophil subtypes, ensuring consistency, comparability, and effective communication across studies. Immune cell subpopulations are conventionally identified through a combination of ontogenic, epigenetic, transcriptomic, phenotypic, and functional analyses. However, this approach presents unique challenges for neutrophils compared to other immune cell types. This difficulty arises from the neutrophil’s intrinsic role as rapidly responding innate cells, capable of adapting to microenvironmental cues. Neutrophils express a wide variety of receptors, including pattern-reco"
+      }
+    ]
+  },
+  {
+    "key": "76ZY8UEK",
+    "source": "76ZY8UEK_fulltext.txt",
+    "passages": [
+      {
+        "position": 19932,
+        "text": "ame [42]. Among them, MMP9 is known to play a crucial role in remodeling the ECM and promoting vascular formation. MMP9 not only degrades the ECM, transforming it into a low‐density primitive state that is more conducive to cell migration, proliferation, and angiogenesis, but it also releases vascular endothelial growth factor (VEGF) and other growth factors bound to the ECM, thereby promoting angiogenesis and tissue growth [43]. As neutrophils are among the first cells to arrive at the site of injury, they transport highly active MMP9 to the injured tissue, accelerating the remodeling of the local ECM and the re‐establishm"
+      },
+      {
+        "position": 22960,
+        "text": "se cytokines, and migrate, they are further classified into proinflammatory (N1) and anti‐inflammatory (N2) types [52, 53, 54, 55]. The transcriptomic analysis confirmed N1 and N2 neutrophils to be separate populations with a short life span, and the proinflammatory milieu triggers the polarization of N1 neutrophils while the anti‐inflammatory microenvironment promotes N2 polarization. The N1 phenotypes augment the proinflammatory response by secreting elevated levels of interferon (IFN)‐γ, IL‐1β, IL‐6, and TNF‐α, by generating ROS, and ultimately through NETosis [56, 57]. However, The exposure of neutrophils to transform"
+      }
+    ]
+  },
+  {
+    "key": "7PVF7C6U",
+    "source": "7PVF7C6U_fulltext.txt",
+    "passages": [
+      {
+        "position": 10293,
+        "text": "rimary role in the innate immune response [30], particularly in fighting bacterial infections, but accumulating evidence supports the hypothesis that distinct neutrophil subsets, each with different roles in infection, inflammation and cancer immunology, exist [5,14,31,32,33,34,35]. Neutrophil heterogeneity refers to the variability or diversity in their morphological characteristics and cellular behaviors. It is still an open issue whether these subsets represent truly distinct lineages or instead develop from a single plastic neutrophil precursor [1], although the linear development of some types of neutrophils has be"
+      },
+      {
+        "position": 11272,
+        "text": "t and interaction with other cell types can induce specific and differentiated neutrophil response profiles. In fact, during the last decade, the existence of neutrophil subsets in different models has been demonstrated. Some of these subsets appear to be disease- or tissue-specific, while the factors that govern the generation of heterogeneity are largely uninvestigated [38]. Few of these subsets have been identified based on their injury or repair functions. Furthermore, authors have highlighted that human circulating neutrophils are transcriptionally dynamic cells, developing from a pre-mature state towards one of tw"
+      }
+    ]
+  },
+  {
+    "key": "NT86RKHG",
+    "source": "verified_abstract",
+    "passages": [
+      {
+        "text": "PurposeThis review aims to provide an overview of the multiple functions of neutrophils, with the recognition of the inflammatory (N1) and regenerative (N2) phenotypes, in relation to fracture healing.MethodsA literature search was performed using the PubMed database. The quality of the articles was evaluated using critical appraisal checklists.ResultsThirty one studies were included in this review. These studies consistently support that neutrophils exert both beneficial and detrimental effects on bone regeneration, influenced by Tumor Necrosis Factor-α (TNF-α), Interleukin 8 (IL-8), mast cells, and macrophages. The N2 phenotype has recently emerged as one promoter of bone healing. The N1 phenotype has progressively been connected with inflammatory neutrophils during fracture healing.ConclusionsThis review has pinpointed various aspects and mechanisms of neutrophil influence on bone healing. The recognition of N1 and N2 neutrophil phenotypes potentially shed new light on the dynamic shifts taking place within the Fracture Hematoma (FH)."
+      }
+    ]
+  }
+]

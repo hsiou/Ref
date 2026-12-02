@@ -1,0 +1,449 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1172/JCI126341\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "31180338",
+        "source": "MED",
+        "pmid": "31180338",
+        "pmcid": "PMC6597244",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6597244"
+          ]
+        },
+        "doi": "10.1172/jci126341",
+        "title": "Dok3-protein phosphatase 1 interaction attenuates Card9 signaling and neutrophil-dependent antifungal immunity.",
+        "authorString": "Loh JT, Xu S, Huo JX, Kim SS, Wang Y, Lam KP.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Loh JT",
+              "lastName": "Loh",
+              "firstName": "Jia Tong",
+              "initials": "JT",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xu S",
+              "lastName": "Xu",
+              "firstName": "Shengli",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore."
+                  },
+                  {
+                    "affiliation": "Department of Physiology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huo JX",
+              "lastName": "Huo",
+              "firstName": "Jian Xin",
+              "initials": "JX",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2913-6537"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim SS",
+              "lastName": "Kim",
+              "firstName": "Susana Soo-Yeon",
+              "initials": "SS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Y",
+              "lastName": "Wang",
+              "firstName": "Yue",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1211-2822"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Molecular and Cell Biology, Agency for Science, Technology and Research, Singapore."
+                  },
+                  {
+                    "affiliation": "Department of Biochemistry and."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lam KP",
+              "lastName": "Lam",
+              "firstName": "Kong-Peng",
+              "initials": "KP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1316-4333"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore."
+                  },
+                  {
+                    "affiliation": "Department of Microbiology and Immunology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore."
+                  },
+                  {
+                    "affiliation": "School of Biological Sciences, College of Science, Nanyang Technological University, Singapore."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1211-2822"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1316-4333"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2913-6537"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7",
+          "volume": "129",
+          "journalIssueId": 2846361,
+          "dateOfPublication": "2019 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "J Clin Invest",
+            "title": "The Journal of clinical investigation",
+            "essn": "1558-8238",
+            "issn": "0021-9738",
+            "isoabbreviation": "J Clin Invest",
+            "nlmid": "7802877"
+          },
+          "printPublicationDate": "2019-06-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "2717-2729",
+        "abstractText": "Invasive fungal infection is a serious health threat with high morbidity and mortality. Current antifungal drugs only demonstrate partial success in improving prognosis. Furthermore, mechanisms regulating host defense against fungal pathogens remain elusive. Here, we report that the downstream of kinase 3 (Dok3) adaptor negatively regulates antifungal immunity in neutrophils. Our data revealed that Dok3 deficiency increased phagocytosis, proinflammatory cytokine production, and netosis in neutrophils, thereby enhancing mutant mouse survival against systemic infection with a lethal dose of the pathogenic fungus Candida albicans. Biochemically, Dok3 recruited protein phosphatase 1 (PP1) to dephosphorylate Card9, an essential player in innate antifungal defense, to dampen downstream NF-κB and JNK activation and immune responses. Thus, Dok3 suppresses Card9 signaling, and disrupting Dok3-Card9 interaction or inhibiting PP1 activity represents therapeutic opportunities to develop drugs to combat candidaemia.",
+        "affiliation": "Bioprocessing Technology Institute, Agency for Science, Technology and Research, Singapore.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Singapore Ministry of Health’s National Medical Research Council",
+              "grantId": "OFYIRG17nov055",
+              "orderIn": 0
+            },
+            {
+              "agency": "A*STAR",
+              "grantId": "core grant",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Candida albicans",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Candidiasis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adaptor Proteins, Signal Transducing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "CARD Signaling Adaptor Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Protein Phosphatase 1",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Infectious disease",
+            "immunology",
+            "innate immunity",
+            "Adaptor proteins"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Dok3 protein, mouse",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Adaptor Proteins, Signal Transducing",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Card9 protein, mouse",
+              "registryNumber": "0"
+            },
+            {
+              "name": "CARD Signaling Adaptor Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Protein Phosphatase 1",
+              "registryNumber": "EC 3.1.3.16"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://www.jci.org/articles/view/126341/files/pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/JCI126341"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6597244"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6597244?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1172/jci126341"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 37,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-05-19",
+        "dateOfCreation": "2019-06-11",
+        "dateOfRevision": "2020-05-19",
+        "electronicPublicationDate": "2019-06-10",
+        "firstPublicationDate": "2019-06-10",
+        "firstIndexDate": "2019-06-12",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2019-10-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

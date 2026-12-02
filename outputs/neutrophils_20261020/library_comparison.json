@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "key": "D3DUEX2K",
+      "local_name": "Immunity",
+      "remote_name": "Immunity",
+      "local_count": 0,
+      "remote_count": 0,
+      "same_library": true
+    },
+    {
+      "key": "CVRG4AIK",
+      "local_name": "Neutrophils",
+      "remote_name": "Neutrophils",
+      "local_count": 45,
+      "remote_count": 45,
+      "same_library": true
+    },
+    {
+      "key": "547UDRPU",
+      "local_name": null,
+      "remote_name": "Neutrophils",
+      "local_count": null,
+      "remote_count": 45,
+      "same_library": false
+    }
+  ],
+  "same_keys": false,
+  "local_count": 24,
+  "remote_count": 26,
+  "live_source_count": 45,
+  "live_source_matches_snapshot": true,
+  "live_source_matches_remote": true
+}

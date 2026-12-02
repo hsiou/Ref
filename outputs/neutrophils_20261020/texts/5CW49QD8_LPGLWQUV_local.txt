@@ -1,0 +1,585 @@
+LETTER doi:10.1038/nature15367
+Neutrophil ageing is regulated by the microbiome
+Dachuan Zhang1,2, Grace Chen1,2, Deepa Manwani3, Arthur Mortha4,5, Chunliang Xu1,2, Jeremiah J. Faith5,6, Robert D. Burk3, Yuya Kunisaki1,2{, Jung-Eun Jang1,2, Christoph Scheiermann1,2{, Miriam Merad4,5 & Paul S. Frenette1,2,7
+Blood polymorphonuclear neutrophils provide immune protection against pathogens, but may also promote tissue injury in inflammatory diseases1,2. Although neutrophils are generally considered to be a relatively homogeneous population, evidence for heterogeneity is emerging3,4. Under steady-state conditions, neutrophil heterogeneity may arise from ageing and replenishment by newly released neutrophils from the bone marrow5. Aged neutrophils upregulate CXCR4, a receptor allowing their clearance in the bone marrow6,7, with feedback inhibition of neutrophil production via the IL-17/G-CSF axis8, and rhythmic modulation of the haematopoietic stem-cell niche5. The aged subset also expresses low levels of L-selectin5,9. Previous studies have suggested that in vitro-aged neutrophils exhibit impaired migration and reduced pro-inflammatory properties6,10. Here, using in vivo ageing analyses in mice, we show that neutrophil pro-inflammatory activity correlates positively with their ageing whilst in circulation. Aged neutrophils represent an overly active subset exhibiting enhanced aMb2 integrin activation and neutrophil extracellular trap formation under inflammatory conditions. Neutrophil ageing is driven by the microbiota via Toll-like receptor and myeloid differentiation factor 88-mediated signalling pathways. Depletion of the microbiota significantly reduces the number of circulating aged neutrophils and dramatically improves the pathogenesis and inflammation-related organ damage in models of sickle-cell disease or endotoxin-induced septic shock. These results identify a role for the microbiota in regulating a disease-promoting neutrophil subset.
+Neutrophils are a critical component of innate immunity. However, activated neutrophils can also promote certain diseases by secreting pro-inflammatory cytokines, and by interacting with other immune or blood cells2. For example, activation of aMb2 (Mac-1) integrin enables adherent neutrophils to interact with platelets and red blood cells (RBCs)11. In sickle-cell disease (SCD), a severe blood disorder originating from a single mutation in the b-globin gene (Hbb)12, the capture of sickle RBCs by activated Mac-1 on adherent neutrophils leads to acute vaso-occlusion, resulting in life-threatening crises11,13,14. Intravital microscopy analyses have revealed considerable heterogeneity in Mac-1 activation on neutrophils recruited to the same venules of SCD mice, suggesting that subsets of neutrophils differ markedly in their pro-inflammatory activity11. To investigate whether the heterogeneity in pro-inflammatory activity of neutrophils is associated with their ageing, we first validated that neutrophils progressively lost L-selectin (CD62L) expression and upregulated CXCR4 as they aged whilst in circulation5 (Extended Data
+Fig. 1a, b). We analysed CD62Llo neutrophils in vivo using multichannel fluorescence intravital microscopy (MFIM) analysis11,13. Notably, CD62L expression on adherent neutrophils in tumour necrosis factor a (TNFa)-inflamed post-capillary venules inversely correlated with Mac-1 activation (Fig. 1a, b), as determined using fluorescent microsphere beads that specifically bound to activated
+Mac-111. In addition, a similar inverse correlation was observed in the ability of adherent neutrophils to capture RBCs (Fig. 1b). Next, we analysed neutrophil populations in mice lacking P-selectin
+(Selp2/2), an adhesion molecule essential for neutrophil recruitment
+under steady-state conditions5,15. We found that the CD62LloCXCR4hi
+aged neutrophil population was dramatically expanded in Selp2/2
+mice, and neutrophils harvested from Selp2/2 mice showed significantly higher Mac-1 activity compared to those harvested from wild-type mice (Fig. 1c and Extended Data Fig. 1c, d). In addition, we analysed neutrophil populations after depletion of macrophages—which mediate neutrophil clearance16—using animals expressing a knocked-in diphtheria toxin receptor at the Cd169 locus (CD169-DTR)17. We found that the aged neutrophil population was significantly expanded without elevation of major inflammatory cytokines, and Mac-1 activation was significantly increased on adherent neutrophils in macrophage-depleted mice (Fig. 1d and Extended Data Fig. 1e, f).
+These data suggest that CD62LloCXCR4hi aged neutrophils exhibit enhanced Mac-1 activation during inflammation. To evaluate the specificities of ageing versus the activation of an inflammatory program, we compared the transcriptome of control, aged and TNFa-activated neutrophils. We transfused whole blood and collected donor neutrophils 6 h later to derive in vivo-aged neutrophils, and compared them to control neutrophils that were transferred for only 10 min. Additionally, we obtained neutrophils from TNFa-treated mice for comparison with neutrophils activated by systemic inflammation. Gene set enrichment analyses18 revealed that aged neutrophils differed from activated neutrophils in many aspects, such as cytokine and chemokine secretion, Ras and P38/MAPK signalling pathways (Fig. 1e). However, aged neutrophils upregulated several pathways that were also enhanced during neutrophil activation, including integrin and leukocyte adhesion, Toll-like receptor (TLR) and NOD-like receptor (NLR), and NFkB signalling pathways (Fig. 1e, f and Extended Data Table 1, 2). Analysis of surface antigens revealed that aged neutrophils exhibited significantly higher levels of TLR4 and molecules involved in cell migration and intercellular interactions, including CD11b, CD49d, and Icam1 (Fig. 1g and Extended Data Fig. 1g–i). These results demonstrate that neutrophils constitutively receive priming signals and become more active as they age in circulation. The upregulation of several inflammatory pathways in aged neutrophils suggests a contribution by exogenous inflammatory mediators. Microbiota-derived molecules may cross the intestinal barrier to exert systemic influences, affecting multiple immune populations including T cells, innate lymphoid cells and macrophages19,20. Recent studies suggest that neutrophil production and the phagocytic capacity of bone-marrowderived neutrophils may be regulated by the microbiota21–24, raising the possibility that these factors also influence the ageing process of circulating neutrophils. We sought to test this hypothesis by treating mice with broadspectrum antibiotics (ABX) for 4–6 weeks19,23, which led to highly
+1Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative Medicine Research, Albert Einstein College of Medicine, Bronx, New York 10461, USA. 2Department of Cell Biology, Albert Einstein College of Medicine, Bronx, New York 10461, USA. 3Department of Pediatrics, Albert Einstein College of Medicine, Bronx, New York 10461, USA. 4Department of Oncological Sciences, Mount Sinai School of Medicine, New York, New York 10029, USA. 5The Immunology Institute, Mount Sinai School of Medicine, New York, New York 10029, USA. 6The Institute for Genomics and Multiscale Biology, Mount Sinai School of Medicine, New York, New York 10029, USA. 7Department of Medicine, Albert Einstein College of Medicine, Bronx, New York 10461, USA. {Present addresses: Department of Medicine and Biosystemic Science, Kyushu University, Fukuoka, Fukuoka 812-8582, Japan (Y.K.); Walter Brendel Centre of Experimental Medicine, Ludwig-Maximilians-University, 81377 Munich, Germany (C.S.).
+G2015 Macmillan Publishers Limited. All rights reserved
+00 MONTH 2015 | VOL 000 | NATURE | 1
+
+
+efficient depletion and dramatic alterations in the composition of the gut microbiota (Extended Data Fig. 2a–d). Microbiota depletion resulted in significant and selective reductions of neutrophil numbers in circulation and bone marrow, and a significant reduction in spleen cellularity with decreased numbers of multiple leukocyte populations (Extended Data Fig. 3a–d). Notably, both the percentages and numbers of aged neutrophils were significantly reduced in ABX-treated mice, and the numbers were completely restored when the TLR4 ligand lipopolysaccharide (LPS) was added back by intragastric gavage (Fig. 2a). We further analysed neutrophil–LPS interaction by administering fluorescently labelled LPS, and found that as soon as 1 h after LPS gavage, specific fluorescence signals were detectable on neutrophils in circulation, the spleen and bone marrow (Extended Data Fig. 3e). In addition, we found that the reintroduction of the TLR2 ligand peptidoglycan, but not the NOD1/2 activator mTriDAP, could also restore the numbers of aged neutrophils in ABX-treated mice
+(Extended Data Fig. 3f), suggesting that multiple microbiota-derived molecules may contribute to neutrophil ageing under steady-state conditions. To validate that the microbiota could indeed regulate neutrophil ageing, we analysed neutrophil populations in germ-free mice. Compared to specific-pathogen-free animals, germ-free mice exhibited broad alterations in both innate and adaptive immune cells (Extended Data Fig. 4a–c). Consistently, the numbers of total and aged neutrophils were significantly reduced in germ-free mice, and the numbers were partially restored when germ-free mice were reconstituted by fecal transplantation. In addition, treating germ-free mice with ABX did not further reduce their aged neutrophil numbers (Fig. 2b and Extended Data Fig. 4d, e). Furthermore, we transfused whole blood obtained from wild-type donor mice into wild-type, ABXtreated or germ-free recipients. The percentages of chronologically aged donor neutrophils progressively increased after the transfusion,
+e
+ab
+c
+g
+f
+CD62L Beads
+d
+CXCR4
+CD62L
+Selp–/– 86.1%
+10.6%
+WT
+CXCR4
+CD62L
+9.5%
+20.6%
+WT
+CD169-DTR
+0 1–5 6–10 >10
+0
+10
+20
+30
+40
+CD62L intensity (MFI)
+Beads per neutrophil
+***
+RBCs per neutrophil
+*
+01 234
+0
+5
+10
+15
+20
+25
+30
+CD62L intensity (MFI)
+***
+WT Selp–/–
+Aged neutrophils in blood
+(cells per μl)
+Aged neutrophils in blood
+(cells per μl)
+0
+500
+1,000
+1,500
+WT Selp–/–
+*
+Bead per neutrophil
+0
+1
+2
+3 **
+0
+100
+200
+300 *
+Beads per neutrophil
+0
+1
+2
+3
+4
+Integrin pathway
+Immune functions
+Aged
+CD11b
+CD169-DTR
+WT
+CD169-DTR
+WT
+Icam1
+CD11c
+CD49d
+CD47
+CD24
+CD45
+Gr-1
+Activated
+Immune responses
+Signalling pathways
+Cellular functions
+TLR pathway NLR pathway
+Cytokine pathway
+Chemokine pathway
+NFκB activation
+P38 pathway
+Ras pathway
+Cell death
+Rac1 pathway MAPK pathway
+Translation
+Protein degradation
+–2 NES 2.25
+Ctrl Aged
+***
+Cxcl2 mRNA
+(relative to Gapdh)
+0
+20
+40
+60
+80
+Ctrl Aged
+*
+Itgam mRNA
+(relative to Gapdh)
+0
+5
+10
+15
+20
+25
+Ctrl Aged
+**
+Tlr4 mRNA
+(relative to Gapdh)
+0
+1
+2
+3
+4
+*
+TLR4 surface expression
+(MFI)
+Ctrl Aged
+0
+100
+200
+300
+400
+0
+1
+2
+3
+** **
+**
+** *** * ***
+***
+Surface marker level
+CD62Lhi CD62Llo
+Figure 1 | Aged neutrophils represent an overly active subset of neutrophils. a, MFIM analysis of CD62L expression (red) and Mac-1 specific albumincoated fluorescent microsphere beads (green) captured by adherent neutrophils (dashed lines). Left, fluorescence channel; right, fluorescence combined with brightfield channels. MFI, mean fluorescence intensity. Scale bar, 10 mm. b, Correlation between CD62L expression and bead capture or neutrophil– RBC interaction (n 5 126 cells from 3 mice). c, d, Flow cytometry analysis of
+CD62LloCXCR4hi aged neutrophils and MFIM analysis of Mac-1 activation on
+neutrophils from wild-type (WT) and Selp2/2 mice (c; middle, n 5 5, 6 mice, respectively; right, n 5 3, 4 mice, respectively), or in diphtheria-toxin-treated wild-type and CD169-DTR mice (d; middle: n 5 7 mice; right: n 5 8 mice).
+e, Heat map of normalized enrichment scores (NES) for selected pathways in aged and TNFa-activated neutrophils, as compared to control neutrophils (n 5 3 mice). Red, upregulation; blue, downregulation. f, g, Cxcl2, Itgam and Tlr4 mRNA expression levels determined by quantitative PCR in control and aged neutrophils (f; left, n 5 5, 6 mice, respectively; middle, n 5 6, 4 mice, respectively; right, n 5 6, 5 mice, respectively), and surface expression levels of TLR4 and selected adhesion molecules determined by flow cytometry on
+CD62Llo aged and CD62Lhi young neutrophils (g; left, n 5 5 mice; right, n 5 4 mice). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with one-way ANOVA (b) or unpaired Student’s t-test (c, d, f, g).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+2 | NATURE | VOL 000 | 00 MONTH 2015
+
+
+but at a significantly slower rate in ABX-treated and germ-free recipients (Fig. 2c). These results strongly suggest that neutrophil ageing is delayed in a bacterially depleted environment. Since alternations in neutrophil clearance may influence the number of aged neutrophils (Fig. 1c, d), we investigated whether ABX treatment modulates neutrophil ageing by acting on clearance mechanisms. We first analysed adhesion molecule expression on endothelial cells and observed no difference between control and ABX-treated mice (Extended Data Fig. 5a). Next, we analysed macrophage numbers in the spleen, bone marrow and liver, the organs that clear neutrophils25. We found that macrophage numbers decreased by ,36% in the spleen, increased by ,30% in the bone marrow, and did not change in the liver of ABX-treated mice (Extended Data Fig. 5b, c). Furthermore, we depleted macrophages in ABX-treated mice using the CD169-DTR model, and found that ABX treatment significantly reduced aged neutrophil numbers in macrophage-depleted animals (Extended Data Fig. 5c, d), suggesting that microbiota-driven ageing and macrophage-mediated clearance are independent mechanisms that regulate the number of aged neutrophils. We then analysed the release-clearance kinetics of circulating neutrophils using a 5-ethynyl29-deoxyuridine (EdU) pulse-chase labelling strategy16. We observed
+significantly more EdU1 neutrophils remaining in circulation on day 7, suggesting a delayed clearance in ABX-treated mice (Fig. 2d). In
+addition, we investigated the functional impact of microbiota depletion using intravital microscopy, and observed significant reductions in neutrophil adhesion and Mac-1 activation in ABX-treated compared to control mice (Fig. 2e–g). These data suggest that neutrophil ageing, which leads to the generation of a functionally overly active subset of neutrophils, is driven by the microbiota. Neutrophils express multiple pattern recognition receptors, including TLR2 and TLR426, which may directly transduce microbiota-derived signals. Alternatively, microbiota-derived signals may stimulate certain immune cells to secrete pro-inflammatory cytokines such as TNFa and granulocyte-macrophage colony-stimulating factor (GM-CSF)19,27, which could in turn prime circulating neutrophils. To investigate how microbiota-derived signals regulate neutrophil ageing, we characterized
+aged neutrophils in LysM-cre/Myd88fl/fl mice, in which Myd88, a signalling molecule that mediates most TLR signalling, is specifically deleted in myeloid cells. Notably, we observed significant reductions in the percentages and numbers of aged neutrophils in these mice (Fig. 3a and Extended Data Fig. 5e). Similarly, we also found significant reductions of aged neutrophils in TLR2- and TLR4-knockout mice (Extended Data Fig. 5f). By contrast, the aged neutrophil population was expanded in TNFa- and GM-CSF-knockout mice (Fig. 3b and Extended Data Fig. 5g), suggesting that the microbiota may not drive neutrophil ageing by stimulating TNFa or GM-CSF secretion. To further delineate how Myd88 mediates microbiota-driven age
+ing, we adoptively transferred either LysM-cre/Myd88fl/fl or wild-type
+neutrophils into wild-type or LysM-cre/Myd88fl/fl recipient mice, and analysed donor neutrophil ageing in vivo. Interestingly, neutrophil ageing was almost completely abrogated when Myd88-deficient neutrophils were transferred into wild-type recipients, whereas the ageing kinetics remained largely unaffected when wild-type neutrophils were
+b
+e fg
+Beads
+Ctrl
+ABX
+c
+a
+d
+CXCR4
+CD62L
+Ctrl
+10.6%
+ABX
+4.9%
+ABX + LPS
+17.7%
+CXCR4
+CD62L
+0
+50
+Ctrl
+SPF GF
+GF-FT
+ABX
+ABX+LPS
+GF-ABX
+100
+150 **
+*
+Aged neutrophils in blood
+(cells per μl)
+Aged neutrophils in blood
+(cells per μl)
+0
+5
+10
+15
+20
+50
+60
+70
+80 **
+*
+*
+0 2 4 6 8 10
+0
+30
+60
+90
+120
+**
+***
+*
+***
+Ctrl recipients ABX recipients GF recipients
+Time (h)
+Aged neutrophils (%)
+Ctrl ABX
+Time (day)
+EdU+ neutrophils (%)
+EdU+ neutrophils (%)
+012345678
+0
+20
+40
+60
+80
+Ctrl ABX
+0
+5
+10
+15
+20 ***
+Day 7
+Ctrl ABX
+0
+5
+10
+15
+20
+Adhesions per 100 μm
+***
+Ctrl ABX
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Beads per neutrophil
+*
+0
+1
+2
+3 **
+Adherent neutrophil
+binding >8 beads (%)
+Ctrl ABX
+Figure 2 | Neutrophil ageing is driven by the microbiota. a, Flow cytometry analysis of aged neutrophils in control, antibiotics (ABX)-treated mice and ABX-treated mice fed with LPS (n 5 12, 7, 5 mice, respectively). b, Numbers of aged neutrophils in specific-pathogen-free (SPF) mice, germ-free (GF) mice, germ-free mice reconstituted by fecal transplantation (GF-FT), and germ-free mice treated with antibiotics (GF-ABX) (n 5 5, 5, 5, 3 mice, respectively). c, Ageing kinetics of donor neutrophils after adoptive transfer into control, ABX-treated or germ-free recipients (n 5 4 mice). d, EdU pulse-chase analysis of neutrophil release–clearance kinetics in control and ABX-treated mice (Ctrl, n 5 5, 5, 6, 8, 5 mice; ABX, n 5 5, 5, 5, 6, 6 mice for days 3, 4, 5, 6 and 7, respectively). e–g, Representative images (e) and quantification of neutrophil adhesion (dotted lines; f) and Mac-1 activation on adherent neutrophils (g) in control and ABX-treated mice (n 5 4 mice). Scale bar, 10 mm. Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test.
+bc
+de
+LysM-cre/Myd88fl/fl or Tlr4–/– or Tlr2–/– (CD45.2)
+WT (CD45.1)
+WT (CD45.1)
+6 weeks
+f
+Beads WT Beads Tlr4–/– Tlr4–/–
+Beads WT
+a ***
+Aged neutrophils (%)
+0
+10
+20
+30
+TNFα GM-CSF
+WT
+LysM-cre
+/Myd88fl/fl
+0
+10
+20
+30 *** *
+Aged neutrophils (%)
+WT KO
+Aged neutrophils (%)
+WT → WT WT → LysM
+cre/Myd88fl/fl
+LysM-cre/
+Myd88fl/fl → WT
+0 2 4 6 8 10
+0
+20
+40
+60
+80
+*** ***
+Time (h)
+WT KO
+Myd88 TLR4 TLR2
+0
+0.5
+1.0
+1.5
+2.0
+2.5
+*** **
+**
+Bead per neutrophils in
+chimaeric mice
+Myd88 TLR4 TLR2
+0
+5
+10
+15
+** *** ***
+Aged neutrophils in
+chimaeric mice (%)
+Figure 3 | Microbiota-driven neutrophil ageing is mediated by neutrophil TLRs and Myd88 signalling. a, Percentages of aged neutrophils in wild-type
+and LysM-cre/Myd88fl/fl mice, as analysed by flow cytometry (n 5 12, 10 mice,
+respectively). b, Percentages of aged neutrophils in wild-type and Tnf2/2 or
+Csf22/2 mice (n 5 5 mice). KO, knockout. c, Ageing kinetics of donor
+neutrophils after adoptive transfer from either wild-type or LysM-cre/Myd88fl/fl
+mice into wild-type or LysM-cre/Myd88fl/fl recipients (n 5 6 mice).
+d, Percentages of the aged subset in wild-type and LysM-cre/Myd88fl/fl, Tlr42/2
+or Tlr22/2 neutrophils in chimaeric mice (n 5 5 mice). e, MFIM analysis of
+Mac-1 activation on wild-type and LysM-cre/Myd88fl/fl, Tlr42/2 or Tlr22/2 neutrophils in chimaeric mice (n 5 5 mice). f, Representative images showing
+wild-type (CD45.11, blue) and Tlr42/2 (CD45.21, red) neutrophils and beads (green). Scale bar, 10 mm. Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test (a–c) or paired Student’s t-test (d, e).
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+00 MONTH 2015 | VOL 000 | NATURE | 3
+
+
+transferred into LysM-cre/Myd88fl/fl recipients (Fig. 3c). Next, we generated chimaeric mice reconstituted with a mixture of wild-type and Myd88-, TLR4- or TLR2-deficient bone marrow cells, which enabled us to compare wild-type and deficient neutrophils in the same mouse, thus avoiding potential differences caused by the environment. Consistently, we observed significantly lower percentages of the aged subset in Myd88-, TLR2- and TLR4-deficient neutrophils, compared to wild-type neutrophils in the same chimaeric mice (Fig. 3d). By contrast, the percentages of total neutrophils in Myd88-, TLR2- and TLR4-deficient leukocytes were unaltered or expanded (Extended Data Fig. 5h), suggesting a specific effect of TLR and Myd88 deficiency on ageing, but not the generation, of neutrophils. We also subjected these chimaeric mice to intravital microscopy, and found significantly lower Mac-1 activity on Myd88-, TLR4- and TLR2-deficient neutrophils (Fig. 3e, f and Extended Data Fig. 5i). These findings
+strongly suggest that neutrophil TLRs and Myd88 signalling mediate microbiota-driven neutrophil ageing. In addition to analysing Mac-1 activation, we investigated whether ageing affects the ability of neutrophils to form neutrophil extracellular traps (NETs) in response to pathological stimulation. We enriched aged neutrophils by injecting antibodies to block P- and E-selectins5, and found that neutrophils obtained from anti-selectin-treated mice exhibited significantly increased reactive oxygen species (ROS) production (Extended Data Fig. 6a, b). We induced NET formation by treating neutrophils with LPS in vitro28, and quantified NETs based on the co-localization of DNA with citrullinated histone H3 (CitH3) and neutrophil elastase29. We found that NET formation was significantly increased in neutrophils collected from anti-selectin-treated mice. By contrast, neutrophils isolated from ABX-treated mice exhibited a marked reduction in NET formation (Extended Data Fig. 6c, d). To investigate whether microbiota depletion impacts NET formation in vivo, we challenged control and ABX-treated mice with a lethal dose of LPS to induce septic shock15, and injected fluorophoreconjugated antibodies to image NETs in the liver vasculature. Notably, we observed a significant reduction in the number of NETs formed in septic liver after microbiota depletion, and dramatic decreases in soluble NET biomarkers—plasma nucleosome and plasma DNA (Extended Data Fig. 7a, b). In addition, immunofluorescence analyses revealed that the septic liver vasculature contained numer
+ous aggregated CitH31 neutrophils, which was commonly found to be associated with fibrin deposition (Extended Data Fig. 7c, d). By contrast,
+CitH31 neutrophils, neutrophil aggregates and fibrin deposition were markedly reduced in ABX-treated mice, leading to significantly prolonged survival of these mice (Extended Data Fig. 7c–g). Remarkably, this improvement in survival was abrogated by infusing aged neutrophils, but not by infusing the same number of young neutrophils back into ABX-treated mice (Extended Data Fig. 7g). To assess further the role of neutrophil ageing in a disease model, we analysed mice with SCD, a disease characterized by recurrent episodes of vaso-occlusion in which neutrophils play a primary function11,14. While SCD mice exhibited significant expansion of all major leukocyte subsets compared to hemizygous mice, ABX-mediated microbiota depletion led to a significant and selective reduction of neutrophils, but not other leukocyte populations (Extended Data Fig. 8a). Notably, the numbers of aged neutrophils were expanded more than tenfold in SCD mice, and the expansion was completely abrogated by microbiota depletion (Fig. 4a). To investigate the functional impact of reduced aged neutrophil numbers in disease outcome, we challenged hemizygous, untreated and ABX-treated SCD mice with TNFa and evaluated the cremaster microcirculation by intravital microscopy11,14. SCD mice exhibited significant increases in neutrophil adhesion, Mac-1 activation and heterotypic interactions with RBCs compared to hemizygous mice, all of which were markedly reduced by microbiota depletion (Fig. 4b, c and Extended Data Fig. 8b, c), resulting in enhanced blood flow and significantly improved survival of ABX-treated SCD mice (Fig. 4d). Interestingly, the splenomegaly of SCD mice was significantly reduced, and liver damage including fibrosis, necrosis and inflammation was dramatically alleviated in ABX-treated SCD mice (Fig. 4e, f and Extended Data Fig. 8d, e). To test the impact of impaired neutrophil clearance in SCD, we depleted macrophages in the liver, spleen and bone marrow using clodronate liposomes17. Macrophage depletion markedly increased circulating aged neutrophils (data not shown) and resulted in acute vaso-occlusive crises that led to the death of all mice within 10–30 h (Fig. 4g). Together, these data suggest that the microbiota regulates aged neutrophil numbers, thereby affecting both acute vaso-occlusive crisis and the ensuing chronic tissue damage in SCD. Finally, we evaluated whether the numbers of circulating aged neutrophils were altered in patients with SCD. As penicillin V antibiotic prophylaxis therapy is recommended for children less than 5 years old
+h
+b
+Beads
+SS ctrl
+SS ABX
+a
+f
+e
+SS ctrl SS ABX
+SS ctrl SS ABX
+g
+cd
+CD62L
+CXCR4
+SA SS ctrl 8.4% 38.0%
+9.7%
+SS ABX
+CXCR4
+CD62L
+1,000
+1,500
+Aged neutrophil in blood
+(cells per μl)
+0
+SA
+SSctrl
+SSABX
+SA
+SSctrl
+SSABX SA
+SSctrl
+SSABX
+SSctrl
+SSABX
+Ctrl
+SS-PV
+SS Ctrl
+SS-PV
+SS
+SSctrl
+SSABX
+SA
+SSctrl
+SSABX
+500
+** **
+0
+5
+10
+15
+20
+25
+Adhesions per 100 μm
+*** ***
+0
+0.5
+1.0
+1.5
+**
+Beads per neutrophil
+0
+0.2
+0.4
+0.6
+0.8
+** *
+RBCs per neutrophil
+per min
+0
+0.5
+1.0
+1.5 **
+Blood flow (103 pl s–1)
+SS ctrl SS ABX
+100
+0 100 200 300
+0
+50 **P = 0.009
+Survival (%)
+Time (min)
+***
+Spleen weight (mg)
+0
+200
+400
+600
+800
+1,000
+Survival (%)
+Lipo + PBS Lipo + clodronate
+0 20 40 60 80
+0
+50
+100
+***P < 0.001
+Time (h)
+0
+2
+4
+6
+8
+**
+Total neutrophils in blood
+(103 cells per μl)
+Aged neutrophils in blood
+(103 cells per μl)
+0
+1
+2
+3
+4
+5
+** *
+Figure 4 | Microbiota depletion reduces vaso-occlusive events in sickle-cell disease. a, Flow cytometry analysis of aged neutrophils in hemizygous control (SA), control SCD (SS ctrl) and antibiotic-treated SCD (SS ABX) mice (n 5 8, 9, 9 mice, respectively). b, MFIM analysis of neutrophil adhesion and Mac-1 activation on adherent neutrophils in SA, SS control and SS ABX mice (n 5 6, 8, 10 mice, respectively). Scale bar, 10 mm. c, Mac-1 activation on adherent neutrophils and neutrophil–RBC interaction in SA, SS control and SS ABX mice (left, n 5 4, 3, 3 mice, respectively; right, n 5 69, 42, 54 vessels from 6, 7 and 7 mice, respectively). d, Blood flow and survival time of SS control and SS ABX mice in acute vaso-occlusive crisis (left, n 5 36, 48 vessels from 7 and 8 mice, respectively; right, n 5 6 mice). e, Representative images and weights of spleen in SS control and SS ABX mice (n 5 6 mice). f, Haematoxylin and eosin staining showing liver damage in SS control and SS ABX mice. Arrow, liver fibrosis; arrowheads, necrosis and inflammation. Scale bars, 50 mm. g, Survival time of SS mice treated with PBS- or clodronate-encapsulated liposome (lipo; n 5 7, 8 mice, respectively). h, Numbers of total and aged neutrophils in healthy controls, SCD patients (SS), and SCD patients on penicillin V prophylaxis (SS-PV; n 5 9, 23,11 subjects, respectively). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test (a–d (left), e, h) or log-rank test (d (right), g).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+4 | NATURE | VOL 000 | 00 MONTH 2015
+
+
+or older patients with immune defects to prevent life-threatening infections30, we determined aged neutrophil numbers in this patient population (Extended Data Fig. 8f, g). While there was no significant difference in total neutrophil numbers between SCD patients and healthy subjects, patients in the penicillin V prophylaxis group had significantly lower total neutrophil numbers (Fig. 4h). Consistent with our results in the mouse model, we found that SCD patients exhibited a marked increase in the numbers of circulating aged neutrophils compared to healthy controls. Remarkably, we observed significant reductions in both percentages and numbers of aged neutrophils in patients on penicillin V prophylaxis compared with SCD patients not taking antibiotics (Fig. 4h and Extended Data Fig. 8f). Age differences, gender or hydroxyurea intake in this case–control study did not mitigate the effect of antibiotic treatment on aged neutrophil numbers (Extended Data Fig. 8h), although a prospective study with age-matched subjects will be needed to ascertain the independent value of antibiotics in controlling aged neutrophil numbers in SCD. Neutrophils are among the shortest-lived cells in the body1. However, the evolutionary forces behind their rapid turnover remain unclear. Our results suggest that signals from the microbiota, through TLRs and Myd88, gradually lead them to become more functionally active. These data thus emphasize the notion that immunity is maintained by a balanced activation resulting from encounters with the microbiota, and provide a possible explanation for the evolutionary pressure that maintains an energy-consuming short lifespan as a mechanism to fine-tune the proportion of highly active neutrophils while balancing the risk of tissue injury. To our knowledge, this is the first therapy shown to alleviate the chronic tissue damage induced by SCD. Although antibiotic therapy normalized the overly active aged neutrophil population in SCD patients, the extent to which this treatment affects the gut microbiota or vaso-occlusive disease is open to future investigations. Our results raise the possibility that manipulation of the microbiome may have sustained implications in disease outcome that should be further studied in clinical trials.
+Online Content Methods, along with any additional Extended Data display items and Source Data, are available in the online version of the paper; references unique to these sections appear only in the online paper.
+Received 6 May; accepted 29 July 2015. Published online 16 September 2015.
+1. Nauseef, W. M. & Borregaard, N. Neutrophils at work. Nature Immunol. 15, 602–611 (2014). 2. Mayadas, T. N., Cullere, X. & Lowell, C. A. The multifaceted functions of neutrophils. Annu. Rev. Pathol. 9, 181–218 (2014).
+3. Taylor, P. R. et al. Activation of neutrophils by autocrine IL-17A-IL-17RC interactions during fungal infection is regulated by IL-6, IL-23, RORgammat and dectin-2. Nature Immunol. 15, 143–151 (2014). 4. Woodfin, A. et al. The junctional adhesion molecule JAM-C regulates polarized transendothelial migration of neutrophils in vivo. Nature Immunol. 12, 761–769 (2011). 5. Casanova-Acebes, M. et al. Rhythmic modulation of the hematopoietic niche through neutrophil clearance. Cell 153, 1025–1035 (2013). 6. Rankin, S. M. The bone marrow: a site of neutrophil clearance. J. Leukoc. Biol. 88, 241–251 (2010). 7. Martin, C. et al. Chemokines acting via CXCR2 and CXCR4 control the release of neutrophils from the bone marrow and their return following senescence. Immunity 19, 583–593 (2003). 8. Stark, M. A. et al. Phagocytosis of apoptotic neutrophils regulates granulopoiesis via IL-23 and IL-17. Immunity 22, 285–294 (2005). 9. Tanji-Matsuba, K. et al. Functional changes in aging polymorphonuclear leukocytes. Circulation 97, 91–98 (1998).
+10. Whyte, M. K., Meagher, L. C., MacDermot, J. & Haslett, C. Impairment of function in aging neutrophils is associated with apoptosis. J. Immunol. 150, 5124–5134 (1993). 11. Hidalgo, A. et al. Heterotypic interactions enabled by polarized neutrophil microdomains mediate thromboinflammatory injury. Nature Med. 15, 384–391 (2009). 12. Manwani, D. & Frenette, P. S. Vaso-occlusion in sickle cell disease: pathophysiology and novel targeted therapies. Blood 122, 3892–3898 (2013). 13. Chiang, E. Y., Hidalgo, A., Chang, J. & Frenette, P. S. Imaging receptor microdomains on leukocyte subsets in live mice. Nature Methods 4, 219–222 (2007). 14. Turhan, A., Weiss, L. A., Mohandas, N., Coller, B. S. & Frenette, P. S. Primary role for adherent leukocytes in sickle cell vascular occlusion: a new paradigm. Proc. Natl Acad. Sci. USA 99, 3047–3051 (2002). 15. Scheiermann, C. et al. Adrenergic nerves govern circadian leukocyte recruitment to tissues. Immunity 37, 290–301 (2012). 16. Gordy, C., Pua, H., Sempowski, G. D. & He, Y. W. Regulation of steady-state neutrophil homeostasis by macrophages. Blood 117, 618–629 (2011). 17. Chow, A. et al. Bone marrow CD1691 macrophages promote the retention of hematopoietic stem and progenitor cells in the mesenchymal stem cell niche. J. Exp. Med. 208, 261–271 (2011). 18. Subramanian, A. et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc. Natl Acad. Sci. USA 102, 15545–15550 (2005). 19. Mortha, A. et al. Microbiota-dependent crosstalk between macrophages and ILC3 promotes intestinal homeostasis. Science 343, 1249288 (2014). 20. Brenchley, J. M. & Douek, D. C. Microbial translocation across the GI tract. Annu. Rev. Immunol. 30, 149–173 (2012). 21. Khosravi, A. et al. Gut microbiota promote hematopoiesis to control bacterial infection. Cell Host Microbe 15, 374–381 (2014). 22. Deshmukh, H. S. et al. The microbiota regulates neutrophil homeostasis and host resistance to Escherichia coli K1 sepsis in neonatal mice. Nature Med. 20, 524–530 (2014). 23. Balmer, M. L. et al. Microbiota-derived compounds drive steady-state granulopoiesis via MyD88/TICAM signaling. J. Immunol. 193, 5273–5283 (2014). 24. Clarke, T. B. et al. Recognition of peptidoglycan from the microbiota by Nod1 enhances systemic innate immunity. Nature Med. 16, 228–231 (2010). 25. Furze, R. C. &. Rankin. S. M. The role of the bone marrow in neutrophil clearance under homeostatic conditions in the mouse. FASEB J. 22, 3111–3119 (2008). 26. Sabroe, I. et al. Selective roles for Toll-like receptor (TLR)2 and TLR4 in the regulation of neutrophil activation and life span. J. Immunol. 170, 5268–5275 (2003). 27. Magri, G. et al. Innate lymphoid cells integrate stromal and immunological signals to enhance antibody production by splenic marginal zone B cells. Nature Immunol. 15, 354–364 (2014). 28. Li, P. et al. PAD4 is essential for antibacterial innate immunity mediated by neutrophil extracellular traps. J. Exp. Med. 207, 1853–1862 (2010). 29. Chen, G. et al. Heme-induced neutrophil extracellular traps contribute to the pathogenesis of sickle cell disease. Blood 123, 3818–3827 (2014). 30. Gaston, M. H. et al. Prophylaxis with oral penicillin in children with sickle cell anemia. A randomized trial. N. Engl. J. Med. 314, 1593–1599 (1986).
+Acknowledgements We are grateful to C. Prophete and P. Ciero for expert technical assistance. We also thank E. Pamer (Memorial Sloan Kettering Cancer Center) for the
+gift of Tlr22/2 and Tlr42/2 mice; K. Ireland for assistance with the SCD patient study; Z. Chen for the taxonomic microbiota analysis; R. Ng for assistance with the germ-free mice; O. Uche and G. Wang for assistance in cell sorting; D. Reynolds and W. Tran for the microarray assay; and R. Sellers for histopathological analyses. This work was supported by a predoctoral fellowship from the American Heart Association (15PRE23010014 to D.Z.) and R01 grants from the National Institutes of Health (HL069438, DK056638, HL116340 to P.S.F.). Flow cytometry and cell sorting was supported by a Shared Facilities Award from the New York State Stem Cell Science (NYSTEM) Program.
+Author Contributions D.Z. designed and performed experiments, analysed results and wrote the manuscript; G.C., C.X., Y.K., R.B. and J.J. performed experiments and provided
+valuable inputs on the manuscript; A.M. provided LysM-cre/Myd88fl/fl and Csf22/2 mice and performed experiments; J.J.F. provided germ-free mice and performed experiments; D.M. provided human samples; C.S. and M.M. discussed data and provided valuable input on the manuscript; P.S.F. designed and supervised the study, discussed data and wrote the manuscript.
+Author Information Microarray data have been deposited in the Gene Expression Omnibus under accession code GSE69886. Reprints and permissions information is available at www.nature.com/reprints. The authors declare no competing financial interests. Readers are welcome to comment on the online version of the paper. Correspondence and requests for materials should be addressed to P.S.F. (paul.frenette@einstein.yu.edu).
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+00 MONTH 2015 | VOL 000 | NATURE | 5
+
+
+METHODS
+Mice. Selp2/2, CD169-DTR, Csf22/2 mice, Tg[Hu-miniLCRa1GcAcdbS] Hba2/2 Hbb2/2 (Berkeley sickle-cell mice) and Tg[Hu-miniLCRa1GcAcdbS] Hba2/2 Hbb1/2 (hemizygous control mice) have been described previously11,14,17,19. B6.129P2-Lyz2tm1(cre)Ifo/J (LysM-cre), B6.129P2(SJL)-Myd88tm1Defr/J (Myd88fl/fl) and B6;129S-Tnftm1Gkl/J (Tnf2/2) mice were purchased from The Jackson Laboratory. Tlr22/2 and Tlr42/2 mice were kindly provided by E. G. Pamer (Memorial Sloan-Kettering Cancer Center, NY). C57BL/6 CD45.1 and CD45.2 mice were purchased from the National Cancer Institute. Six- to eight-week-old mice were used for experiments. All mice were housed in specific-pathogen-free conditions and fed with autoclaved food; experimental procedures performed on mice were approved by the Animal Care and Use Committee of Albert Einstein College of Medicine. Germ-free C57/BL6 mice were maintained in sterile isolators with autoclaved food and water in the Gnotobiotic Core of Icahn School of Medicine at Mount Sinai. For fecal transplantation experiments, 100 mg of feces pellets was resuspended in 1 ml of PBS, homogenized, and filtered through a 70-mm strainer. Recipient germ-free mice were gavaged with 200 ml of the filtrate. Human samples. Blood was obtained from healthy volunteers, SCD patients and SCD patients on penicillin V prophylaxis after parental consent and child assent as approved by the Institutional Review Board of Albert Einstein College of Medicine. SCD patients were recruited upon routine visits at the sickle-cell clinic of Montefiore Medical Center. Among the 34 patients recruited for the study, 11 were on penicillin V owing to age (less than 5 years old) or defective immunity, and 23 were off antibiotic treatment for at least 2 months. Patients with acute infection or vaso-occlusive crisis were excluded from the study. Bone marrow transplantation. Age- and gender-matched sickle-cell disease (SS) and control hemizygous (SA) mouse cohorts were generated by transplanting bone marrow nucleated cells from Berkeley sickle-cell mice or control hemizygous mice into lethally irradiated C57BL/6 mice as described before11,14. Fully reconstituted mice (. 97%) were used for studies. Chimaeric mice used to study neutrophil TLRs were generated by transplanting a 1:1 mixture of bone marrow nucleated cells from C57BL/6 mice (CD45.11) and LysM-cre/Myd88fl/fl or Tlr42/2 or Tlr22/2 mice (CD45.21) into lethally irradiated C57BL/6 recipients (CD45.11). Chimaeric mice were analysed 6 weeks after transplantation. Antibiotic treatment. Wild-type or SCD mice were treated with ampicillin (1 g l21), streptomycin (1 g l21), metronidazol (1 g l21) and vancomycin (1 g l21) in drinking water for 4–6 weeks. Antibiotics were purchased from Sigma or Jack D. Weiler Hospital of the Albert Einstein College of Medicine. Drinking water containing antibiotics was changed every 3–4 days. For microbial product reintroduction experiments, ABX-treated wild-type mice were fed with 1 mg LPS (0111:B4, Sigma), 1 mg peptidoglycan (PGN-SA, Invivogen) or 1 mg MurNAc-L-Ala-c-DGlu-mDAP (M-TriDAP, Invivogen) by intragastric gavage, and allowed to rest for 24–36 h. For the analysis of neutrophil–LPS interaction, untreated wild-type mice were fed with 300 mg LPS–FITC (Sigma) by intragastric gavage, and tissues were harvested 1 h after gavage. Adoptive transfer. For in vivo neutrophil ageing analysis, whole blood from donor mice was transfused into recipient mice by retro-orbital injection. Donor neutrophils in blood were tracked based on CD45.1 and CD45.2 expression by flow cytometry. For microarray analyses, control and aged neutrophils were derived by in vivo ageing for 10 min and 6 h, respectively. Activated neutrophils were harvested from mice injected with 0.5 mg TNFa (R&D Systems) for 2 h. To analyse Mac-1 activation of neutrophils from wild-type and Selp2/2 mice, 3–5 3 106 leukocytes were harvested from blood following red blood cell (RBC) lysis, and were labelled with red fluorescent dye PKH26 (Sigma) according to the manufacturer’s protocol before the transfer into recipient mice. Macrophage depletion. For the depletion of CD1691 macrophages, wild-type or CD169-DTR mice were injected intraperitoneally with two doses of 10 mg kg21 body weight diphtheria toxin (Sigma) 3 days apart. Mice were analysed 5 days after the second injection. For depletion of macrophages in SCD mice, mice were injected intravenously with 250 ml PBS- or clodronate-encapsulated liposomes (the Foundation Clodronate Liposomes) as described before17. Flow cytometry and cell sorting. Cells were surface-stained in PEB buffer (PBS supplemented with 0.5% BSA and 2 mM EDTA) for 20–30 min on ice. Multiparametric flow cytometric analyses were performed on a LSRII equipped with FACS Diva 6.1 software (BD Biosciences) and analysed with FlowJo software (Tree Star). Dead cells were excluded by FSC, SSC and 49,6-diamino-2-phenylindole (DAPI, Sigma) staining. Cell sorting experiments were performed on Aria Cell Sorter (BD Biosciences). Neutrophils were gated by Gr-1hi CD115lo SSChi; T cells, B cells and monocytes were gated by CD31, CD41 and CD115hi; aged neutrophils were gated by CD62Llo CXCR4hi within the neutrophil population; haematopoietic progenitor and stem cells were identified by lineage cocktail, Sca-1, KitL, CD150, CD48, CD34 and CD16/32, as previously described31; macrophages were identified by Gr-1lo CD115lo F4/801 SSClo as previously described17.
+Fluorophore-conjugated or biotinylated antibodies against mouse Gr-1 (RB6-8C5), CD115 (AFS98), CD3 (145-2C11), B220 (RA3-6B2), PE-antiCXCR4 (2B11), CD45.1 (A20), CD45.2 (104), CD11b (M1/70), ICAM-1 (YN1/ 1.7.4), CD11c (N418), CD49d (R1-2), CD45 (30-F11), Sca-1 (D7), c-Kit (2B8), CD34 (RAM34), and F4/80 (BM8) were from eBioscience. Antibodies specific to CD62L (MEL-14) and Biotin Mouse Lineage Panel (TER-119, RB6-8C5, RA36B2, M1/70, 145-2C11) were from BD Pharmingen. Antibodies against CD47 (miap301), CD150 (TC15-12F12.2), CD48 (HM48-1) and CD16/32 (93) were from BioLegend. Blood leukocyte counts. Blood was harvested from the retro-orbital plexus, collected in EDTA or heparin, and analysed on an ADVIA 120 hematology system (SIEMENS). Brightfield intravital microscopy. Experimental procedures and data analyses were performed as previously described11,13,14. In brief, male mice were injected intrascrotally with 0.5 mg TNFa (R&D Systems), and were anaesthetized 2 h later by intraperitoneal injection of a mixture of 2% chloralose (Sigma) and 10% urethane (Sigma) in PBS. Tracheal intubation was performed to ensure normal respiration after anaesthesia. The cremaster muscle was gently exteriorized, and mounted onto a microscopic stage, and then superfused with Ringer solution (pH 7.4, 37 uC). Under the microscope, leukocyte rolling, adhesion, transmigration and neutrophil–RBC interactions in post-capillary venules (20–40 mm in diameter) were captured using a custom-designed upright microscope (MM-40, Nikon) equipped with a 60 3 water-immersion objective (Nikon). Adhesion was quantified as the number of leukocytes remaining stationary for more than 20 s within a 100 mm venular segment. In this model, more than 90% of adherent leukocytes are neutrophils based on previous studies13. Neutrophil–RBC interactions were defined as the associations between an RBC and an adherent leukocyte for more than 3 s, and quantified as the number of interactions within a 100 mm vessel segment per minute. At least eight vessels from each animal were recorded and analysed using a charge-coupled video camera (Hamamatsu) and video recorder (Sony SVHS, SVO-9500). Venular diameters were measured using a video caliper, and centerline red cell velocity (VRBC) for each venule recorded was measured using an optical Doppler velocimeter (Texas A&M). Blood flow rate (Q) was
+calculated as Q~ Vmean|pd2
+4 , where d is venule diameter, Vmean is estimated as VRBC
+1:6 .
+Multi-channel fluorescence intravital microscopy. MFIM analyses of Mac-1 activation of adherent neutrophils were performed as previously described11. In brief, yellow-green fluorescent microsphere beads (1.0 mm, Life Technologies) were incubated with 1 mg ml21 BSA (Fisher Bioreagents) for at least 2 h in PBS and sonicated for 15 min in a water-bath sonicator (Laboratory Supplies Co.). Albumin-coated beads (109 beads per mouse) were injected into mice prepared for intravital microscopy 3 h after TNFa injection. For measurement of CD62L expression on adherent neutrophils, mice were intravenously injected with 4 mg APC-anti-CD62L (clone MEL-14, BD Pharmingen). For in vivo staining of CD45 alleles, mice were intravenously injected with 5–10 mg Alexa Fluor 647-antiCD45.2 (clone 104, Biolegend) and biotin-anti-CD45.1 (clone A20, eBioscience), and 20 min later injected with 5–10 mg streptavidin eFluor 450 (eBioscience). Images and videos were captured using an Axio Examiner.D1 microscope (Zeiss) equipped with a Yokogawa CSU-X1 confocal scan head with four stack laser system (405 nm, 488 nm, 561 nm, and 642 nm wavelengths) and a 60 3 water-immersion objective, and analysed using Slidebook software (Intelligent Imaging Innovations). Mac-1 activation of adherent neutrophils was quantified as the average number of beads captured by each adherent neutrophil in post-capillary venules, and the percentage of cells that captured more than eight beads.
+Intravital microscopic studies of SCD mice. Male mice were injected intraperitoneally with 0.5 mg TNFa (R&D Systems), and 2 h later neutrophil responses were analysed as described above. Survival times, defined as the time from TNFa injection until death, were recorded. Microarray analysis. Total RNA from 2,000 sorted neutrophils was extracted using RNeasy Plus Micro Kit (Qiagen) according to the manufacturer’s protocol. All further steps were performed at the Genomics Core Facility at Albert Einstein College of Medicine. RNA was amplified using Ovation One-Direct System (NuGEN). Amplified cRNA was labelled with the GeneChip wild-type terminal labelling kit (Affymetrix), hybridized to Mouse Gene ST 1.0 microarrays (Affymetrix), and scanned by GeneChip Scanner 3000 7G system (Affymetrix) according to standard protocols. Raw data were normalized by RMA algorithm and analysed using the Gene Pattern analysis platform (Broad Institute). After removal of unannotated genes, gene set enrichment analysis was performed with all C2 gene sets from the Molecular Signatures Database (v5.0, Broad Institute). Gene sets with a P value of , 0.05 in either aged or activated groups were considered to have significant differences compared to control group. Normalized enrichment score (NES) for selected pathways related to neutrophil functions were depicted as a heat map, with gene sets clustered by functional classifications.
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Quantitative real-time PCR (qPCR). Messenger RNA extraction from 500– 2,000 sorted neutrophils using Dynabeads mRNA DIRECT Kit (Life Technologies) and reverse transcription using RNA to cDNA EcoDry Premix (Clontech) were preformed according to the manufacturer’s protocols. qPCR was performed with SYBR GREEN (Roche) on ABI PRISM 7900HT Sequence Detection System (Life Technologies). The PCR protocol started with one cycle at 95 uC (10 min) and continued with 40 cycles at 95 uC (15 s) and 60 uC (1 min). Expression of glyceraldehyde-3-phosphate dehydrogenase (Gapdh) was used as a standard. The average threshold cycle number (CT) for each tested gene was used
+to quantify the relative expression of each gene: 2(CT(standard){CT(gene)). Primers include: Gapdh forward, TGTGTCCGTCGTGGATCTGA; Gapdh reverse, CCTGC TTCACCACCTTCTTGA; Tlr4 forward, ATGGCATGGCTTACACCACC; Tlr4 reverse, GAGGCCAATTTTGTCTCCACA; Icam1 forward, GGACCAC GGAGCCAATTTC; Icam1 reverse, CTCGGAGACATTAGAGAACAATGC; Itgam forward, CTGAACATCCCATGACCTTCC; Itgam reverse, GCCCAAGG ACATATTCACAGC; Cxcl2 forward, CGCTGTCAATGCCTGAAG; Cxcl2 reverse, GGCGTCACACTCAAGCTCT. ELISA. Concentrations of IFN-c, IL-6, TNFa and IL-1b were measured in plasma from wild-type and CD169-DTR mice 5 days after diphtheria toxin treatment using ELISA kits (eBioscience) according to the manufacturer’s instructions. For measurement of NET biomarkers, plasma nucleosome was measured using Cell Death Detection ELISA Plus kit (Roche), and plasma DNA was measured using Sytox Green (Life Technologies) as previously described29. 16S rDNA quantification. Stool pellets were collected and total DNA was extracted using the QIAamp Fast DNA Stool Mini Kit (Qiagen). Quantification of 16S rDNA was performed by real-time qPCR using TaqMan Universal Master Mix (Life Technologies) and the following primers and probe as described32: forward, 59-ACTGAGAYACGGYCCA-39; reverse, 59-TTACCGCGGCTGC TGGC-39; Probe 6-FAM-ACTCCTACGGGAGGCAGCAGT-BHQ1. Taxonomic microbiota analysis. Taxonomic microbiota analysis was performed by the Molecular Biology and Next Generation Technology Core at Albert Einstein College of Medicine. In brief, purified 16S rDNA was used for PCR amplification and sequencing. The variable region 4–6 (V4–V6) of the 16S rDNA gene was amplified using barcoded 16V6R1052 and 16SV4F515 primers. Sequencing was performed using paired-end Illumina MiSeq sequencing. Taxonomical classification was obtained using the RDP-classifier to generate an OTU table, and the percentage of each family genus in total microbiome was derived from the OTU values.
+Neutrophil release–clearance kinetics. Mice were injected intraperitoneally with 2 mg EdU and were bled on day 2–7 after EdU injection. Each mouse was bled only once to avoid the potential change in kinetics caused by bleeding. Cells were surface stained, fixed with 2% paraformaldehyde (PFA), and permeabilized with 0.1% Triton-X. After permeabilization, EdU incorporation was detected by ClickiT EdU Alexa Fluor 647 Imaging Kit (Life Technologies) according to the manufacturer’s instructions. InvitroNET assay. Circulating neutrophils were harvested using Percoll Density Centrifugation Media (GE Healthcare) as previously described29. In brief, blood was loaded onto a Percoll gradient consisting of 52%, 65% and 78% Percoll layers, and centrifuged at 2,500 r.p.m. for 30 min at room temperature. The cell bands between 65% and 78% layers were harvested, and RBCs were removed using RBC lysis buffer. Purity of 80–95% was constantly achieved with this method, as analysed by flow cytometry. For ROS production assay, neutrophils were treated with 20 mg ml21 LPS (0111:B4, Sigma) for 30 min. ROS detection was performed using fluorogenic dye Dihydrorhodamine 123 (Life Technologies) as previously described33. For NET formation in vitro, neutrophils were attached to poly-Llysine-coated slides and treated with 20 mg ml21 LPS (0111:B4, Sigma) for 3 h. Following stimulation, cells were stained without fixation with SYTOX Orange (cell impermeable) and SYTO 13 (cell permeable) nucleic acid dyes (Life Technologies) to image DNA fibres and distinguish live and dead cells. After DNA staining, cells were fixed, permeabilized and blocked as previously described29. Cells were incubated with goat anti-neutrophil elastase (sc-9521, Santa Cruz Biotechnology) and rabbit anti-CitH3 (ab5103, Abcam) followed by Alexa Fluor 647 Donkey-anti-goat (Life Technologies) and Brilliant Violet 421 donkey anti-rabbit (Biolegend) secondary antibodies. Species-matching isotype controls were used to confirm fluorescence staining. NETs were defined by DNA
+fibres co-localized with neutrophil elastase and CitH3 proteins with a length exceeding 40 mm, and quantified as the percentage of NETs among all neutrophils present in the field. InvivoNET assay. For analyses of NET formation in vivo, goat anti-neutrophilelastase (sc-9521, Santa Cruz Biotechnology), and rabbit anti-CitH3 (ab5103, Abcam) were labelled by APEX Alexa Fluor 647 and APEX Alexa Fluor 568 antibody labelling kit (Life Technologies), respectively, according to the manufacturer’s instructions. Mice were injected intraperitoneally with 30 mg kg 21 LPS for 3 h, and then were injected intravenously with 5 mg Alexa Fluor 568-labelled antiCitH3, 2 mg Alexa Fluor 647-labelled anti-NE, 10 mg Pacific Blue-labelled antiCD31 (clone 390 or clone MEC13.3, Biolegend) and 10 mM SYTOX Green (cell impermeable) nucleic acid dye (Life Technologies). Species-matching isotype controls were also labelled using the same protocol and injected into septic mice to validate fluorescence staining. Fresh livers were obtained 20 min after antibody injections, and directly imaged using an Axio Examiner.D1 confocal microscope (Zeiss). Confocal microscopy provided a penetration of ,100 mm into the tissue. Liver vasculature was identified by CD31 staining. NETs were defined by extracellular DNA fibres stained by SYTOX Green, anti-CitH3 and anti-neutrophilelastase antibodies with a length exceeding 40 mm, and quantified as the average number of NETs in each vessel. Immunofluorescence. Tissues were embedded in Tissue-Plus O.C.T. Compound (Fisher HealthCare), and frozen 20-mm thick sections were prepared using a CM3050 S cryostat (Leica). Sections were fixed with 4% PFA for 10 min, and blocked and permeabilized with PBS containing 20% species-matching serum and 0.5% Triton-X for 1–2 h. Adhesion molecules on endothelial cells were stained by PE-anti-P-selectin (clone Psel.KO2.3, eBioscience), PE-anti-E-selectin (clone 10E9.6, BD Pharmingen), PE-anti-Icam1 (clone YN1/1.7.4, eBioscience), and PEanti-VCAM-1 (clone 429, Biolegend). Expression of adhesion molecules was quantified using Slidebook software (Intelligent Imaging Innovations) as previously described15. For immunofluorescence staining of neutrophils on sections, goat anti-neutrophil-elastase (sc-9521, Santa Cruz Biotechnology) and rabbit antiCitH3 (ab5103, Abcam) were used, followed by Alexa Fluor 568 Donkey-anti-goat and Alexa Fluor 488 donkey anti-rabbit (Life Technologies) secondary antibodies. For analyses of fibrin deposition, sections were fixed using formalin containing 2% acetic acid for 30 min to remove soluble fibrinogen and leave only cross-linked fibrin in the tissue34. Sections were then blocked and permeabilized, and incubated with goat anti-fibrinogen-b (sc-18029, Santa Cruz Biotechnology) and PE-antiLy6G (clone 1A8, biolegend), followed by Alexa Fluor 568 donkey-anti-goat secondary antibody (Life Technologies). In all immunofluorescence experiments, endothelial cells were identified by Alexa Fluor 647-anti-CD31 (MEC13.3, Biolegend) and nuclei were stained by Hoechst 33342 (Life Technologies). Histology analyses of septic mice. Mice were injected intraperitoneally with 30 mg kg 21 LPS, and livers were collected 24 h after injection and fixed in 10% formalin. Histological analyses were performed by the Histology and Comparative Pathology Facility at Albert Einstein College of Medicine according to standard protocols. Survival time was defined as the time from LPS injection until death of the mouse to a maximum of 150 h. Statistical analysis. No statistical methods were used to predetermine sample size. Experiments were performed blind to group allocations, and validated by two investigators independently. Paired and unpaired two-tailed Student’s t-tests and Mann–Whitney U-tests were used to compare two groups. One-way ANOVA analysis was used for multiple group comparisons. Log-rank test was used to compare survival curves. Statistical analyses were performed using Graph Pad Prism 6 software.
+31. Hanoun, M. et al. Acute myelogenous leukemia-induced sympathetic neuropathy promotes malignancy in an altered hematopoietic stem cell niche. Cell Stem Cell 15, 365–375 (2014). 32. Hang, J. et al. 16S rRNA gene pyrosequencing of reference and clinical samples and investigation of the temperature stability of microbiome profiles. Microbiome 2, 31 (2014). 33. Rothe, G. & Valet, G. Flow cytometric assays of oxidative burst activity in phagocytes. Methods Enzymol. 233, 539–548 (1994). 34. Schnitt, S. J. et al. Myocardial fibrin deposition in experimental viral myocarditis that progresses to dilated cardiomyopathy. Circ. Res. 72, 914–920 (1993).
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 1 | Phenotypic and functional characterization of aged neutrophils. a, Flow cytometry analysis of donor neutrophil ageing after
+adoptive transfer into recipients. Donor neutrophils gated by CD45.11 and
+aged neutrophils gated by CD62LloCXCR4hi. b, Ageing and clearance kinetics of donor neutrophils after adoptive transfer into recipients (n 5 3 mice). Left y axis, donor neutrophil number relative to the initial number of neutrophils transferred (black dashed line); right y axis, percentage of the aged subset in donor neutrophils (red line). c, d, MFIM analysis of Mac-1 activation of
+neutrophils harvested from wild-type or Selp2/2 mice, labelled by PKH26 (red) and transferred into wild-type recipients. Scale bar, 10 mm. e, Plasma cytokine levels in wild-type and CD169-DTR mice 5 days after diphtheria toxin
+treatment (n 5 5 mice). f, Percentages of adherent neutrophils that capture more than eight beads in diphtheria-toxin-treated wild-type and CD169-DTR mice (n 5 8 mice). g, h, Flow cytometry analysis of surface marker expression
+(g), cell size (FSC) and granularity (SSC; h; n 5 7 mice) on CD62Lhi young and
+CD62Llo aged neutrophils. i, CXCR4 expression levels on CD62Lhi young
+and CD62Llo aged neutrophils in wild-type, Selp2/2, and CD169-DTR mice
+(wild type, n 5 13 mice; Selp2/2, n 5 4 mice; CD169-DTR, n 5 5 mice). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with one-way ANOVA (b) or unpaired Student’s t-test (e–i).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 2 | Antibiotic treatment efficiently depletes and alters the composition of the microbiota. a, Copy numbers of 16S ribosomal DNA in feces from control and antibiotics (ABX)-treated mice (n 5 5 mice). b, Principal component analysis of the microbiome composition in control and ABX-treated mice (n 5 5 mice). c, d, Percentage of each bacteria genus in
+total microbiome (n 5 5 mice). Error bars, mean 6 s.e.m. *P , 0.05, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test (a, d) or permutational multivariate ANOVA (b).
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 3 | Microbiota-derived molecules regulate neutrophil homeostasis and ageing. a, Numbers of circulating leukocyte subsets in control and antibiotics (ABX)-treated mice (n 5 9 mice). b, Bone marrow cellularity and numbers of leukocyte subsets in the bone marrow of control and ABX-treated mice (n 5 14 mice). c, Numbers of bone marrow haematopoietic stem and progenitor cells in control and ABX-treated mice (n 5 9 mice). d, Spleen cellularity and numbers of leukocyte subsets in the spleen of control and ABX-treated mice (n 5 7 mice). e, Flow cytometry analysis of neutrophil– LPS interactions in blood, bone marrow (BM) and spleen 1 h after LPS–FITC
+gavage (Ctrl, n 5 4 mice; LPS–FITC, n 5 5 mice). Histogram showing
+fluorescence intensity on neutrophils gated by Gr-1hi CD115lo SSAhi. f, Numbers of circulating aged neutrophils in control, ABX-treated, and ABX-treated mice fed with peptidoglycan (PGN) or mTriDAP (left, n 5 11 (Ctrl), 9 (ABX), 9 (ABX1PGN) mice; right, n 5 10 (Ctrl), 10 (ABX), 5 (ABX1mTriDAP) mice). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test.
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 4 | Neutrophil homeostasis is altered in germ-free mice. a, Total white blood cell (WBC) counts and numbers of leukocyte subsets in blood of specific-pathogen-free (SPF) and germ-free (GF) mice (n 5 5 mice). b, Total bone marrow (BM) cellularity and numbers of leukocyte subsets in the bone marrow of SPF and germ-free mice (SPF, n 5 5 mice; germ-free, n 5 4 mice). c, Total spleen cellularity and numbers of leukocyte subsets in the spleen of SPF and germ-free mice (SPF, n 5 5 mice; germ-free, n 5 4 mice).
+d, Copy numbers of 16S ribosomal DNA in feces from SPF mice, germ-free mice, germ-free mice reconstituted by fecal transplantation (GF-FT), and antibiotic-treated germ-free mice (GF-ABX; n 5 5, 5, 5 and 4 mice, respectively). e, Numbers of total circulating neutrophils in SPF, germ-free, GFFT, and GF-ABX mice (n 5 5, 5, 5 and 3 mice, respectively). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-tests.
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 5 | Microbiota-driven neutrophil ageing is independent of clearance mechanisms, and mediated by TLRs and Myd88 signalling. a, Adhesion molecule expression on endothelial cells (ECs) in control and antibiotics (ABX)-treated mice (n 5 4 mice). MFI, mean fluorescence intensity. b, Numbers of spleen and liver macrophages in control and ABX-treated mice (left, n 5 7 mice; right, n 5 4 mice). c, d, Numbers of bone marrow (BM) macrophages (c; n 5 19, 19, 10, 10 mice, left to right) and circulating aged neutrophils (d; n 5 12, 11, 10, 9 mice, left to right) in diphtheria toxin (DT)-treated control, ABX-treated mice, CD169-DTR, and ABX-treated CD169-DTR mice. e, Flow cytometry analysis of aged neutrophils
+in wild-type and LysM-cre/Myd88fl/fl mice (n 5 12, 10 mice, respectively).
+f, Percentages of aged neutrophils in wild-type, Tlr42/2 and Tlr22/2 mice (n 5 10, 10, 12 mice, respectively). g, Flow cytometry analysis of aged
+neutrophils in wild-type and Tnf2/2 or Csf22/2 mice. h, Percentages of wild
+type and LysM-cre/Myd88fl/fl or Tlr42/2 or Tlr22/2 neutrophils in total
+leukocyte population in chimaeric mice (n 5 5 mice). i, Percentages of wild
+type and LysM-cre/Myd88fl/fl or Tlr42/2 or Tlr22/2 neutrophils that capture more than eight beads in chimaeric mice (n 5 5 mice). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test (a–f) or paired Student’s t-test (h, i).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 6 | Microbiota depletion inhibits NET formation. a, Flow cytometry analysis of aged neutrophils in isotype and anti-P/E-selectin antibody-treated mice (n 5 6, 5 mice, respectively). b, ROS production of neutrophils from isotype and anti-P/E-selectin antibody-treated mice, as analysed by flow cytometry using dihydrorhodamine 123 (DHR-123; Isotype, n 5 10; Abs (P/E), n 5 11 mice). Grey lines, background fluorescence of neutrophils from both groups without LPS stimulation. ns, not significant. c, LPS-induced NET formation of neutrophils from control and antibiotics
+(ABX)-treated mice, as analysed by immunofluorescence staining of DNA (sytox orange), neutrophil elastase (NE) and citrullinated histone 3 (CitH3). Inset, isotype control. Scale bars, 10 mm. d, Quantification of NET formation of neutrophils from isotype and anti-P/E-selectin antibody-treated mice, or from control and ABX-treated mice (left, n 5 4 (Isotype), 5 (Abs) mice; right, n 5 4 mice). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test.
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 7 | Microbiota depletion benefits endotoxin-induced septic shock. a, Representative images and quantification of in vivo NET formation in liver vasculature of control and antibiotics (ABX)-treated mice
+challenged with 30 mg kg 21 LPS (n 5 3, 4 mice, respectively). Scale bar, 10 mm. b, Quantification of NET biomarkers, plasma nucleosome and DNA, in septic control and ABX-treated animals (n 5 4 mice). c, d, Representative images
+showing CitH31 neutrophil aggregates (c) and fibrin deposition associated with neutrophil aggregates (d) in septic liver of control and ABX-treated mice. Arrows, diffusive CitH3 and neutrophil elastase (NE) proteins. Insets,
+isotype controls. Scale bars, 10 mm. e, f, Numbers of CitH31 neutrophils and neutrophil aggregates (e; left: n 5 4 mice; right: n 5 40 vessels from 4 mice) and quantification of fibrin deposition (f; n 5 4 (Ctrl), 3 (ABX) mice) in septic liver of control and ABX-treated mice. g, Survival time of control, ABX-treated
+mice, and ABX-treated mice infused with 2 3 106 aged or young neutrophils in
+septic shock induced by 30 mg kg 21 LPS (n 5 16, 10, 13, 6 mice, respectively). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, data representing two or more independent experiments analysed with unpaired Student’s t-test (a, e (left), f), Mann–Whitney U-test (b, e (right)) or log-rank test (g).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Figure 8 | Microbiota depletion affects disease progression in sickle-cell disease. a, Numbers of circulating leukocyte subsets in hemizygous control (SA), control SCD (SS Ctrl) and antibiotics-treated SCD (SS ABX) mice (SA: n 5 8 mice; SS Ctrl: n 5 9 mice; SS ABX: n 5 9 mice). b, Haemodynamic parameters of mice analysed for neutrophil adhesion and integrin activation. c, Percentages of adherent neutrophils that capture more than eight beads in SA, SS Ctrl and SS ABX mice (n 5 4, 3, 3 mice, respectively). d, Correlation between the survival times of SS control and SS ABX mice in
+acute vaso-occlusive crisis and their spleen weights. R2 5 0.45. e, Scoring of liver damage, liver fibrosis, inflammation and necrosis in SS control and SS ABX
+mice (n 5 8, 9 mice, respectively). f, Flow cytometry analysis of aged neutrophils in healthy controls, SCD patients (SS), and SCD patients on penicillin V prophylaxis (SS-PV). g, Demographics of human subjects analysed for aged neutrophil numbers. ACS, acute chest syndrome; VOC, vaso-occlusive crisis. h, Aged neutrophil numbers in SCD patients grouped by age, gender, hydroxyurea (HU) and penicillin V (Pen V) treatment (Ctrl, n 5 9 subjects; SS, n 5 23 subjects; SS-PV, n 5 11 subjects). Error bars, mean 6 s.e.m. *P , 0.05, **P , 0.01, ***P , 0.001, data representing two or more independent experiments analysed with unpaired Student’s t-test (a, c, h) or Mann–Whitney U-test (e).
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Table 1 | Pathways selected for the analysis of neutrophil functions
+Gene set name refers to Molecular Signatures Database v5.0 (Broad Institute).
+RESEARCH LETTER
+G2015 Macmillan Publishers Limited. All rights reserved
+
+
+Extended Data Table 2 | Gene set enrichment analysis of selected pathways in aged and activated neutrophils
+NES, normalized enrichment score; p-val, nominal p value.
+LETTER RESEARCH
+G2015 Macmillan Publishers Limited. All rights reserved

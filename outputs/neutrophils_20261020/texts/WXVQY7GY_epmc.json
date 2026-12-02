@@ -1,0 +1,536 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1182/blood.2021014283\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "35679477",
+        "source": "MED",
+        "pmid": "35679477",
+        "pmcid": "PMC9412003",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC9412003"
+          ]
+        },
+        "doi": "10.1182/blood.2021014283",
+        "title": "Unique characteristics of lung-resident neutrophils are maintained by PGE2/PKA/Tgm2-mediated signaling.",
+        "authorString": "Bae GH, Kim YS, Park JY, Lee M, Lee SK, Kim JC, Kim JG, Shin YJ, Lee H, Kim SY, Bae YS, Zabel BA, Kim HS, Bae YS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Bae GH",
+              "lastName": "Bae",
+              "firstName": "Geon Ho",
+              "initials": "GH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8875-9761"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim YS",
+              "lastName": "Kim",
+              "firstName": "Ye Seon",
+              "initials": "YS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0164-5885"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Park JY",
+              "lastName": "Park",
+              "firstName": "Ji Ye",
+              "initials": "JY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee M",
+              "lastName": "Lee",
+              "firstName": "Mingyu",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Sciences and Technology, Samsung Advanced Institute for Health Sciences and Technology, Sungkyunkwan University, Seoul, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee SK",
+              "lastName": "Lee",
+              "firstName": "Sung Kyun",
+              "initials": "SK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Convergent Research of Emerging Virus Infection, Korea Research Institute of Chemical Technology, Daejeon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim JC",
+              "lastName": "Kim",
+              "firstName": "Ji Cheol",
+              "initials": "JC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim JG",
+              "lastName": "Kim",
+              "firstName": "Jang Gyu",
+              "initials": "JG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shin YJ",
+              "lastName": "Shin",
+              "firstName": "Ye Ji",
+              "initials": "YJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee H",
+              "lastName": "Lee",
+              "firstName": "Ho",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5573-742X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Graduate School of Cancer Science and Policy and."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim SY",
+              "lastName": "Kim",
+              "firstName": "Soo-Youl",
+              "initials": "SY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Institute, Division of Cancer Biology, National Cancer Center, Goyang, Republic of Korea; and."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bae YS",
+              "lastName": "Bae",
+              "firstName": "Yong-Soo",
+              "initials": "YS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2233-9449"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zabel BA",
+              "lastName": "Zabel",
+              "firstName": "Brian A",
+              "initials": "BA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7293-6180"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Palo Alto Veterans Institute for Research, Veterans Affairs Hospital, Palo Alto, CA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kim HS",
+              "lastName": "Kim",
+              "firstName": "Hong Sook",
+              "initials": "HS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0971-0853"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bae YS",
+              "lastName": "Bae",
+              "firstName": "Yoe-Sik",
+              "initials": "YS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6198-4512"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea."
+                  },
+                  {
+                    "affiliation": "Department of Health Sciences and Technology, Samsung Advanced Institute for Health Sciences and Technology, Sungkyunkwan University, Seoul, Republic of Korea."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5573-742X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7211-6369"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7293-6180"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0164-5885"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2233-9449"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6198-4512"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8875-9761"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0971-0853"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "140",
+          "journalIssueId": 3411925,
+          "dateOfPublication": "2022 Aug",
+          "monthOfPublication": 8,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Blood",
+            "title": "Blood",
+            "essn": "1528-0020",
+            "issn": "0006-4971",
+            "isoabbreviation": "Blood",
+            "nlmid": "7603509"
+          },
+          "printPublicationDate": "2022-08-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "889-899",
+        "abstractText": "Lung-resident neutrophils need to be tightly regulated to avoid degranulation- and cytokine-associated damage to fragile alveolar structures that can lead to fatal outcomes. Here we show that lung neutrophils (LNs) express distinct surface proteins and genes that distinguish LNs from bone marrow and blood neutrophils. Functionally, LNs show impaired migratory activity toward chemoattractants and produce high levels of interleukin-6 (IL-6) at steady state and low levels of tumor necrosis factor-α in response to lipopolysaccharide (LPS) challenge. Treating bone marrow neutrophils with bronchoalveolar lavage fluid or prostaglandin E2 induces LN-associated characteristics, including the expression of transglutaminase 2 (Tgm2) and reduced production of inflammatory cytokines upon LPS challenge. Neutrophils from Tgm2-/- mice release high levels of inflammatory cytokines in response to LPS. Lung damage is significantly exacerbated in Tgm2-/- mice in an LPS-induced acute respiratory distress syndrome model. Collectively, we demonstrate that prostaglandin E2 is a key factor for the generation of LNs with unique immune suppressive characteristics, acting through protein kinase A and Tgm2, and LNs play essential roles in protection of the lungs against pathogenic inflammation.",
+        "affiliation": "Department of Biological Sciences, Sungkyunkwan University, Suwon, Republic of Korea.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lung",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Bronchoalveolar Lavage Fluid",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cyclic AMP-Dependent Protein Kinases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Lipopolysaccharides"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Dinoprostone",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Tumor Necrosis Factor-alpha",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cytokines",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Lipopolysaccharides",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Cytokines",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Tumor Necrosis Factor-alpha",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Cyclic AMP-Dependent Protein Kinases",
+              "registryNumber": "EC 2.7.11.11"
+            },
+            {
+              "name": "Dinoprostone",
+              "registryNumber": "K7Q1JQR04M"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://ashpublications.org/blood/article-pdf/140/8/889/1916705/bloodbld2021014283r2.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1182/blood.2021014283"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC9412003"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1182/blood.2021014283"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "36006676",
+              "reference": "Blood. 2022 Aug 25;140(8):802-803. doi: 10.1182/blood.2022017345.",
+              "type": "Comment in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 42,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "EMBL"
+          ]
+        },
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "geo",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2022-08-29",
+        "dateOfCreation": "2022-06-09",
+        "dateOfRevision": "2025-07-28",
+        "firstPublicationDate": "2022-08-01",
+        "firstIndexDate": "2022-06-10",
+        "fullTextReceivedDate": "2025-02-05",
+        "embargoDate": "2023-08-25",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

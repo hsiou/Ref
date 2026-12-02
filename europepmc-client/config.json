@@ -1,0 +1,6 @@
+{
+  "include_supplementary": true,
+  "download_dir": "downloads",
+  "max_file_mb": 150,
+  "request_delay_seconds": 1.0
+}

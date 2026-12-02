@@ -1,0 +1,208 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.abb.2018.01.004\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "29336940",
+        "source": "MED",
+        "pmid": "29336940",
+        "doi": "10.1016/j.abb.2018.01.004",
+        "title": "Myeloperoxidase: Its role for host defense, inflammation, and neutrophil function.",
+        "authorString": "Aratani Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Aratani Y",
+              "lastName": "Aratani",
+              "firstName": "Yasuaki",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Graduate School of Nanobioscience, Yokohama City University, Seto 22-2, Kanazawa, Yokohama 236-0027, Japan. Electronic address: yaratani@yokohama-cu.ac.jp."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "volume": "640",
+          "journalIssueId": 2652672,
+          "dateOfPublication": "2018 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Arch Biochem Biophys",
+            "title": "Archives of biochemistry and biophysics",
+            "essn": "1096-0384",
+            "issn": "0003-9861",
+            "isoabbreviation": "Arch Biochem Biophys",
+            "nlmid": "0372430"
+          },
+          "printPublicationDate": "2018-02-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "47-52",
+        "abstractText": "Myeloperoxidase (MPO) is a heme-containing peroxidase expressed mainly in neutrophils and to a lesser degree in monocytes. In the presence of hydrogen peroxide and halides, MPO catalyzes the formation of reactive oxygen intermediates, including hypochlorous acid (HOCl). The MPO/HOCl system plays an important role in microbial killing by neutrophils. In addition, MPO has been demonstrated to be a local mediator of tissue damage and the resulting inflammation in various inflammatory diseases. These findings have implicated MPO as an important therapeutic target in the treatment of inflammatory conditions. In contrast to its injurious effects at sites of inflammation, recent studies using animal models of various inflammatory diseases have demonstrated that MPO deficiency results in the exaggeration of inflammatory response, and that it affects neutrophil functions including cytokine production. Given these diverse effects, a growing interest has emerged in the role of this well-studied enzyme in health and disease.",
+        "affiliation": "Graduate School of Nanobioscience, Yokohama City University, Seto 22-2, Kanazawa, Yokohama 236-0027, Japan. Electronic address: yaratani@yokohama-cu.ac.jp.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Japan Society for the Promotion of Science",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inflammation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "EN",
+                    "qualifierName": "enzymology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Peroxidase",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Reactive oxygen species",
+            "Cytokine",
+            "Inflammation",
+            "Myeloperoxidase",
+            "neutrophil",
+            "Host Defense"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Peroxidase",
+              "registryNumber": "EC 1.11.1.7"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.abb.2018.01.004"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 727,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2018-07-31",
+        "dateOfCreation": "2018-01-17",
+        "dateOfRevision": "2018-07-31",
+        "electronicPublicationDate": "2018-01-11",
+        "firstPublicationDate": "2018-01-11",
+        "firstIndexDate": "2018-01-16",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

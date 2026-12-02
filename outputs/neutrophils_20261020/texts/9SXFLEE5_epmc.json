@@ -1,0 +1,264 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41577-019-0141-8\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30816340",
+        "source": "MED",
+        "pmid": "30816340",
+        "doi": "10.1038/s41577-019-0141-8",
+        "title": "Heterogeneity of neutrophils.",
+        "authorString": "Ng LG, Ostuni R, Hidalgo A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ng LG",
+              "lastName": "Ng",
+              "firstName": "Lai Guan",
+              "initials": "LG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1905-3586"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Singapore Immunology Network (SIgN), A*STAR, Biopolis, Singapore, Singapore. Ng_Lai_Guan@immunol.a-star.edu.sg."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ostuni R",
+              "lastName": "Ostuni",
+              "firstName": "Renato",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0460-3426"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genomics of the Innate Immune System Unit, San Raffaele-Telethon Institute for Gene Therapy (SR-Tiget), IRCCS San Raffaele Scientific Institute, Milan, Italy. ostuni.renato@hsr.it."
+                  },
+                  {
+                    "affiliation": "Vita-Salute San Raffaele University, Milan, Italy. ostuni.renato@hsr.it."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hidalgo A",
+              "lastName": "Hidalgo",
+              "firstName": "Andrés",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5513-555X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Area of Cell and Developmental Biology, Fundación Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Institute for Cardiovascular Prevention, Ludwig Maximillians University, Munich, Germany."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5513-555X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0460-3426"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1905-3586"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "19",
+          "journalIssueId": 2798134,
+          "dateOfPublication": "2019 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Nat Rev Immunol",
+            "title": "Nature reviews. Immunology",
+            "essn": "1474-1741",
+            "issn": "1474-1733",
+            "nlmid": "101124169",
+            "isoabbreviation": "Nat Rev Immunol"
+          },
+          "printPublicationDate": "2019-04-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "255-265",
+        "abstractText": "Structured models of ontogenic, phenotypic and functional diversity have been instrumental for a renewed understanding of the biology of immune cells, such as macrophages and lymphoid cells. However, there are no established models that can be used to define the diversity of neutrophils, the most abundant myeloid cells. This lack of an established model is largely due to the uniquely short lives of neutrophils, a consequence of their inability to divide once terminally differentiated, which has been perceived as a roadblock to functional diversity. This perception is rapidly evolving as multiple phenotypic and functional variants of neutrophils have been found, both in homeostatic and disease conditions. In this Opinion article, we present an overview of neutrophil heterogeneity and discuss possible mechanisms of diversification, including genomic regulation. We suggest that neutrophil heterogeneity is an important feature of immune pathophysiology, such that co-option of the mechanisms of diversification by cancer or other disorders contributes to disease progression.",
+        "affiliation": "Singapore Immunology Network (SIgN), A*STAR, Biopolis, Singapore, Singapore. Ng_Lai_Guan@immunol.a-star.edu.sg.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Telethon",
+              "grantId": "TGT16S01",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Myeloid Cells",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immune System Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Differentiation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41577-019-0141-8"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 651,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-12-13",
+        "dateOfCreation": "2019-03-01",
+        "dateOfRevision": "2026-10-10",
+        "firstPublicationDate": "2019-04-01",
+        "firstIndexDate": "2019-03-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

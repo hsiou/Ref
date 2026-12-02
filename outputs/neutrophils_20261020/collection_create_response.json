@@ -1,0 +1,49 @@
+{
+  "successful": {
+    "0": {
+      "key": "WR2XNWT4",
+      "version": 1641,
+      "library": {
+        "type": "user",
+        "id": 17365633,
+        "name": "hsiou",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/hsiou",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/17365633/collections/WR2XNWT4",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/hsiou/collections/WR2XNWT4",
+          "type": "text/html"
+        },
+        "up": {
+          "href": "https://api.zotero.org/users/17365633/collections/D3DUEX2K",
+          "type": "application/json"
+        }
+      },
+      "meta": {
+        "numCollections": 0,
+        "numItems": 0
+      },
+      "data": {
+        "key": "WR2XNWT4",
+        "version": 1641,
+        "name": "Neutrophil subsets and functions",
+        "parentCollection": "D3DUEX2K",
+        "relations": {}
+      }
+    }
+  },
+  "success": {
+    "0": "WR2XNWT4"
+  },
+  "unchanged": {},
+  "failed": {}
+}

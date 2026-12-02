@@ -1,0 +1,915 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41590-018-0179-y\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30111894",
+        "source": "MED",
+        "pmid": "30111894",
+        "pmcid": "PMC6105523",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6105523"
+          ]
+        },
+        "doi": "10.1038/s41590-018-0179-y",
+        "title": "PLD3 and PLD4 are single-stranded acid exonucleases that regulate endosomal nucleic-acid sensing.",
+        "authorString": "Gavin AL, Huang D, Huber C, Mårtensson A, Tardif V, Skog PD, Blane TR, Thinnes TC, Osborn K, Chong HS, Kargaran F, Kimm P, Zeitjian A, Sielski RL, Briggs M, Schulz SR, Zarpellon A, Cravatt B, Pang ES, Teijaro J, de la Torre JC, O'Keeffe M, Hochrein H, Damme M, Teyton L, Lawson BR, Nemazee D.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Gavin AL",
+              "lastName": "Gavin",
+              "firstName": "Amanda L",
+              "initials": "AL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9921-4225"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huang D",
+              "lastName": "Huang",
+              "firstName": "Deli",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Huber C",
+              "lastName": "Huber",
+              "firstName": "Christoph",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  },
+                  {
+                    "affiliation": ", Bottmingen, Switzerland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mårtensson A",
+              "lastName": "Mårtensson",
+              "firstName": "Annica",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0009-5049-9931"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  },
+                  {
+                    "affiliation": "Sophiris Bio, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tardif V",
+              "lastName": "Tardif",
+              "firstName": "Virginie",
+              "initials": "V",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5604-6524"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Medicine, Division of Infectious Diseases and HIV Medicine, Drexel University, Philadelphia, PA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Skog PD",
+              "lastName": "Skog",
+              "firstName": "Patrick D",
+              "initials": "PD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Blane TR",
+              "lastName": "Blane",
+              "firstName": "Tanya R",
+              "initials": "TR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thinnes TC",
+              "lastName": "Thinnes",
+              "firstName": "Therese C",
+              "initials": "TC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Osborn K",
+              "lastName": "Osborn",
+              "firstName": "Kent",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chong HS",
+              "lastName": "Chong",
+              "firstName": "Hayley S",
+              "initials": "HS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kargaran F",
+              "lastName": "Kargaran",
+              "firstName": "Farnaz",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kimm P",
+              "lastName": "Kimm",
+              "firstName": "Phoebe",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zeitjian A",
+              "lastName": "Zeitjian",
+              "firstName": "Armen",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2383-9373"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sielski RL",
+              "lastName": "Sielski",
+              "firstName": "Rachel L",
+              "initials": "RL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Briggs M",
+              "lastName": "Briggs",
+              "firstName": "Megan",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The University of California, San Diego, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schulz SR",
+              "lastName": "Schulz",
+              "firstName": "Sebastian R",
+              "initials": "SR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Molecular Immunology, University of Erlangen-Nürnberg, Erlangen, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zarpellon A",
+              "lastName": "Zarpellon",
+              "firstName": "Alessandro",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cravatt B",
+              "lastName": "Cravatt",
+              "firstName": "Benjamin",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5330-3492"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Chemical Biology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pang ES",
+              "lastName": "Pang",
+              "firstName": "Ee Shan",
+              "initials": "ES",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4325-6260"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Biomedicine Discovery Institute, Monash University, Clayton, Victoria, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Teijaro J",
+              "lastName": "Teijaro",
+              "firstName": "John",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "de la Torre JC",
+              "lastName": "de la Torre",
+              "firstName": "Juan Carlos",
+              "initials": "JC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "O'Keeffe M",
+              "lastName": "O'Keeffe",
+              "firstName": "Meredith",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0779-4654"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Biomedicine Discovery Institute, Monash University, Clayton, Victoria, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hochrein H",
+              "lastName": "Hochrein",
+              "firstName": "Hubertus",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9904-1934"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Bavarian Nordic, Martinsried, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Damme M",
+              "lastName": "Damme",
+              "firstName": "Markus",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9699-9351"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Biochemisches Institut, Christian-Albrechts-Universität, Kiel, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Teyton L",
+              "lastName": "Teyton",
+              "firstName": "Luc",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lawson BR",
+              "lastName": "Lawson",
+              "firstName": "Brian R",
+              "initials": "BR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nemazee D",
+              "lastName": "Nemazee",
+              "firstName": "David",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4769-6311"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA. nemazee@scripps.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5330-3492"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5604-6524"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9904-1934"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9921-4225"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0779-4654"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2383-9373"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4769-6311"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9699-9351"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4325-6260"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0009-5049-9931"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data",
+            "related_data",
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "issue": "9",
+          "volume": "19",
+          "journalIssueId": 2718379,
+          "dateOfPublication": "2018 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Nat Immunol",
+            "title": "Nature immunology",
+            "essn": "1529-2916",
+            "issn": "1529-2908",
+            "isoabbreviation": "Nat Immunol",
+            "nlmid": "100941354"
+          },
+          "printPublicationDate": "2018-09-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "942-953",
+        "abstractText": "The sensing of microbial genetic material by leukocytes often elicits beneficial pro-inflammatory cytokines, but dysregulated responses can cause severe pathogenesis. Genome-wide association studies have linked the gene encoding phospholipase D3 (PLD3) to Alzheimer's disease and have linked PLD4 to rheumatoid arthritis and systemic sclerosis. PLD3 and PLD4 are endolysosomal proteins whose functions are obscure. Here, PLD4-deficient mice were found to have an inflammatory disease, marked by elevated levels of interferon-γ (IFN-γ) and splenomegaly. These phenotypes were traced to altered responsiveness of PLD4-deficient dendritic cells to ligands of the single-stranded DNA sensor TLR9. Macrophages from PLD3-deficient mice also had exaggerated TLR9 responses. Although PLD4 and PLD3 were presumed to be phospholipases, we found that they are 5' exonucleases, probably identical to spleen phosphodiesterase, that break down TLR9 ligands. Mice deficient in both PLD3 and PLD4 developed lethal liver inflammation in early life, which indicates that both enzymes are needed to regulate inflammatory cytokine responses via the degradation of nucleic acids.",
+        "affiliation": "The Department of Immunology and Microbiology, The Scripps Research Institute, La Jolla, CA, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R21 AI082493",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R21 AI126011",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI123210",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI142945",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R21 AI101692",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R37 AI059714",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIAID NIH HHS",
+              "acronym": "AI",
+              "grantId": "R01 AI059714",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Dendritic Cells",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Endosomes",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Macrophages",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Inbred C57BL"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice, Knockout"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Arthritis, Rheumatoid",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hepatitis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Alzheimer Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Scleroderma, Systemic",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exodeoxyribonucleases"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exonucleases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phospholipase D",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Membrane Glycoproteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "DNA, Single-Stranded",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Toll-Like Receptor 9",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Interferon-gamma",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genome-Wide Association Study"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Toll-like receptor 9",
+              "registryNumber": "0"
+            },
+            {
+              "name": "DNA, Single-Stranded",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Exonucleases",
+              "registryNumber": "EC 3.1.-"
+            },
+            {
+              "name": "Exodeoxyribonucleases",
+              "registryNumber": "EC 3.1.-"
+            },
+            {
+              "name": "Membrane Glycoproteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Phospholipase D",
+              "registryNumber": "EC 3.1.4.4"
+            },
+            {
+              "name": "Interferon-gamma",
+              "registryNumber": "82115-62-6"
+            },
+            {
+              "name": "PLD4 protein, mouse",
+              "registryNumber": "EC 3.1.-"
+            },
+            {
+              "name": "Pld3 protein, mouse",
+              "registryNumber": "EC 3.1.4.4"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://europepmc.org/articles/pmc6105523?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Unpaywall",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6105523"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Unpaywall",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6105523"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41590-018-0179-y"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6105523"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6105523?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 134,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "INTERPRO",
+            "OMIM",
+            "UNIPROT"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS978683",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "gen",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2019-05-22",
+        "dateOfCreation": "2018-08-17",
+        "dateOfRevision": "2026-01-27",
+        "electronicPublicationDate": "2018-08-13",
+        "firstPublicationDate": "2018-08-13",
+        "firstIndexDate": "2018-08-17",
+        "fullTextReceivedDate": "2025-02-05",
+        "embargoDate": "2019-02-13",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

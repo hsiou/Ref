@@ -1,0 +1,252 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1084/jem.20181892\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "31186281",
+        "source": "MED",
+        "pmid": "31186281",
+        "pmcid": "PMC6605758",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6605758"
+          ]
+        },
+        "doi": "10.1084/jem.20181892",
+        "title": "Cell death-mediated cytokine release and its therapeutic implications.",
+        "authorString": "Place DE, Kanneganti TD.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Place DE",
+              "lastName": "Place",
+              "firstName": "David E",
+              "initials": "DE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1904-4164"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, St. Jude Children's Research Hospital, Memphis, TN."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kanneganti TD",
+              "lastName": "Kanneganti",
+              "firstName": "Thirumala-Devi",
+              "initials": "TD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6395-6443"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Immunology, St. Jude Children's Research Hospital, Memphis, TN thirumala-devi.kanneganti@stjude.org."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1904-4164"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6395-6443"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7",
+          "volume": "216",
+          "journalIssueId": 2833832,
+          "dateOfPublication": "2019 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "J Exp Med",
+            "title": "The Journal of experimental medicine",
+            "essn": "1540-9538",
+            "issn": "0022-1007",
+            "isoabbreviation": "J Exp Med",
+            "nlmid": "2985109R"
+          },
+          "printPublicationDate": "2019-07-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "1474-1486",
+        "abstractText": "Targeting apoptosis to treat diseases has seen tremendous success over the past decades. More recently, alternative forms of regulated cell death, including pyroptosis and necroptosis, have been described. Understanding the molecular cascades regulating both pyroptosis and necroptosis will yield even more targets to treat diseases. These lytic forms of cell death are distinct from apoptosis due to their characteristic lysis and release of cellular components that promote disease or direct a beneficial immune response. In this review, we focus on how pyroptosis and necroptosis, which release potent immune cytokines such as IL-1 and IL-18, contribute to various diseases. We also consider the important role that the executioners of these cell death pathways, GSDMD and MLKL, play in the progression of inflammatory diseases. Crosstalk between the different cell death pathways likely plays a major role physiologically. New therapeutic strategies targeting these specific molecules hold enormous potential for managing inflammatory diseases.",
+        "affiliation": "Department of Immunology, St. Jude Children's Research Hospital, Memphis, TN.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "American Lebanese Syrian Associated Charities",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Interleukin-1",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cytokines",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Death"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Pyroptosis"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Necroptosis"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Interleukin-1",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Cytokines",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1084/jem.20181892"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6605758"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6605758?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 78,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-sa",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2020-06-22",
+        "dateOfCreation": "2019-06-13",
+        "dateOfRevision": "2020-06-22",
+        "electronicPublicationDate": "2019-06-11",
+        "firstPublicationDate": "2019-06-11",
+        "firstIndexDate": "2019-06-13",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2020-01-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

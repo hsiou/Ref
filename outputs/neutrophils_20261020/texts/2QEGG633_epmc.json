@@ -1,0 +1,543 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1002/advs.202400836\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 10,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39447112",
+        "source": "MED",
+        "pmid": "39447112",
+        "pmcid": "PMC11633501",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11633501"
+          ]
+        },
+        "doi": "10.1002/advs.202400836",
+        "title": "Prolonged Survival of Neutrophils Induced by Tumor-Derived G-CSF/GM-CSF Promotes Immunosuppression and Progression in Laryngeal Squamous Cell Carcinoma.",
+        "authorString": "Zhu X, Heng Y, Ma J, Zhang D, Tang D, Ji Y, He C, Lin H, Ding X, Zhou J, Tao L, Lu L.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zhu X",
+              "lastName": "Zhu",
+              "firstName": "Xiaoke",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3543-9668"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Heng Y",
+              "lastName": "Heng",
+              "firstName": "Yu",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ma J",
+              "lastName": "Ma",
+              "firstName": "Jingyu",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhang D",
+              "lastName": "Zhang",
+              "firstName": "Duo",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tang D",
+              "lastName": "Tang",
+              "firstName": "Di",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ji Y",
+              "lastName": "Ji",
+              "firstName": "Yangyang",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "He C",
+              "lastName": "He",
+              "firstName": "Changding",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lin H",
+              "lastName": "Lin",
+              "firstName": "Hanqing",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ding X",
+              "lastName": "Ding",
+              "firstName": "Xuping",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shanghai Institute of Immunology, Department of Immunology and Microbiology, Shanghai Jiao Tong University School of Medicine, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou J",
+              "lastName": "Zhou",
+              "firstName": "Jian",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tao L",
+              "lastName": "Tao",
+              "firstName": "Lei",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lu L",
+              "lastName": "Lu",
+              "firstName": "Liming",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Shanghai Institute of Immunology, Department of Immunology and Microbiology, Shanghai Jiao Tong University School of Medicine, Shanghai, 200025, P. R. China."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3543-9668"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "46",
+          "volume": "11",
+          "journalIssueId": 3869116,
+          "dateOfPublication": "2024 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Adv Sci (Weinh)",
+            "title": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+            "essn": "2198-3844",
+            "issn": "2198-3844",
+            "nlmid": "101664569",
+            "isoabbreviation": "Adv Sci (Weinh)"
+          },
+          "printPublicationDate": "2024-12-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "e2400836",
+        "abstractText": "Tumor-associated neutrophils (TANs) play a crucial role in tumor progression and exhibit prolonged survival. However, the mechanism underlying their extended lifespan and significance in laryngeal squamous cell carcinoma (LSCC) remains unclear. Herein, it is observed that apoptosis of TANs is significantly delayed owing to induction by tumor-derived G-CSF and GM-CSF through the activation of the PI3K-AKT signaling pathway, upregulation of anti-apoptotic Mcl-1 expression, and downregulation of activated Caspase-3 levels. It is found that prolonged survival of TANs leads to the accumulation of aged CXCR4<sup>+</sup> neutrophils that exhibit potent immunosuppressive properties and are associated with poor patient prognosis. Furthermore, extended survival promotes the enhanced immunosuppressive function of CD8<sup>+</sup> T cells by TANs, thereby facilitating the in vitro and in vivo progression and growth of human LSCC tumors. Importantly, this effect could be reversed by blocking G-CSF and GM-CSF stimulation of neutrophils. These findings elucidate the pivotal role of pathologically prolonged neutrophil survival in impairing CD8<sup>+</sup> T cell immunity and suggest targeting it as a potential therapeutic strategy for tumors.",
+        "affiliation": "Department of Otolaryngology, Shanghai Key Clinical Disciplines of otorhinolaryngology, Eye Ear Nose & Throat Hospital, Fudan University, Shanghai, 200025, P. R. China.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Key project at central government level: The ability establishment of sustainable use for valuable Chinese medicine resources",
+              "grantId": "2060302",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82071856;81671579;82103316;82203506",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Key Research and Development Program of China",
+              "grantId": "2020YFA0113101",
+              "orderIn": 0
+            },
+            {
+              "agency": "Science and Technology Committee of Shanghai",
+              "grantId": "20MC1920200",
+              "orderIn": 0
+            },
+            {
+              "agency": "Shanghai Municipal Key Clinical Specialty",
+              "grantId": "shslczdzk00801",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Key Research and Development Program",
+              "grantId": "2020YFA0113101",
+              "orderIn": 0
+            },
+            {
+              "agency": "Science and Technology Commission of Shanghai Municipality",
+              "grantId": "20Y11902200",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "81772878",
+              "orderIn": 0
+            },
+            {
+              "agency": "Program for scientific and technological innovation from the Science and Technology Commission of Shanghai Municipality",
+              "grantId": "22490760400",
+              "orderIn": 0
+            },
+            {
+              "agency": "Major Clinical Research Project of Shanghai Shen-kang Hospital Clinical Development Center",
+              "grantId": "SHDC2020CR6011",
+              "orderIn": 0
+            },
+            {
+              "agency": "Training Program of the Excellent Doctors of Fudan University",
+              "grantId": "QT00140",
+              "orderIn": 0
+            },
+            {
+              "agency": "Science and Technology Innovation Project of Shanghai Shen-kang Hospital Clinical Development Center",
+              "grantId": "SHDC12015114",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Natural Science Foundation of China",
+              "grantId": "82003178",
+              "orderIn": 0
+            },
+            {
+              "agency": "Shanghai Anti-Cancer Development Foundation",
+              "grantId": "H6001-008",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neutrophils",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cell Line, Tumor"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Carcinoma, Squamous Cell",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Laryngeal Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "IM",
+                    "qualifierName": "immunology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Disease Progression"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Granulocyte Colony-Stimulating Factor",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Granulocyte-Macrophage Colony-Stimulating Factor",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Signal Transduction",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Apoptosis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DE",
+                    "qualifierName": "drug effects"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Immunosuppression Therapy",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "CXCR4",
+            "Laryngeal Squamous Cell Carcinoma",
+            "neutrophil",
+            "immunosuppression",
+            "Extended Lifespan"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Granulocyte Colony-Stimulating Factor",
+              "registryNumber": "143011-72-7"
+            },
+            {
+              "name": "Granulocyte-Macrophage Colony-Stimulating Factor",
+              "registryNumber": "83869-56-1"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/advs.202400836"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11633501"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11633501?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 20,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-12-11",
+        "dateOfCreation": "2024-10-24",
+        "dateOfRevision": "2026-03-04",
+        "electronicPublicationDate": "2024-10-24",
+        "firstPublicationDate": "2024-10-24",
+        "firstIndexDate": "2024-10-25",
+        "fullTextReceivedDate": "2025-12-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}
